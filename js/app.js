@@ -20,7 +20,7 @@ class Component extends DCLogic {
     const th = {}; D.agents.forEach(a => { th[a.k] = [{ agent: true, paras: [a.chat[0]], chips: a.chat[1], steps: [], acts: [], out: null }]; });
     let scr = null;
     if (p.screen) scr = { t: p.screen, k: p.agent || 'luna', tab: p.tab || '' };
-    this.state = { scr, hov: null, actOpen: p.compact ? false : true, notifOpen: false, acctOpen: false, done: {}, togs: {}, threads: th, draft: '', typing: false, typingLabel: '', askDraft: '', feedOff: 0, confetti: 0, toast: '', outOpen: {}, afil: 'all', mkf: 'all', cr: p.creator || null, sl: {}, pitch: {}, offered: {}, spin: true, no3d: false, ed: {}, lists: {}, panel: null, listening: false, dstage: {}, dragOver: '', light: (() => { try { return localStorage.getItem('mavn-theme') === 'light'; } catch (e) { return false; } })() };
+    this.state = { scr, hov: null, actOpen: false, notifOpen: false, acctOpen: false, done: {}, togs: {}, threads: th, draft: '', typing: false, typingLabel: '', askDraft: '', feedOff: 0, confetti: 0, toast: '', outOpen: {}, afil: 'all', mkf: 'all', cr: p.creator || null, sl: {}, pitch: {}, offered: {}, spin: true, no3d: false, ed: {}, lists: {}, panel: null, listening: false, dstage: {}, dragOver: '', light: (() => { try { return localStorage.getItem('mavn-theme') === 'light'; } catch (e) { return false; } })() };
     this.sceneRef = el => this.attachScene(el);
     this.labelsRef = el => { this.labelsEl = el; };
     this.hcRef = el => { this.hcEl = el; };
@@ -80,6 +80,7 @@ class Component extends DCLogic {
       selin: 'M3 10v4l11 5V5z M14 8a4 4 0 0 1 0 8 M18 6a8 8 0 0 1 0 12 M6 14v4a2 2 0 0 0 4 0v-2',
       malik: 'M12 2l3 6.5 7 .8-5.2 4.7 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z',
     };
+    const AGM2 = {}; D.agents.forEach(a => { AGM2[a.k] = a; });
     const RT = { luna: 'CMO', theo: 'Strategist', mika: 'Brand designer', nadia: 'Media buyer', adam: 'Creator', priya: 'Scheduler', amara: 'Analyst', lina: 'Community', kai: 'Search', selin: 'Publicist', malik: 'Talent agent' };
     const NEON = { luna: ['#FF6B3D', '#FFD23F'], theo: ['#5B8CFF', '#2EE6C4'], mika: ['#B46BFF', '#FF5CA8'], nadia: ['#2EE6C4', '#5B8CFF'], adam: ['#FF5CA8', '#FF9A3C'], priya: ['#4DB8FF', '#B46BFF'], amara: ['#A6E83B', '#2EE6C4'], lina: ['#FFD23F', '#FF9A3C'], kai: ['#14E0C8', '#5B8CFF'], selin: ['#FF4D6D', '#B46BFF'], malik: ['#FF9A3C', '#FFD23F'] };
     const WORD = { luna: 'COMMAND', theo: 'STRATEGY', mika: 'BRAND', nadia: 'MEDIA', adam: 'CONTENT', priya: 'SCHEDULE', amara: 'INSIGHT', lina: 'COMMUNITY', kai: 'SEARCH', selin: 'PRESS', malik: 'TALENT' };
@@ -131,7 +132,7 @@ class Component extends DCLogic {
         const wFn = L => (x, w, h) => { const t = (RT[a.k] || WORD[a.k]).toUpperCase(); let fs = 66; x.font = '700 ' + fs + 'px "JetBrains Mono", monospace'; while (x.measureText(t).width > w - 40 && fs > 30) { fs -= 2; x.font = '700 ' + fs + 'px "JetBrains Mono", monospace'; }
           x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = L ? 'rgba(0,0,0,0)' : (NEON[a.k] || [a.col])[0]; x.shadowBlur = L ? 0 : 18; x.fillStyle = L ? 'rgba(30,32,45,.9)' : '#FFFFFF'; x.fillText(t, w / 2, h / 2); };
         const wt = cv(1024, 120, wFn(false)); const wtL = cv(1024, 120, wFn(true));
-        const wm = new T.Mesh(new T.PlaneGeometry(4.3, 0.5), new T.MeshBasicMaterial({ map: wt, transparent: true, depthWrite: false })); wm.userData.tx = [wt, wtL]; wordMs.push(wm); wm.rotation.x = -Math.PI / 2; wm.renderOrder = 2;
+        const wm = new T.Mesh(new T.PlaneGeometry(4.3, 0.5), new T.MeshBasicMaterial({ map: wt, transparent: true, depthWrite: false })); wm.userData.tx = [wt, wtL]; wordMs.push(wm); wm.visible = false; wm.rotation.x = -Math.PI / 2; wm.renderOrder = 2;
         const wg = new T.Group(); wg.add(wm); wg.position.set(Math.cos(ang) * 9.85, 0.045, Math.sin(ang) * 9.85); world.add(wg); facers.push(wg);
       }
     });
@@ -195,14 +196,14 @@ class Component extends DCLogic {
     });
     // labels
     const ROLE = { luna: 'CMO', theo: 'Strategist', mika: 'Brand designer', nadia: 'Media buyer', adam: 'Creator', priya: 'Scheduler', amara: 'Analyst', lina: 'Community', kai: 'Search', selin: 'Publicist', malik: 'Talent agent' };
-    const mkLabels = () => { const L = self.labelsEl; if (!L || Object.keys(lbls).length) return; L.innerHTML = ''; D.agents.forEach(a => { const d = document.createElement('button'); d.className = 'lb'; d.setAttribute('aria-label', 'Open ' + a.name);
+    const mkLabels = () => { const L = self.labelsEl; if (!L || Object.keys(lbls).length) return; L.innerHTML = ''; D.agents.forEach(a => { const d = document.createElement('button'); d.className = 'lb'; d.style.setProperty('--lc', a.col); d.setAttribute('aria-label', 'Open ' + a.name);
       d.innerHTML = '<i style="background:' + a.col + ';color:' + a.col + '"></i><b>' + a.name + '</b><span>' + ROLE[a.k] + '</span><em style="display:none"></em>';
       d.addEventListener('click', () => self.open('profile', a.k)); d.addEventListener('mouseenter', () => { if (!self.state.scr) self.setState({ hov: a.k }); }); L.appendChild(d); lbls[a.k] = d; }); if (self.syncBadges) self.syncBadges(); };
     this.syncBadges = () => { const B = this.badges || {}; Object.keys(lbls).forEach(k => { const em = lbls[k].querySelector('em'); const n = B[k] || 0; em.style.display = n ? 'flex' : 'none'; em.textContent = n; }); };
     mkLabels();
     // camera: user-driven only
     const P0 = 0.47; let touched = false;
-    const D0 = () => { const w = host.clientWidth || 1200, h = host.clientHeight || 800; const tv = Math.tan(cam.fov * Math.PI / 360); const asp = w / h; const F = w < 760 ? 0.97 : (w < 1100 ? 0.8 : 0.6); const dh = 11.3 / (F * tv * asp); const dv = (11 * Math.sin(P0) + 4.4) / (tv * 0.86); return Math.max(dh, w < 760 ? 0 : dv * 0.82); };
+    const D0 = () => { const w = host.clientWidth || 1200, h = host.clientHeight || 800; const tv = Math.tan(cam.fov * Math.PI / 360); const asp = w / h; const F = w < 760 ? 0.97 : (w < 1100 ? 0.74 : 0.52); const dh = 11.3 / (F * tv * asp); const dv = (11 * Math.sin(P0) + 4.4) / (tv * 0.86); return Math.max(dh, w < 760 ? 0 : dv * 0.82); };
     const Y0 = Math.PI / 10;
     const C = { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0, ty: 1.0 };
     const G = Object.assign({}, C);
@@ -241,9 +242,9 @@ class Component extends DCLogic {
       const want = (self.state.actOpen && W0 >= 1100) ? 165 : 0; C.vo = (C.vo || 0) + (want - (C.vo || 0)) * 0.08; if (Math.abs(C.vo) > 0.5) cam.setViewOffset(W0, H0, C.vo, 0, W0, H0); else cam.clearViewOffset();
       R.render(scene, cam);
       const scr = sprites.map(sp => { const u = sp.userData; v3.copy(sp.position); world.localToWorld(v3); const depth = v3.distanceTo(cam.position); const b = v3.clone().project(cam); v3.y += u.h * u.s; const tp = v3.clone().project(cam); const ar = u.ar || 0.42; const hpx = ((tp.y - b.y) / 2) * H0 * -1; return { k: u.k, depth, x: (b.x + 1) / 2 * W0, yb: (1 - b.y) / 2 * H0, yt: (1 - tp.y) / 2 * H0, w: Math.abs(hpx) * ar }; });
-      scr.forEach(o => { const lb = lbls[o.k]; if (!lb) return; const s = Math.max(0.62, Math.min(1.05, 38 / o.depth)) * (W0 < 760 ? 0.85 : 1); const lw = lb.offsetWidth * s, lh = lb.offsetHeight * s; const lx = o.x; const hits = yy => scr.some(p => { if (p.k === o.k) return false; const headTop = p.yt - 4, headBot = p.yt + (p.yb - p.yt) * 0.3; return lx + lw / 2 > p.x - p.w * 0.5 && lx - lw / 2 < p.x + p.w * 0.5 && yy + lh > headTop && yy < headBot; }); let ly = o.yb + 4; if (hits(ly)) { const alt = o.yb + lh + 10; if (!hits(alt)) ly = alt; }
-        let hide = self.state.hov === o.k; const fade = hits(ly);
-        lb.style.transform = 'translate(' + (lx - lb.offsetWidth / 2).toFixed(1) + 'px,' + (ly).toFixed(1) + 'px) scale(' + s.toFixed(3) + ')'; lb.style.opacity = hide ? '0' : (fade ? '0.18' : '1'); lb.style.pointerEvents = hide || fade ? 'none' : 'auto'; lb.style.zIndex = String(1000 - Math.round(o.depth * 10)); });
+      scr.forEach(o => { const lb = lbls[o.k]; if (!lb) return; const s = Math.max(0.62, Math.min(1.05, 38 / o.depth)) * (W0 < 760 ? 0.85 : 1); const lw = lb.offsetWidth * s, lh = lb.offsetHeight * s; const ka = AGM2[o.k]; let ang2 = ka ? angM(ka) + 0.3 : 0; let fr = MED; if (o.k === 'luna') { const cl = world.worldToLocal(cam.position.clone()); ang2 = Math.atan2(cl.z, cl.x); fr = 2.7; } v3.set(Math.cos(ang2) * fr, 0.05, Math.sin(ang2) * fr); world.localToWorld(v3); v3.project(cam); const lx = (v3.x + 1) / 2 * W0; const fy = (1 - v3.y) / 2 * H0; const hits = yy => scr.some(p => { if (p.k === o.k) return false; const headTop = p.yt - 4, headBot = p.yt + (p.yb - p.yt) * 0.3; return lx + lw / 2 > p.x - p.w * 0.5 && lx - lw / 2 < p.x + p.w * 0.5 && yy + lh > headTop && yy < headBot; }); const ly = fy - lh / 2;
+        let hide = self.state.hov === o.k; const fade = scr.some(p => p.k !== o.k && p.depth < o.depth && lx + lw / 2 > p.x - p.w * 0.45 && lx - lw / 2 < p.x + p.w * 0.45 && ly + lh > p.yt && ly < p.yt + (p.yb - p.yt) * 0.3);
+        lb.style.transform = 'translate(' + (lx - lb.offsetWidth / 2).toFixed(1) + 'px,' + (ly).toFixed(1) + 'px) scale(' + s.toFixed(3) + ')'; lb.style.opacity = hide ? '0' : (fade ? '0.5' : '1'); lb.style.pointerEvents = hide || fade ? 'none' : 'auto'; lb.style.zIndex = String(1000 - Math.round(o.depth * 10)); });
       if (self.state.hov && self.hcEl) { const sp = sprites.find(s => s.userData.k === self.state.hov); if (sp) { v3.copy(sp.position); v3.y += sp.userData.h * 1.18; world.localToWorld(v3); v3.project(cam); let x = (v3.x + 1) / 2 * W0, y = (1 - v3.y) / 2 * H0; const cw = self.hcEl.offsetWidth, ch = self.hcEl.offsetHeight; x = Math.max(10, Math.min(W0 - cw - 10, x - cw / 2)); y = Math.max(80, Math.min(H0 - ch - 10, y - ch - 4)); self.hcEl.style.transform = 'translate(' + x.toFixed(0) + 'px,' + y.toFixed(0) + 'px)'; } }
       raf = requestAnimationFrame(loop);
     };
