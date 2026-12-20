@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Plan and usage</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+
+.meter-ring{width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.meter-ring>div{width:118px;height:118px;border-radius:50%;background:#17120f;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.plan{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:20px;border:1px solid rgba(255,236,214,.12);background:rgba(255,244,230,.03)}
+.plan.cur{border-color:rgba(126,232,193,.5);background:rgba(126,232,193,.05)}
+.plan.best{border-color:rgba(255,107,61,.55);background:rgba(255,107,61,.07);box-shadow:0 0 40px rgba(255,107,61,.12)}
+.plan ul{margin:0;padding:0 0 0 18px;font-size:13px;line-height:1.7;color:#d9d1c5}
+.days{display:flex;align-items:flex-end;gap:4px;height:120px}
+.days span{flex:1;border-radius:4px 4px 0 0;background:rgba(255,155,107,.55)}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M16 15h2"/><path d="M6 6l9-3 1.5 3"/></svg></span><span style="font-size: 17px; font-weight: 800">Plan and usage</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip">Billed monthly · cancel any time</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><a href="Main.dc.html" aria-label="Close and go back home" class="icb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+  <div style="flex: 1 1 420px; min-width: 0"><div class="eyebrow">{{who}}</div><h1 class="display mod-h1" style="margin: 8px 0 0; font-size: 40px; font-weight: 700">Plan and usage</h1><p class="sub mod-sub" style="margin: 10px 0 0; font-size: 15px; max-width: 620px">Your agents run on AI tokens. Each plan includes a monthly allowance; see what uses it, top up, or upgrade any time.</p></div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="ghost sm" onClick="{{toPlans}}">Compare plans</button><button class="btn sm" onClick="{{toTopup}}">Top up tokens</button></div>
+</div>
+
+<div class="tabs" role="tablist" style="margin: 24px 0 18px"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="4"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+
+<sc-if value="{{t_usage}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+    <section class="card hl" style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap">
+      <div class="meter-ring" style="{{ring}}"><div><div class="num" style="font-size: 28px">{{pct}}</div><div class="sub" style="font-size: 11px">used</div></div></div>
+      <div style="flex: 1 1 180px; min-width: 0"><div class="mono" style="color: #8f877b">{{planName}} plan</div><div class="num" style="font-size: 24px; margin-top: 6px">{{usedLabel}}</div><div class="sub">of {{allowLabel}} tokens this month</div><div style="font-size: 13px; margin-top: 10px; color: #ffd88a; font-weight: 700">{{forecast}}</div><div class="sub" style="font-size: 12px; margin-top: 4px">Resets {{reset}}</div></div>
+    </section>
+    <section class="card">
+      <h2 class="h2">This month, day by day</h2>
+      <div class="days" style="margin-top: 16px"><sc-for list="{{daily}}" as="d" hint-placeholder-count="15"><span style="{{d.s}}"></span></sc-for></div>
+      <div style="display: flex; justify-content: space-between; font-size: 11px; color: #8f877b; margin-top: 6px"><span>Dec 1</span><span>Today</span><span>Dec 31</span></div>
+      <div class="sub" style="font-size: 12px; margin-top: 10px">{{peakNote}}</div>
+    </section>
+  </div>
+  <section class="card" style="margin-top: 16px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">What uses your tokens</h2><span class="sub" style="font-size: 12px">By agent, this month</span></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px"><sc-for list="{{byAgent}}" as="a" hint-placeholder-count="6"><div style="display: grid; grid-template-columns: 34px 150px minmax(0, 1fr) 70px; gap: 10px; align-items: center; font-size: 13px"><img src="{{a.img}}" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover"><span><b>{{a.name}}</b><span style="display: block; font-size: 11px; color: #8f877b">{{a.what}}</span></span><div class="bar" style="height: 8px"><div style="{{a.w}}"></div></div><b style="text-align: right">{{a.v}}</b></div></sc-for></div>
+  </section>
+  <section class="card" style="margin-top: 16px">
+    <h2 class="h2">Ways to use less</h2>
+    <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px"><sc-for list="{{tips}}" as="t" hint-placeholder-count="3"><div class="inset" style="display: flex; gap: 12px; align-items: center; padding: 12px 14px; flex-wrap: wrap"><div style="flex: 1 1 260px"><b style="font-size: 14px">{{t.t}}</b><div class="sub" style="font-size: 12px">{{t.d}}</div></div><span class="chip ok">{{t.save}}</span><button class="{{t.btnCls}}" onClick="{{t.go}}">{{t.btn}}</button></div></sc-for></div>
+  </section>
+</sc-if>
+
+<sc-if value="{{t_plans}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px"><span class="sub">Prices in EGP. Change or cancel any time; upgrades start right away with a prorated charge.</span><div class="seg"><sc-for list="{{cycles}}" as="c" hint-placeholder-count="2"><button class="{{c.cls}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for></div></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+    <sc-for list="{{plans}}" as="p" hint-placeholder-count="3">
+      <article class="{{p.cls}}">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><b style="font-size: 18px">{{p.name}}</b><span class="{{p.tagCls}}">{{p.tag}}</span></div>
+        <div><span class="num" style="font-size: 28px">{{p.price}}</span><span class="sub"> {{p.per}}</span></div>
+        <div style="font-size: 13px; font-weight: 800; color: #ffd88a">{{p.tokens}}</div>
+        <ul><sc-for list="{{p.feats}}" as="f" hint-placeholder-count="4"><li>{{f.t}}</li></sc-for></ul>
+        <button class="{{p.btnCls}}" onClick="{{p.pick}}" style="margin-top: auto">{{p.btn}}</button>
+      </article>
+    </sc-for>
+  </div>
+  <sc-if value="{{confirming}}" hint-placeholder-val="{{ false }}">
+    <section class="card hl fi" style="margin-top: 16px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap"><div style="flex: 1 1 320px"><b style="font-size: 16px">Upgrade to {{target}}?</b><div class="sub" style="margin-top: 4px">{{confirmNote}}</div></div><button class="ghost sm" onClick="{{cancelUp}}">Not now</button><button class="btn sm" onClick="{{doUp}}">Confirm upgrade</button></section>
+  </sc-if>
+  <sc-if value="{{upgraded}}" hint-placeholder-val="{{ false }}"><section class="card fi" style="margin-top: 16px; display: flex; gap: 12px; align-items: center"><span class="chip ok">Done</span><span style="font-size: 14px">You are on {{planName}} now. Your new token allowance is live.</span></section></sc-if>
+</sc-if>
+
+<sc-if value="{{t_topup}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+    <sc-for list="{{packs}}" as="k" hint-placeholder-count="3"><article class="{{k.cls}}"><b style="font-size: 18px">{{k.n}}</b><div class="num" style="font-size: 26px">{{k.price}}</div><div class="sub" style="font-size: 13px">{{k.d}}</div><button class="{{k.btnCls}}" onClick="{{k.buy}}" style="margin-top: auto">{{k.btn}}</button></article></sc-for>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 16px">
+    <section class="card"><h2 class="h2">Controls</h2><div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px"><sc-for list="{{ctrls}}" as="c" hint-placeholder-count="4"><div class="inset" style="display: flex; gap: 12px; align-items: center; padding: 10px 12px"><div style="flex: 1"><div style="font-weight: 700; font-size: 14px">{{c.n}}</div><div class="sub" style="font-size: 12px">{{c.d}}</div></div><button class="tg {{c.cls}}" onClick="{{c.toggle}}" aria-label="{{c.n}}"><span></span></button></div></sc-for></div></section>
+    <section class="card"><h2 class="h2">When tokens run out</h2><div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px; font-size: 14px"><div class="inset" style="padding: 10px 12px">Agents finish the task they are on, then pause new work.</div><div class="inset" style="padding: 10px 12px">Approvals, chat with your lead agent and your data stay available.</div><div class="inset" style="padding: 10px 12px">Nothing in escrow or already scheduled is affected.</div></div></section>
+  </div>
+</sc-if>
+
+<sc-if value="{{t_billing}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+    <section class="card"><h2 class="h2">Payment method</h2><div class="inset" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; margin-top: 12px"><span><b>{{payMethod}}</b><span class="sub" style="display: block; font-size: 12px">Next charge {{nextCharge}}</span></span><button class="ghost sm">Change</button></div></section>
+    <section class="card"><h2 class="h2">Billing details</h2><div class="sub" style="margin-top: 10px; font-size: 14px; line-height: 1.6">{{billTo}}</div><button class="ghost sm" style="margin-top: 12px">Edit</button></section>
+  </div>
+  <section class="card scroll-x" style="margin-top: 16px"><table class="t" style="min-width: 560px"><thead><tr><th>Date</th><th>Item</th><th>Amount</th><th>Status</th></tr></thead><tbody><sc-for list="{{invoices}}" as="i" hint-placeholder-count="4"><tr><td>{{i.d}}</td><td><b>{{i.n}}</b></td><td>{{i.a}}</td><td><span class="chip ok">Paid</span></td></tr></sc-for></tbody></table></section>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"side":{"editor":"enum","options":["brand","creator"],"default":"brand"},"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: ['usage', 'plans', 'topup', 'billing'].includes(p.tab) ? p.tab : 'usage', plan: null, confirm: null, upgraded: false, yearly: false, bought: {}, ct: {}, tp: {} }; }
+  renderVals() {
+    const S = this.state, PR = this.props, cr = PR.side === 'creator', emb = !!PR.onClose;
+    const D = {"brand": {"who": "Nile Roast Coffee · Growth plan", "cur": 1, "used": 1240000, "reset": "Jan 1 · in 17 days", "pay": "Visa •••• 4021", "next": "Jan 1", "bill": "Nile Roast Coffee LLC, 12 Baghdad St, Heliopolis, Cairo, Tax ID 528-114-902", "cap": "EGP 3,000 a month on top-ups", "peak": "Peaks on Mondays when the Analyst writes the weekly memo and the Media buyer rebalances budgets.", "daily": [52, 61, 48, 90, 66, 58, 41, 39, 102, 74, 70, 63, 55, 47, 112, 80, 79], "agents": [["Talent agent", "Ranking creators, A2A deals", 284000, "/_blob/bb86aa013ee9d82a52669221dd3bcd6f"], ["Media buyer", "Daily optimization", 231000, "/_blob/92a0a4427925619316cb3efda1afa5f5"], ["Content studio", "Generating variants", 198000, "/_blob/a77dbd651bae06da44bc7d1deefd7e09"], ["Sana", "Briefing you and the team", 176000, "/_blob/42c561cd1db7a6e79ec960de8acf3ccc"], ["Analyst", "Memos and market intel", 142000, "/_blob/e05ef1d7be45b20f8416e7d8f06b6a37"], ["Community", "Replies and inbox", 96000, "/_blob/fe44eece75564c45250ca8703321a242"], ["Others", "5 agents", 113000, "/_blob/5668c5f208e69030d86b06d4975d12df"]], "tips": [["Analyst: market scan weekly instead of daily", "You read the Friday digest anyway", "~60k / month"], ["Content studio: 3 variants instead of 6", "Your top variant is in the first 3 in 92% of tests", "~45k / month"], ["Community: draft replies only for comments with questions", "Skips emoji-only comments", "~25k / month"]], "plans": [["Starter", "EGP 1,900", "EGP 19,000", 400000, ["5 agents", "1 brand", "Co-pilot only", "Email support"], 0], ["Growth", "EGP 6,900", "EGP 69,000", 2000000, ["All 11 agents", "Autopilot for agents", "Creator marketplace and A2A", "WhatsApp approvals"], 0], ["Pro", "EGP 14,900", "EGP 149,000", 6000000, ["Everything in Growth", "3 brands or personal brands", "Market intelligence, daily", "Priority support and onboarding call"], 1]], "packs": [["500k tokens", 500000, "EGP 900", "About 4 more days of normal use"], ["2M tokens", 2000000, "EGP 3,200", "Best for a launch month"], ["5M tokens", 5000000, "EGP 7,000", "For campaigns with many creators"]], "invoices": [["Dec 1", "Growth plan, December", "EGP 6,900"], ["Nov 18", "Top-up, 500k tokens", "EGP 900"], ["Nov 1", "Growth plan, November", "EGP 6,900"], ["Oct 1", "Growth plan, October", "EGP 6,900"]]}, "creator": {"who": "Mariam Adel · Creator Pro", "cur": 1, "used": 286000, "reset": "Jan 1 · in 17 days", "pay": "InstaPay · mariam@instapay", "next": "Jan 1", "bill": "Mariam Adel, Cairo, Tax ID 771-203-118", "cap": "EGP 500 a month on top-ups", "peak": "Peaks on shoot days, when the Producer writes shot lists and checks drafts.", "daily": [12, 18, 14, 22, 30, 16, 9, 11, 26, 19, 17, 15, 21, 13, 34, 24, 25], "agents": [["Zain", "Negotiating and briefing the team", 92000, "/_blob/a37a1e7d9a79be8da233ed397847fa2a"], ["Producer", "Shot lists and draft checks", 61000, "/_blob/4fc4fc497f92d4dd002f3b2a0a80644c"], ["Sales scout", "Pitches to brand requests", 48000, "/_blob/c580e37094d9b6a49d7bbbd7869babc8"], ["Fan manager", "Replies and DMs", 39000, "/_blob/9f180abc5e07a2f5881fc53894b98cbb"], ["Growth coach", "Stats and trends", 26000, "/_blob/28eb1421bc9ba9bca85461455eab24bb"], ["Accountant", "Invoices and payouts", 6000, "/_blob/9c97a2948b982a975b8e670e4d9201bd"]], "tips": [["Fan manager: reply only to questions", "Skips emoji-only comments", "~15k / month"], ["Sales scout: pitch to requests above 85% fit", "Your acceptance rate is low under 85%", "~12k / month"], ["Growth coach: weekly report instead of daily tips", "Same insights, one message", "~8k / month"]], "plans": [["Free", "EGP 0", "EGP 0", 60000, ["Zain only", "Up to 3 deals a month", "10% creator fee", "Media kit"], 0], ["Creator Pro", "EGP 390", "EGP 3,900", 400000, ["All 7 agents", "Unlimited deals", "5% creator fee", "Content store and storefront"], 1], ["Creator Studio", "EGP 990", "EGP 9,900", 1500000, ["Everything in Pro", "Team seats for an editor or manager", "3% creator fee", "Early payout without fees"], 0]], "packs": [["100k tokens", 100000, "EGP 120", "About a week of normal use"], ["400k tokens", 400000, "EGP 390", "Best for a busy season"], ["1M tokens", 1000000, "EGP 850", "For Ramadan and Eid campaigns"]], "invoices": [["Dec 1", "Creator Pro, December", "EGP 390"], ["Nov 1", "Creator Pro, November", "EGP 390"], ["Oct 1", "Creator Pro, October", "EGP 390"]]}};
+    const d = cr ? D.creator : D.brand;
+    const planIdx = S.plan !== null ? S.plan : d.cur;
+    const plan = d.plans[planIdx];
+    const bonus = Object.keys(S.bought).reduce((s, k) => s + (S.bought[k] ? d.packs[k][1] : 0), 0);
+    const allow = plan[3] + bonus, used = d.used, p = Math.round(used / allow * 100);
+    const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(2).replace(/0$/, '') + 'M' : Math.round(n / 1000) + 'k';
+    const out = {
+      embedded: emb, standalone: !emb, rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(), nav_Main: () => PR.onClose && PR.onClose(),
+      who: d.who, planName: plan[0], pct: p + '%', usedLabel: fmt(used), allowLabel: fmt(allow), reset: d.reset,
+      ring: 'background:conic-gradient(' + (p > 85 ? '#ff7a9c' : p > 65 ? '#ffc857' : '#7ee8c1') + ' ' + p * 3.6 + 'deg,rgba(255,244,230,.08) 0)',
+      forecast: (() => { const runOut = Math.floor(allow / (used / 17)); return runOut < 31 ? 'At this pace you run out around Dec ' + runOut + '. Top up or upgrade to keep agents working.' : 'At this pace you will use about ' + Math.round(used / 17 * 31 / allow * 100) + '% by the end of the month.'; })(),
+      tabs: [['usage', 'Usage'], ['plans', 'Plans'], ['topup', 'Top up and controls'], ['billing', 'Billing']].map(([k, label]) => ({ label, cls: S.tab === k ? 'on' : '', pick: () => this.setState({ tab: k }) })),
+      t_usage: S.tab === 'usage', t_plans: S.tab === 'plans', t_topup: S.tab === 'topup', t_billing: S.tab === 'billing',
+      toPlans: () => this.setState({ tab: 'plans' }), toTopup: () => this.setState({ tab: 'topup' }),
+      daily: d.daily.map(v => ({ s: 'height:' + (v / Math.max(...d.daily) * 100) + '%' })).concat(Array(31 - d.daily.length).fill({ s: 'height:3%;background:rgba(255,244,230,.08)' })),
+      peakNote: d.peak,
+      byAgent: d.agents.map(([name, what, v, img]) => ({ name, what, img, v: fmt(v), w: 'width:' + (v / d.agents[0][2] * 100) + '%;background:#ff9b6b' })),
+      tips: d.tips.map(([t, desc, save], j) => ({ t, d: desc, save, btn: S.tp[j] ? 'Applied' : 'Apply', btnCls: S.tp[j] ? 'chip ok' : 'ghost sm', go: () => this.setState({ tp: { ...S.tp, [j]: true } }) })),
+      cycles: ['Monthly', 'Yearly · 2 months free'].map((label, j) => ({ label, cls: (S.yearly ? 1 : 0) === j ? 'on' : '', pick: () => this.setState({ yearly: j === 1 }) })),
+      plans: d.plans.map(([name, m, y, tok, feats, best], j) => ({ name, price: S.yearly ? y : m, per: S.yearly ? '/ year' : '/ month', tokens: fmt(tok) + ' tokens a month', feats: feats.map(t => ({ t })),
+        cls: 'plan' + (j === planIdx ? ' cur' : best ? ' best' : ''), tag: j === planIdx ? 'Your plan' : best ? 'Most popular' : '', tagCls: j === planIdx ? 'chip ok' : best ? 'chip ai' : '',
+        btn: j === planIdx ? 'Current plan' : j > planIdx ? 'Upgrade' : 'Switch', btnCls: j === planIdx ? 'ghost sm' : j > planIdx ? 'btn sm' : 'ghost sm',
+        pick: () => { if (j !== planIdx) this.setState({ confirm: j, upgraded: false }); } })),
+      confirming: S.confirm !== null, target: S.confirm !== null ? d.plans[S.confirm][0] : '',
+      confirmNote: S.confirm !== null ? 'You pay ' + d.plans[S.confirm][1] + ' a month from today, minus what is left on your current plan. Charged to ' + d.pay + '.' : '',
+      cancelUp: () => this.setState({ confirm: null }), doUp: () => this.setState({ plan: S.confirm, confirm: null, upgraded: true }), upgraded: S.upgraded,
+      packs: d.packs.map(([n, tok, price, desc], j) => ({ n, price, d: desc, cls: 'plan' + (S.bought[j] ? ' cur' : ''), btn: S.bought[j] ? 'Added to this month' : 'Buy', btnCls: S.bought[j] ? 'chip ok' : 'btn sm', buy: () => this.setState({ bought: { ...S.bought, [j]: true } }) })),
+      ctrls: [['Auto top-up', 'Add ' + d.packs[0][0] + ' when 95% is used', 0], ['Alert at 75%', 'In app and WhatsApp', 1], ['Monthly spending cap', d.cap, 1], ['Pause low-priority routines when low', 'Keeps deals and approvals running', 1]].map(([n, desc, on], j) => { const v = S.ct[j] !== undefined ? S.ct[j] : !!on; return { n, d: desc, cls: v ? 'on' : 'off', toggle: () => this.setState({ ct: { ...S.ct, [j]: !v } }) }; }),
+      payMethod: d.pay, nextCharge: d.next, billTo: d.bill, invoices: d.invoices.map(([dt, n, a]) => ({ d: dt, n, a }))
+    };
+    return out;
+  }
+}
+</script>
+</body>
+</html>

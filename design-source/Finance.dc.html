@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marketing P&L</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 15l3-3 2.5 2L17 9.5"/><path d="M14.5 9.5H17V12"/></svg></span><span style="font-size: 17px; font-weight: 800">Marketing P&L</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">13 · Marketing P&L</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Marketing P&L</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Every marketing cost in one place, what each one returns, next month’s budget for one approval, and a report that writes itself.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/e05ef1d7be45b20f8416e7d8f06b6a37" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Analyst agent <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>Books updated hourly · January needs your OK</div></div>
+      <span class="chip ai">Autopilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Analyst</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">EGP 143k</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Spent MTD</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">18%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Of revenue</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">EGP 288k</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Profit after mktg</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask the Analyst, e.g. “What gives the best return?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Analyst agent is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/e05ef1d7be45b20f8416e7d8f06b6a37" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_overview}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px"><div class="inset"><div class="num" style="font-size: 26px">EGP 143k</div><div class="sub">Marketing spend, Dec 1 to 15</div></div><div class="inset"><div class="num" style="font-size: 26px">of 290k</div><div class="sub">December budget · on pace</div></div><div class="inset"><div class="num" style="font-size: 26px">EGP 784k</div><div class="sub">Revenue, same period</div></div><div class="inset"><div class="num" style="font-size: 26px">18%</div><div class="sub">Marketing as % of revenue</div></div><div class="inset"><div class="num" style="font-size: 26px; color: #7ee8c1">EGP 288k</div><div class="sub">Profit after product and marketing</div></div></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 18px">
+    <section class="card scroll-x">
+      <h2 class="h2">Where the money goes</h2><div class="sub" style="margin-top: 4px">Every cost the marketing team creates, in one place</div>
+      <table class="t" style="margin-top: 12px; width: 100%; min-width: 460px"><thead><tr><th scope="col" style="width: 38%">Line</th><th scope="col" style="width: 17%; text-align: end">Budget</th><th scope="col" style="width: 17%; text-align: end">Spent</th><th scope="col" style="width: 28%">Pace</th></tr></thead>
+        <tbody><sc-for list="{{lines}}" as="l" hint-placeholder-count="7"><tr><th scope="row">{{l.n}}<div class="sub">{{l.d}}</div></th><td style="text-align: end; white-space: nowrap">{{l.b}}</td><td style="text-align: end; white-space: nowrap">{{l.s}}</td><td><div class="bar" style="position: relative"><div style="{{l.w}}"></div><span style="position: absolute; top: -3px; bottom: -3px; width: 2px; background: #f6f1e9; left: 48%"></span></div></td></tr></sc-for></tbody></table>
+    </section>
+    <section class="card">
+      <h2 class="h2">Return per activity</h2><div class="sub" style="margin-top: 4px">Extra gross profit for every EGP 1 spent, measured against holdouts and the mix model, not platform claims</div>
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px; font-size: 13px"><sc-for list="{{roi}}" as="r" hint-placeholder-count="7"><div style="display: grid; grid-template-columns: 150px minmax(0, 1fr) 60px; gap: 10px; align-items: center"><span>{{r.n}}</span><div class="bar" style="height: 10px"><div style="{{r.w}}"></div></div><b style="{{r.st}}">{{r.v}}</b></div></sc-for></div>
+      <div class="sub" style="font-size: 12px; margin-top: 12px; color: #ffd88a">Below EGP 1 loses money. Brand statics were paused for that reason.</div>
+    </section>
+  </div>
+  <section class="card" style="margin-top: 18px">
+    <h2 class="h2">Month by month</h2>
+    <div style="display: flex; align-items: flex-end; gap: 18px; height: 170px; margin-top: 16px"><sc-for list="{{months}}" as="m" hint-placeholder-count="4"><div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px"><div style="display: flex; align-items: flex-end; gap: 6px; height: 140px; width: 100%; justify-content: center"><div style="{{m.sp}}" title="Spend"></div><div style="{{m.rv}}" title="Revenue"></div></div><span style="font-size: 11px" class="sub">{{m.l}}</span></div></sc-for></div>
+    <div style="display: flex; gap: 14px; font-size: 12px; margin-top: 10px"><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="background: #ff6b3d"></span>Marketing spend</span><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="background: #7ee8c1"></span>Revenue (÷ 5 to fit)</span><span class="sub">January is the plan</span></div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_plan}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; align-items: start">
+    <section class="card hl">
+      <div style="display: flex; justify-content: space-between; align-items: center"><h2 class="h2">January budget</h2><span class="{{janCls}}">{{janSt}}</span></div>
+      <div class="sub" style="margin-top: 4px">Built by Sana from each agent’s plan. One approval covers it all.</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px; font-size: 13px"><sc-for list="{{jan}}" as="j" hint-placeholder-count="7"><div style="display: flex; justify-content: space-between; gap: 10px"><span>{{j.n}} <span class="sub">· {{j.who}}</span></span><b>{{j.v}}</b></div></sc-for><div style="display: flex; justify-content: space-between; border-top: 1px solid rgba(255,236,214,.1); padding-top: 8px"><b>Total</b><b>EGP 352k</b></div></div>
+      <div class="sub" style="font-size: 12px; margin-top: 10px">Forecast: about 1,660 new subscribers, revenue about EGP 2.2M, marketing 16% of revenue.</div>
+      <button class="btn" onClick="{{approveJan}}" style="margin-top: 14px; width: 100%">{{janBtn}}</button>
+    </section>
+    <section class="card">
+      <h2 class="h2">Who can approve what</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px; font-size: 13px"><div class="inset" style="display: flex; justify-content: space-between"><span>Monthly budget</span><b>Karim (owner)</b></div><div class="inset" style="display: flex; justify-content: space-between"><span>Single move over EGP 10k</span><b>Karim</b></div><div class="inset" style="display: flex; justify-content: space-between"><span>Creator payments over EGP 5k</span><b>Karim or Sherif (finance)</b></div><div class="inset" style="display: flex; justify-content: space-between"><span>Everything under EGP 10k</span><b>Agents, inside guardrails</b></div></div>
+      <div class="sub" style="font-size: 12px; margin-top: 10px">Invoices and receipts sync to your accounting tool every night.</div>
+    </section>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_report}}" hint-placeholder-val="{{ false }}">
+  <section class="card" style="max-width: 860px; margin: 0 auto">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><div><span class="chip ai">Written by Sana · checked by the Analyst</span><h2 class="h2" style="margin-top: 10px">November marketing report</h2><div class="sub">For Karim and investors · Dec 2</div></div><div style="display: flex; gap: 8px"><button class="ghost sm">Download PDF</button><button class="btn sm" onClick="{{share}}">{{shareLabel}}</button></div></div>
+    <div style="margin-top: 18px; font-size: 15px; line-height: 1.7">
+      <p style="margin: 0"><b>Headline:</b> Revenue grew 14% to EGP 1.62M while marketing stayed at 17% of revenue. New subscribers cost EGP 149, down from 158.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 16px 0"><div class="inset"><div class="num" style="font-size: 26px">EGP 1.62M</div><div class="sub">Revenue</div></div><div class="inset"><div class="num" style="font-size: 26px">1,180</div><div class="sub">New customers</div></div><div class="inset"><div class="num" style="font-size: 26px">EGP 149</div><div class="sub">Cost per new customer</div></div><div class="inset"><div class="num" style="font-size: 26px">9.8%</div><div class="sub">Churn</div></div></div>
+      <p style="margin: 0 0 10px"><b>What worked:</b> creator content (a third of revenue in the mix model), the abandoned-checkout flow (+EGP 38k), and search (+19% visits).</p>
+      <p style="margin: 0 0 10px"><b>What didn’t:</b> discount statics lost money and were paused. TikTok reach fell after the Dec 9 feed change.</p>
+      <p style="margin: 0 0 10px"><b>Decisions taken:</b> creator budget up EGP 15k; day-24 reorder reminder proposed; Snapchat test for Saudi Arabia approved.</p>
+      <p style="margin: 0"><b>Next month:</b> Ramadan pre-launch, EGP 352k total budget, target 1,660 new subscribers.</p>
+    </div>
+    <div class="lbl" style="margin-top: 18px">Sends automatically</div>
+    <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip ok">2nd of every month</span><span class="chip ok">Karim · email + WhatsApp</span><span class="chip">Investors · email</span></div>
+  </section>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'overview', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'ana';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['roi|return|worth|best', 'Per EGP 1 spent, customer messages return EGP 11.7 of extra gross profit, creator boosts 3.1, Google 2.6, Meta 2.2, TikTok 2.0. Brand statics returned 0.8 and were paused.'], ['january|budget|next', 'January totals EGP 352k: EGP 250k ads, 62k creators, 14k content, 8k messages and 18k fixed. Forecast about 1,660 new subscribers and EGP 2.2M revenue. One approval covers it.'], ['', 'December so far: EGP 143k of 290k spent, on pace. Revenue EGP 784k, marketing 18% of it, EGP 288k profit after product and marketing costs.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["overview", "Overview"], ["plan", "Next month"], ["report", "Monthly report"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['What gives the best return?', 'What’s in the January budget?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const lines = [['Ads', 'Meta, TikTok, Google, Snap', 205, 98], ['Creators', 'Fees and boosts licenses', 48, 22], ['Content production', 'Studio tokens, shoots, props', 12, 5], ['Customer messages', 'WhatsApp, email, SMS fees', 6, 2.9], ['mavn plan', 'Growth plan', 9, 9], ['Other tools', 'Shopify apps, design tools', 4, 4], ['Freelancers', 'Photographer, translator', 6, 2]]
+      .map(([n, d, b, s]) => ({ n, d, b: 'EGP ' + b + 'k', s: 'EGP ' + s + 'k', w: 'width:' + Math.min(100, s / b * 100) + '%' + (s / b > 0.6 && s / b < 1 ? ';background:linear-gradient(90deg,#ffc857,#ff7a9c)' : '') }));
+    const roi = [['Customer messages', 11.7], ['Creator boosts', 3.1], ['Google search', 2.6], ['Content production', 2.4], ['Meta', 2.2], ['TikTok', 2.0], ['Brand statics (paused)', 0.8]]
+      .map(([n, v]) => ({ n, v: v.toFixed(1), w: 'width:' + Math.min(100, v / 12 * 100) + '%' + (v < 1 ? ';background:#ff8a8a' : ''), st: 'text-align:end;color:' + (v < 1 ? '#ff8a8a' : '#9cf0cf') }));
+    const months = [['Oct', 240, 1420], ['Nov', 275, 1620], ['Dec', 290, 1800], ['Jan (plan)', 352, 2200]].map(([l, s, r]) => ({ l, sp: 'width:28px;border-radius:6px 6px 2px 2px;background:#ff6b3d;height:' + Math.round(s / 3) + 'px', rv: 'width:28px;border-radius:6px 6px 2px 2px;background:#7ee8c1;height:' + Math.round(r / 5 / 3) + 'px' + (l.indexOf('plan') > -1 ? ';opacity:.5' : '') }));
+    const jan = [['Ads', 'Media buyer', 'EGP 250k'], ['Creators', 'Talent agent', 'EGP 62k'], ['Content production', 'Content studio', 'EGP 14k'], ['Customer messages', 'Lifecycle', 'EGP 8k'], ['mavn plan', '', 'EGP 9k'], ['Tools', '', 'EGP 4k'], ['Freelancers', '', 'EGP 5k']].map(([n, who, v]) => ({ n, who: who || 'fixed', v }));
+    const ok = !!S.jok;
+    const out = { lines, roi, months, jan, janCls: ok ? 'chip ok' : 'chip warn', janSt: ok ? 'Approved' : 'Needs your OK', janBtn: ok ? 'Approved · agents notified' : 'Approve January budget', approveJan: () => this.setState({ jok: true }), share: () => this.setState({ shared: true }), shareLabel: S.shared ? 'Shared ✓' : 'Share with investors' };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

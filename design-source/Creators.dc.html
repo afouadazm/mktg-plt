@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Creators</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.5 7.5 16.8l.9-5L4.8 8.3l5-.7z"/><path d="M5 21h14"/></svg></span><span style="font-size: 17px; font-weight: 800">Creators</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">03 · Creators and content</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Creators</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Find, brief and book real creators through agent-to-agent deals, buy ready-made content, or generate it with AI. Money is held in escrow and files unlock only after approval.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/bb86aa013ee9d82a52669221dd3bcd6f" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Talent agent <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>Negotiating 5 deals for the Ramadan brief</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Talent</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">142</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Ranked</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">5</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Negotiating</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">EGP 36</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Est. cost/order</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask the Talent agent, e.g. “Who gives me the cheapest orders for EGP 40k?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Talent agent is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/bb86aa013ee9d82a52669221dd3bcd6f" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_discover}}" hint-placeholder-val="{{ true }}">
+  <div class="inset" style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 12px 16px; margin-bottom: 14px"><span class="mono" style="color: #ffd88a">Two ways to match</span><span style="font-size: 13px; flex: 1 1 300px">You search for creators here, or post a request and creators’ agents pitch you. Either way the agents evaluate and negotiate; you approve.</span><button class="ghost sm" onClick="{{toRequests}}">Your requests · 23 pitches →</button></div>
+  <div class="card hl" style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; padding: 16px 18px">
+    <span style="color: #7ee8c1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+    <div style="flex: 1; min-width: 280px"><div style="font-size: 17px; font-weight: 700">“Arabic coffee and food creators in Cairo who do honest taste tests, under EGP 8k”</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><span class="chip ai">Niche: coffee, food</span><span class="chip ai">Cairo + Alex</span><span class="chip ai">Egyptian Arabic</span><span class="chip ai">Under EGP 8k</span><span class="chip ai">Format: taste test</span><span class="chip ai">Real audience over 90%</span></div></div>
+    <div style="text-align: right"><div class="num" style="font-size: 30px">{{matchCount}}</div><div class="sub">creators, ranked for your brief</div></div>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin: 20px 0 14px">
+    <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap">
+      <button class="{{fBtnCls}}" onClick="{{toggleF}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span style="min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: rgba(0,0,0,.25); display: inline-flex; align-items: center; justify-content: center; font-size: 12px">{{fCount}}</span></button>
+      <div class="seg"><sc-for list="{{filters}}" as="f" hint-placeholder-count="5"><button class="{{f.cls}}" onClick="{{f.pick}}">{{f.label}}</button></sc-for></div>
+    </div>
+    <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap"><span class="sub">Sort</span><div class="seg"><sc-for list="{{sorts}}" as="s" hint-placeholder-count="3"><button class="{{s.cls}}" onClick="{{s.pick}}">{{s.label}}</button></sc-for></div><span class="chip ok">{{briefCount}} in brief</span></div>
+  </div>
+  <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px"><sc-for list="{{applied}}" as="a" hint-placeholder-count="4"><button class="chip ai" onClick="{{a.rm}}" style="cursor: pointer">{{a.label}} <span style="opacity: .7">✕</span></button></sc-for></div>
+  <sc-if value="{{fOpen}}" hint-placeholder-val="{{ false }}">
+    <section class="card rise" style="margin-bottom: 18px; padding: 22px; border-color: rgba(255,236,214,.18); background: rgba(30,24,20,.96)">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><div><h2 class="h2">Filter creators</h2><div class="sub" style="margin-top: 4px">Pick only what matters to you. The Talent agent fills in the rest from your brief.</div></div><div style="display: flex; gap: 10px; align-items: center"><span class="sub">Let the agent decide the rest</span><button class="tg {{autoCls}}" onClick="{{toggleAuto}}" aria-label="Let the agent decide"><span></span></button></div></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px 26px; margin-top: 20px">
+        <sc-for list="{{facets}}" as="f" hint-placeholder-count="12">
+          <div><div class="mono" style="color: #b3aa9c; margin-bottom: 9px">{{f.name}}</div><div style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{f.opts}}" as="o" hint-placeholder-count="4"><button class="{{o.cls}}" onClick="{{o.pick}}" style="cursor: pointer">{{o.label}}</button></sc-for></div></div>
+        </sc-for>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255,236,214,.08); flex-wrap: wrap"><button class="ghost" onClick="{{resetF}}">Reset</button><button class="btn" onClick="{{toggleF}}">Show {{matchCount}} creators</button></div>
+    </section>
+  </sc-if>
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px">
+    <sc-for list="{{creators}}" as="c" hint-placeholder-count="6">
+      <article class="card" style="padding: 12px; border-radius: 30px">
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+          <sc-for list="{{c.tiles}}" as="x" hint-placeholder-count="3"><div class="tile" style="{{x.bg}}"><div class="cap" style="font-size: 12px">{{x.cap}}</div><div class="meta"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>{{x.views}}</div></div></sc-for>
+        </div>
+        <div style="padding: 0 8px 6px">
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; margin-top: -26px; position: relative">
+            <div style="{{c.avatar}}">{{c.ini}}</div>
+            <div class="ring" style="{{c.ring}}"><b>{{c.match}}</b></div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 6px; margin-top: 10px"><span style="font-weight: 800; font-size: 18px">{{c.name}}</span><sc-if value="{{c.verified}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.2 3 1.2 3-2.8 1.6-.9 3.1-3.2-.3L12 22l-2.4-2.1-3.2.3-.9-3.1L2.7 15.5l1.2-3-1.2-3 2.8-1.6.9-3.1 3.2.3z" fill="#6cc7ff" stroke="none"/><path d="M8 12l3 3 5-6" stroke="#fff" stroke-width="2"/></svg></sc-if></div>
+          <div class="sub" style="margin-top: 2px">{{c.handle}} · {{c.city}}</div>
+          <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><sc-for list="{{c.tags}}" as="g" hint-placeholder-count="3"><span class="chip">{{g.t}}</span></sc-for></div>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px">
+            <div class="inset" style="padding: 10px"><div class="num" style="font-size: 17px">{{c.reach}}</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 700">Followers</div></div>
+            <div class="inset" style="padding: 10px"><div class="num" style="font-size: 17px">{{c.er}}</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 700">Engagement</div></div>
+            <div class="inset" style="padding: 10px"><div class="num" style="font-size: 17px">{{c.from}}</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 700">From</div></div>
+          </div>
+          <div style="font-size: 12px; color: #ffd2bd; margin-top: 12px; line-height: 1.5"><b>Talent agent:</b> {{c.why}}</div>
+          <div style="display: flex; gap: 8px; margin-top: 14px"><button type="button" class="lnk ghost sm"   style="flex: 1" onClick="{{nav_CreatorProfile}}">View profile</button><button class="{{c.btnCls}}" onClick="{{c.add}}" style="flex: 1">{{c.btn}}</button></div>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_requests}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><div><h2 class="h2">Your requests</h2><div class="sub" style="margin-top: 4px">Posted to the marketplace. Creators’ agents pitch you; the Talent agent evaluates every pitch first.</div></div><button class="btn sm" onClick="{{postReq}}">{{postLabel}}</button></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 16px">
+    <sc-for list="{{reqs}}" as="r" hint-placeholder-count="3"><button onClick="{{r.pick}}" style="{{r.box}}"><div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><b style="font-size: 15px">{{r.title}}</b><span class="{{r.cls}}">{{r.st}}</span></div><div class="sub" style="font-size: 12px; margin-top: 6px">{{r.meta}}</div><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><span class="chip">{{r.seen}}</span><span class="chip ai">{{r.pitches}}</span></div></button></sc-for>
+  </div>
+  <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 24px; flex-wrap: wrap"><h2 class="h2">Pitches for {{reqTitle}}</h2><span class="sub">Ranked by the Talent agent · your budget cap stays private</span></div>
+  <div class="stagger" style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px">
+    <sc-for list="{{pitches}}" as="p" hint-placeholder-count="4">
+      <article class="card" style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; padding: 16px 18px">
+        <span style="{{p.av}}">{{p.ini}}</span>
+        <div style="flex: 1 1 280px; min-width: 0"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><b>{{p.name}}</b><span class="chip">{{p.fit}} fit</span><span class="sub" style="font-size: 12px">pitched by {{p.agent}}</span></div><div style="font-size: 13px; color: #d9d1c5; margin-top: 6px">“{{p.pitch}}”</div><div class="sub" style="font-size: 12px; margin-top: 6px"><b style="color: #ffd88a">Talent agent:</b> {{p.eval}}</div></div>
+        <div style="text-align: right; min-width: 110px"><div class="num" style="font-size: 18px">{{p.ask}}</div><div class="sub" style="font-size: 11px">asking</div></div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap"><button class="ghost sm" onClick="{{p.pass}}">{{p.passLabel}}</button><button class="{{p.goCls}}" onClick="{{p.go}}">{{p.goLabel}}</button></div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_deals}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; padding: 16px 18px"><span class="chip ai">Live A2A</span><span style="flex: 1 1 300px; font-size: 14px">Your Talent agent and Mariam’s agent Zain agreed on EGP 6,500. Watch how they got there, then approve.</span><button class="btn sm" onClick="{{watchA2A}}">Watch and approve</button></div>
+  <section class="card" style="margin-bottom: 18px; padding: 20px 22px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><div><div class="eyebrow">Agent-to-agent · deal room</div><h2 class="h2" style="margin-top: 6px">Nile Roast × {{sel.full}}</h2></div><span class="mono" style="color: #8f877b">Each side keeps its own rules · nothing binding moves without a person</span></div>
+    <div style="display: flex; align-items: center; gap: 16px; margin-top: 18px; flex-wrap: wrap">
+      <div style="display: flex; align-items: center; gap: 10px"><span class="mini-orb" style="width: 38px; height: 38px"></span><span style="width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle at 32% 28%,#fff,#ffc857 42%,#1c0f08); margin-left: -16px; box-shadow: 0 0 0 2px #17120f"></span><div><div class="mono" style="color: #b3aa9c">Your team</div><div style="font-weight: 800; font-size: 14px">Talent agent + Sana</div></div></div>
+      <div style="flex: 1; min-width: 200px; position: relative; height: 34px; display: flex; align-items: center; justify-content: center"><div style="position: absolute; left: 0; right: 0; top: 16px; height: 2px; background: linear-gradient(90deg,#ff9b6b,#7ee8c1,#ff7a9c)"></div><span class="chip ai" style="position: relative; background: #17120f">Room steward</span></div>
+      <div style="display: flex; align-items: center; gap: 10px"><div style="text-align: right"><div class="mono" style="color: #b3aa9c">Their team</div><div style="font-weight: 800; font-size: 14px">{{sel.first}}'s agent</div></div><span style="{{sel.av}}">{{sel.ini}}</span></div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; margin-top: 18px">
+      <sc-for list="{{sel.rooms}}" as="r" hint-placeholder-count="8"><div style="{{r.box}}"><div class="mono" style="{{r.nStyle}}">{{r.n}}</div><div style="font-weight: 800; font-size: 14px; margin-top: 6px">{{r.name}}</div><div style="font-size: 11px; margin-top: 2px; {{r.subStyle}}">{{r.sub}}</div></div></sc-for>
+    </div>
+  </section>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 18px; align-items: start">
+    <div class="card hl">
+      <div style="display: flex; justify-content: space-between; align-items: center"><span class="chip ai">Brief written by the Talent agent</span><button class="ghost sm">Edit</button></div>
+      <h2 class="h2" style="margin-top: 14px">Ramadan blend launch</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; font-size: 14px">
+        <div><span class="lbl">Objective</span>2,000 Ramadan-blend orders</div>
+        <div><span class="lbl">Budget</span>EGP 40k creators + 60k boosts</div>
+        <div><span class="lbl">Deliverables each</span>2 Reels + 3 Stories</div>
+        <div><span class="lbl">Live window</span>Feb 10 to Mar 1</div>
+        <div><span class="lbl">Rights</span>Paid ads, 3 months, Egypt</div>
+        <div><span class="lbl">Audience</span>Cairo, 22 to 40, home brewers</div>
+      </div>
+      <div class="lbl" style="margin-top: 16px">Must include</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip">Bag on screen 5s+</span><span class="chip">“Roasted 48h ago”</span><span class="chip">#ad + partner tag</span><span class="chip">Suhoor setting</span></div>
+      <div class="lbl" style="margin-top: 16px">Brand kit attached</div>
+      <div class="inset" style="display: flex; gap: 12px; align-items: center; padding: 12px; flex-wrap: wrap">
+        <span style="width: 42px; height: 42px; border-radius: 50%; background: #1d4b3c; color: #f2c879; display: flex; align-items: center; justify-content: center; font: 800 14px 'Plus Jakarta Sans',sans-serif; flex: none">NR</span>
+        <div style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 5px; background: #1d4b3c"></span><span style="width: 18px; height: 18px; border-radius: 5px; background: #f2c879"></span><span style="width: 18px; height: 18px; border-radius: 5px; background: #f6f1e9"></span><span style="width: 18px; height: 18px; border-radius: 5px; background: #3a2418"></span></div>
+        <div style="flex: 1 1 160px; min-width: 0"><div style="font-weight: 800; font-size: 13px">Kit v3 · 6 of 7 sections</div><div class="sub" style="font-size: 12px">Logos, voice, photo style, end cards, 3 reference posts</div></div>
+        <button class="ghost sm" onClick="{{openKit}}">Edit kit</button>
+      </div>
+      <div class="sub" style="margin-top: 8px; font-size: 12px">Shared with each creator’s agent with the brief. Drafts are scored for brand fit (logo, colors, claims, #ad) before you see them.</div>
+      <div class="lbl" style="margin-top: 16px">Pipeline for this brief</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip">14 matched</span><span class="chip ai">5 negotiating</span><span class="chip ok">1 signed</span><span class="chip">EGP 6.5k committed</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px">
+      <sc-for list="{{deals}}" as="d" hint-placeholder-count="4">
+        <button onClick="{{d.pick}}" class="card" style="{{d.style}}">
+          <div style="{{d.avatar}}">{{d.ini}}</div>
+          <div style="flex: 1; min-width: 0; text-align: left"><div style="font-weight: 800">{{d.name}}</div><div class="sub">{{d.status}}</div></div>
+          <div style="text-align: right"><div class="num" style="font-size: 17px">{{d.price}}</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 700">{{d.round}}</div></div>
+        </button>
+      </sc-for>
+    </div>
+  </div>
+  <div class="card" style="margin-top: 18px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><div><h2 class="h2">Agent-to-agent negotiation</h2><div class="sub" style="margin-top: 4px">Your Talent agent and {{sel.first}}'s agent, each inside their owner's rules. You can take over any time.</div></div><span class="chip ai">{{sel.round}}</span></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px">
+      <sc-for list="{{sel.thread}}" as="m" hint-placeholder-count="3"><div style="{{m.style}}"><div style="font-size: 11px; font-weight: 800; letter-spacing: .08em; color: #b3aa9c; margin-bottom: 4px">{{m.who}}</div><div style="font-size: 14px; line-height: 1.55">{{m.text}}</div></div></sc-for>
+    </div>
+    <div class="inset" style="margin-top: 16px; font-size: 14px; line-height: 1.55"><b>Terms on the table:</b> {{sel.terms}}</div>
+    <sc-if value="{{sel.open}}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap"><button class="ghost">Take over</button><button class="ghost">Counter</button><button class="btn" onClick="{{confirm}}">Confirm and fund escrow</button></div></sc-if>
+    <sc-if value="{{sel.done}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 12px; align-items: center; margin-top: 16px; flex-wrap: wrap"><span class="chip ok">Signed · money held in escrow</span><button type="button" class="lnk ghost sm" onClick="{{nav_Pipeline}}">Track in pipeline</button></div></sc-if>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_store}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px"><span class="chip ai">Picked for Nile Roast</span><span class="chip">B-roll</span><span class="chip">Lifestyle photos</span><span class="chip">UGC templates</span><span class="chip">Voice-overs</span><span class="chip">Motion templates</span></div>
+  <div style="columns: 4 240px; column-gap: 16px">
+    <sc-for list="{{store}}" as="s" hint-placeholder-count="8">
+      <article class="card" style="padding: 10px; border-radius: 26px; break-inside: avoid; margin-bottom: 16px">
+        <div class="tile" style="{{s.bg}}">
+          <div class="wm">{{s.wm}}</div>
+          <div style="position: absolute; left: 10px; top: 10px; display: flex; gap: 6px"><span class="chip" style="background: rgba(0,0,0,.45)">{{s.fmt}}</span></div>
+          <div style="display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; background: rgba(0,0,0,.5); padding: 6px 10px; border-radius: 999px; align-self: flex-start"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{{s.lock}}</div>
+        </div>
+        <div style="padding: 12px 6px 6px">
+          <div style="font-weight: 800">{{s.title}}</div><div class="sub">{{s.by}}</div>
+          <div style="font-size: 12px; color: #ffd2bd; margin-top: 8px">Customize: {{s.custom}}</div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px"><div><div class="num" style="font-size: 17px">{{s.price}}</div><div style="font-size: 11px; color: #b3aa9c">{{s.lic}}</div></div><button class="{{s.btnCls}}" onClick="{{s.buy}}">{{s.cta}}</button></div>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_studio}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start">
+    <div class="card" style="flex: 1 1 360px; min-width: 0">
+      <h2 class="h2">Create with AI</h2>
+      <div class="lbl" style="margin-top: 16px">Format</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{kinds}}" as="k" hint-placeholder-count="6"><button class="{{k.cls}}" onClick="{{k.pick}}">{{k.label}}</button></sc-for></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 16px"><span class="lbl" style="margin: 0">AI model</span><span class="sub" style="font-size: 11px">{{modelType}} models on your plan</span></div>
+      <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 6px">
+        <sc-for list="{{mdls}}" as="m" hint-placeholder-count="3"><button onClick="{{m.pick}}" style="{{m.box}}"><span style="flex: 1; min-width: 0; text-align: left"><span style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap"><b style="font-size: 13px">{{m.name}}</b><span class="sub" style="font-size: 11px">{{m.provider}}</span><span class="{{m.tagCls}}" style="padding: 1px 7px; font-size: 10px">{{m.tag}}</span></span><span style="display: block; font-size: 11px; color: #b3aa9c; margin-top: 2px">{{m.best}}</span></span><span style="text-align: right; font-size: 11px; color: #d9d1c5; white-space: nowrap">{{m.cost}}<span style="display: block; color: #8f877b">{{m.speed}}</span></span></button></sc-for>
+      </div>
+      <sc-if value="{{hasLocked}}" hint-placeholder-val="{{ false }}"><button class="lnk" onClick="{{toPlans}}" style="font-size: 12px; font-weight: 800; color: #ffd88a; margin-top: 8px">{{lockedNote}}</button></sc-if>
+      <label class="lbl" for="pr" style="margin-top: 16px">Idea</label>
+      <textarea id="pr" class="in" rows="3" style="resize: none">Ramadan blend teaser. Cozy suhoor mood, Egyptian Arabic, 20 seconds, ends on the bag.</textarea>
+      <div class="lbl" style="margin-top: 16px">Uses brand memory</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip ok">Voice: warm, witty</span><span class="chip ok">42 product shots</span><span class="chip ok">Palette and fonts</span><span class="chip bad">Banned: “cheap”</span></div>
+      <div class="lbl" style="margin-top: 16px">AI presenter (optional)</div>
+      <div style="display: flex; gap: 10px">
+        <div class="inset" style="flex: 1; display: flex; gap: 10px; align-items: center; border-color: rgba(255,155,107,.45)"><span style="width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg,#ffb08a,#a15a3a)"></span><div><div style="font-weight: 800; font-size: 13px">Salma</div><div style="font-size: 11px; color: #b3aa9c">AI avatar · Arabic</div></div></div>
+        <div class="inset" style="flex: 1; display: flex; gap: 10px; align-items: center"><span style="width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.1)"></span><div><div style="font-weight: 800; font-size: 13px">None</div><div style="font-size: 11px; color: #b3aa9c">Product only</div></div></div>
+      </div>
+      <button class="btn" onClick="{{generate}}" style="width: 100%; margin-top: 18px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg> {{genLabel}}</button>
+      <div class="sub" style="margin-top: 10px; text-align: center">Every AI asset is labeled as AI when published. Uses tokens from your plan.</div>
+    </div>
+    <div style="flex: 2 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px">
+      <sc-for list="{{variants}}" as="v" hint-placeholder-count="3">
+        <article class="card" style="padding: 10px; border-radius: 26px">
+          <div class="tile" style="{{v.bg}}">
+            <div style="position: absolute; left: 10px; top: 10px"><span class="chip ai" style="background: rgba(30,14,6,.6)">AI · {{v.kind}} · {{v.model}}</span></div>
+            <div class="cap" style="font-size: 18px">{{v.hook}}</div>
+          </div>
+          <div style="padding: 12px 6px 6px">
+            <div style="display: flex; align-items: center; justify-content: space-between"><span class="sub">Predicted score</span><span class="num" style="font-size: 18px; color: #9cf0cf">{{v.score}}</span></div>
+            <div class="sub" style="margin-top: 6px">{{v.note}}</div>
+            <div style="display: flex; gap: 6px; margin-top: 12px; flex-wrap: wrap"><button type="button" class="lnk ghost sm" onClick="{{nav_Schedule}}">Schedule</button><button class="ghost sm">Brief a creator</button></div>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'discover', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'tal';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['cheap|budget|price|cost', 'For EGP 40k the best mix is 2 mid-tier creators for trust (Mariam, Laila) plus Nour for ad-ready UGC. Predicted cost per order EGP 36, about 1,100 orders before boosting.'], ['mariam', 'Mariam Adel: 94% match, 97% real audience, 98% on time. Her taste-test Reel drove 975 orders at EGP 38 each. Her agent accepted EGP 6,500 for this brief.'], ['', 'I ranked 142 creators for the Ramadan brief by predicted cost per order, audience fit and reliability. The top 5 are already in negotiation; you only confirm the final terms.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["discover", "Find creators"], ["requests", "Your requests and pitches"], ["deals", "Briefs and A2A deals"], ["store", "Content store"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Best mix for EGP 40k?', 'Tell me about Mariam', 'Rank creators for Ramadan'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+const ART = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"};
+    const tile = (k, cap, views) => ({ bg: 'background:' + ART[k], cap, views });
+    const types = ['All', 'UGC', 'Influencers', 'AI creators', 'Video editors'];
+    const filters = types.map(l => ({ label: l, cls: (S.filter || 'All') === l ? 'on' : '', pick: () => this.setState({ filter: l }) }));
+    const C = [
+      ['MA', 'linear-gradient(135deg,#ff7a9c,#ff9b6b)', 'Mariam Adel', '@mariam.brews', 'Cairo', ['UGC', 'Influencers'], ['Coffee', 'Home café', 'Taste tests'], '86.2k', '5.8%', 'EGP 4.5k', 94, 'Her taste-test Reel was your best ad in November: EGP 38 per order.', [['pour', 'Suhoor tastes different', '212k'], ['latte', 'V60 in 60s', '88k'], ['kitchen', 'My morning ritual', '64k']]],
+      ['NS', 'linear-gradient(135deg,#7ee8c1,#6cc7ff)', 'Nour Samir', '@nour.ugc', 'Cairo', ['UGC'], ['UGC ads', 'Unboxing', 'Hooks'], '12k', '4.9%', 'EGP 3.2k', 92, 'Ads-only creator. 30 brand clients, 100% on time, cheapest cost per order.', [['gold', 'Unboxing in 15s', 'Ad'], ['rose', '3 hooks, 1 product', 'Ad'], ['mint', 'Why I switched', 'Ad']]],
+      ['YH', 'linear-gradient(135deg,#6cc7ff,#ff6b3d)', 'Youssef Hany', '@yousseftastes', 'Alexandria', ['Influencers'], ['Food reviews', 'Street food'], '240k', '7.1%', 'EGP 12k', 89, 'Big reach on TikTok. Reviews only, no paid ad rights.', [['street', 'Rating Cairo cafés', '1.1M'], ['pour', 'Is it worth it?', '640k'], ['gold', 'Blind test', '402k']]],
+      ['LF', 'linear-gradient(135deg,#ffc857,#ff7a9c)', 'Laila Fathy', '@lailainthekitchen', 'Giza', ['Influencers'], ['Ramadan recipes', 'Family'], '61k', '6.4%', 'EGP 6k', 87, 'Ramadan recipe content peaks in your launch window. Booked Feb 10 to 14.', [['suhoor', 'Suhoor in 10 min', '190k'], ['kitchen', 'Kunafa coffee', '77k'], ['gold', 'Iftar table', '58k']]],
+      ['SK', 'linear-gradient(135deg,#ff6b3d,#7ee8c1)', 'Studio Kemet', '@studiokemet', 'Remote', ['AI creators'], ['AI avatars', 'Product video'], '9k', '3.1%', 'EGP 2.5k', 81, 'Fast AI product videos for retargeting. Labeled as AI.', [['violet', 'AI: 48h fresh', 'AI'], ['blue', 'AI: roast map', 'AI'], ['violet', 'AI: unbox', 'AI']]],
+      ['OL', 'linear-gradient(135deg,#b9f46b,#7ee8c1)', 'Omar Lens', '@omarlens', 'Cairo', ['Video editors'], ['B-roll', 'Editing', 'Color'], '18k', '4.2%', 'EGP 1.8k', 84, 'Shoots and cuts B-roll packs. Pairs well with UGC creators.', [['latte', 'Pour-over macro', '24k'], ['mint', 'Café ambience', '12k'], ['pour', 'Bean to cup', '31k']]]
+    ];
+
+    const FAC = [['Platform', ['Instagram', 'TikTok', 'YouTube', 'Snapchat', 'LinkedIn']], ['Niche', ['Coffee', 'Food', 'Lifestyle', 'Home', 'Fitness', 'Beauty', 'Family', 'Tech']], ['Location', ['Cairo', 'Alexandria', 'Giza', 'Riyadh', 'Dubai', 'Remote']], ['Language', ['Egyptian Arabic', 'Gulf Arabic', 'English']], ['Audience size', ['Nano < 10k', 'Micro 10–50k', 'Mid 50–250k', 'Macro 250k+']], ['Price per deliverable', ['Under EGP 2k', 'EGP 2–5k', 'EGP 5–10k', 'EGP 10k+']], ['Engagement rate', ['3%+', '5%+', '7%+']], ['Real audience', ['85%+', '90%+', '95%+']], ['Deliverables', ['Reels', 'TikToks', 'Stories', 'UGC ads', 'Photos', 'Live']], ['Usage rights', ['Paid ads OK', 'Whitelisting', 'Exclusivity']], ['Audience', ['Mostly women', 'Mostly men', '18–24', '25–34', '35+']], ['Availability', ['This week', 'Within 2 weeks', 'Ramadan window']]];
+    const fs = S.fs || { Niche: { Coffee: 1, Food: 1 }, Location: { Cairo: 1, Alexandria: 1 }, Language: { 'Egyptian Arabic': 1 }, 'Real audience': { '90%+': 1 }, 'Usage rights': { 'Paid ads OK': 1 } };
+    const nSel = Object.values(fs).reduce((n, o) => n + Object.values(o).filter(Boolean).length, 0);
+    const setOpt = (f, o) => { const cur = fs[f] || {}; this.setState({ fs: { ...fs, [f]: { ...cur, [o]: !cur[o] } } }); };
+    const facets = FAC.map(([name, opts]) => ({ name, opts: opts.map(o => ({ label: o, cls: (fs[name] || {})[o] ? 'chip ai' : 'chip', pick: () => setOpt(name, o) })) }));
+    const applied = [];
+    FAC.forEach(([name]) => Object.keys(fs[name] || {}).forEach(o => { if (fs[name][o]) applied.push({ label: o, rm: () => setOpt(name, o) }); }));
+    const sortL = ['Best cost per order', 'Match', 'Price'];
+    const sorts = sortL.map((l, i) => ({ label: l, cls: (S.sort || 0) === i ? 'on' : '', pick: () => this.setState({ sort: i }) }));
+    const added = S.added || { MA: 1 };
+    const f = S.filter || 'All';
+    const creators = C.filter(c => f === 'All' || c[5].includes(f)).map(([ini, grad, name, handle, city, types, tags, reach, er, from, match, why, tiles]) => ({
+      ini, name, handle, city, tags: tags.map(t => ({ t })), reach, er, from, why, match: match, verified: true,
+      avatar: 'width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;background:' + grad + ';box-shadow:0 0 0 4px #15110e,0 0 0 6px rgba(255,255,255,.18)',
+      ring: 'background:conic-gradient(#7ee8c1 ' + (match * 3.6) + 'deg,rgba(255,255,255,.1) 0);box-shadow:0 0 0 4px #15110e',
+      tiles: tiles.map(t => tile(t[0], t[1], t[2])),
+      btn: added[ini] ? 'Added to brief' : 'Add to brief', btnCls: added[ini] ? 'btn sm aqua' : 'btn sm',
+      add: () => this.setState({ added: { ...added, [ini]: !added[ini] } }) }));
+    const D = [
+      { ini: 'MA', g: 'linear-gradient(135deg,#ff7a9c,#ff9b6b)', name: 'Mariam Adel', price: 'EGP 6,500', round: 'Round 2 of 3', terms: '2 Reels + 3 Stories, EGP 6,500, 3-month paid rights on Meta and TikTok, drafts by Feb 6, 1 revision, plus a free subscription for her audience giveaway.',
+        thread: [['b', 'Offer: 2 Reels + 3 Stories, EGP 5,800, 3-month paid rights, live Feb 10.'], ['c', 'Mariam’s floor for paid rights is EGP 6,800. She can do 6,500 if rights stay on Meta only.'], ['b', 'We need Meta + TikTok Spark. Offering 6,500 plus a free subscription for her audience giveaway.'], ['c', 'That is inside Mariam’s rules. Sent to her for a one-tap confirm.']] },
+      { ini: 'NS', g: 'linear-gradient(135deg,#7ee8c1,#6cc7ff)', name: 'Nour Samir', price: 'EGP 4,200', round: 'Agreed', terms: '3 ad-ready UGC videos with 3 hooks each, raw files, 6-month paid rights.',
+        thread: [['b', 'Offer: 3 UGC ads, 3 hooks each, EGP 4,000, 6-month rights.'], ['c', 'EGP 4,200 with raw files included.'], ['b', 'Accepted.']] },
+      { ini: 'YH', g: 'linear-gradient(135deg,#6cc7ff,#ff6b3d)', name: 'Youssef Hany', price: 'EGP 14,000', round: 'Round 1 of 3', terms: '1 TikTok review + 2 Stories, organic only, live Feb 14.',
+        thread: [['b', 'Offer: 1 TikTok review + 2 Stories, EGP 12,000, 3-month ad rights.'], ['c', 'Youssef doesn’t sell ad rights on reviews. Counter: EGP 14,000, organic only.']] },
+      { ini: 'LF', g: 'linear-gradient(135deg,#ffc857,#ff7a9c)', name: 'Laila Fathy', price: 'EGP 7,500', round: 'Round 1 of 3', terms: '1 suhoor recipe Reel with the Ramadan blend + 2 Stories, live Feb 18.',
+        thread: [['b', 'Offer: suhoor recipe Reel featuring the blend, EGP 7,000.'], ['c', 'Booked Feb 10 to 14. Can post Feb 18 at EGP 7,500.']] }
+    ];
+    const signed = S.signed || {};
+    const si = S.sel || 0;
+    const deals = D.map((d, i) => ({ ...d, status: signed[i] ? 'Signed · escrow funded' : (d.round === 'Agreed' ? 'Agents agreed · your tap' : 'Negotiating'),
+      round: signed[i] ? 'Signed' : d.round,
+      avatar: 'flex:none;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;background:' + d.g,
+      style: 'display:flex;align-items:center;gap:14px;width:100%;cursor:pointer;color:#fff;padding:14px 16px;border-radius:22px;' + (si === i ? 'border-color:rgba(255,155,107,.7);box-shadow:0 0 0 1px rgba(255,155,107,.5),0 10px 30px rgba(255,107,61,.25)' : ''),
+      pick: () => this.setState({ sel: i }) }));
+    const d = D[si];
+    const sel = { first: d.name.split(' ')[0], round: signed[si] ? 'Signed' : d.round, terms: d.terms, open: !signed[si], done: !!signed[si],
+      thread: d.thread.map(([w, text]) => ({ who: w === 'b' ? 'YOUR TALENT AGENT' : d.name.toUpperCase() + '’S AGENT', text,
+        style: 'padding:12px 16px;border-radius:18px;max-width:80%;' + (w === 'b' ? 'align-self:flex-end;background:linear-gradient(135deg,rgba(255,107,61,.35),rgba(255,155,107,.2));border:1px solid rgba(255,155,107,.35)' : 'align-self:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)') })) };
+
+    const RN = ['Match', 'Brief', 'Negotiate', 'Contract', 'Escrow', 'Production', 'Review', 'Release'];
+    const at = signed[si] ? 4 : (d.round === 'Agreed' ? 3 : 2);
+    sel.full = d.name; sel.ini = d.ini;
+    sel.av = 'width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;background:' + d.g;
+    sel.rooms = RN.map((name, j) => ({ name, n: '0' + (j + 1), sub: j < at ? 'Complete' : j === at ? 'Needs you' : (j >= 3 && j <= 4 ? 'Creates commitments' : 'Next'),
+      nStyle: 'color:' + (j < at ? '#7ee8c1' : j === at ? '#ffc857' : '#8f877b'), subStyle: 'color:' + (j < at ? '#9cf0cf' : j === at ? '#ffd88a' : '#8f877b'),
+      box: 'padding:12px;border-radius:16px;' + (j === at ? 'background:linear-gradient(160deg,rgba(255,193,94,.16),rgba(255,193,94,.04));border:1px solid rgba(255,193,94,.5)' : j < at ? 'background:rgba(126,232,193,.06);border:1px solid rgba(126,232,193,.25)' : 'background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07)') }));
+    const bought = S.bought || {};
+    const store = [
+      ['latte', 'Pour-over B-roll pack', 'Omar Lens · 12 clips 4K', 'EGP 1,800', 'Organic + ads · 1 year', 'add logo, recut 9:16', 'Video', '9/16'],
+      ['kitchen', 'Morning ritual photo set', 'Hana Studio · 24 photos', 'EGP 2,400', 'Organic + ads · 1 year', 'swap product, grade', 'Photos', '4/5'],
+      ['suhoor', 'Suhoor table flat-lays', 'Mariam Adel · 10 photos', 'EGP 2,100', 'Organic + ads · 6 months', 'add your bag', 'Photos', '1/1'],
+      ['gold', 'Unboxing UGC template', 'Nour Samir · 3 hooks', 'EGP 1,500', 'Ads · 6 months', 'Nour films your box', 'UGC', '9/16'],
+      ['violet', '“Why fresh roast matters” VO', 'Amr Voice · Egyptian Arabic', 'EGP 900', 'All channels', 'your script, 15/30/60s', 'Voice', '1/1'],
+      ['mint', 'Café ambience loops', 'Cairo Frames · 8 loops', 'EGP 1,200', 'Organic + ads · 1 year', 'text, loop length', 'Video', '4/5'],
+      ['pour', 'Slow-pour macro shots', 'Omar Lens · 6 clips', 'EGP 1,100', 'Organic + ads · 1 year', 'speed ramp, logo', 'Video', '9/16'],
+      ['rose', 'Gift box styling set', 'Hana Studio · 12 photos', 'EGP 1,600', 'Organic + ads · 1 year', 'swap box color', 'Photos', '4/5']
+    ].map(([k, title, by, price, lic, custom, fmt, ar], i) => ({ title, by, price, lic, custom, fmt, bg: 'background:' + ART[k] + ';aspect-ratio:' + ar,
+      wm: bought[i] ? '' : 'PREVIEW', lock: bought[i] ? 'In escrow · unlocks on delivery' : 'Locked until paid',
+      cta: bought[i] ? 'Customizing' : 'Buy', btnCls: bought[i] ? 'btn sm aqua' : 'btn sm', buy: () => this.setState({ bought: { ...bought, [i]: 1 } }) }));
+    const kl = ['Reel', 'Carousel', 'Ad variants', 'AI avatar video', 'Product shot', 'Story'];
+    const kind = S.kind || 0;
+    const kinds = kl.map((label, i) => ({ label, cls: kind === i ? 'btn sm' : 'ghost sm', pick: () => this.setState({ kind: i }) }));
+    const sets = [
+      [['suhoor', 'Suhoor tastes different this year.', '8.6', 'Steam, grind, pour, then the bag. Built on your best-performing hook pattern.'], ['pour', 'Your grandmother’s coffee, roasted last Tuesday.', '8.1', 'Heritage meets freshness, your main claim.'], ['latte', '3 ways to brew it before suhoor.', '7.7', 'Educational, saves well. Fixes the consideration gap.']],
+      [['gold', 'Fresh vs supermarket: we tested it.', '8.9', 'Side-by-side taste test with real reactions.'], ['mint', '48 hours from roaster to cup.', '8.3', 'On-screen timer of the journey. Proof-led.'], ['violet', 'Stop buying stale coffee.', '7.9', 'Problem-first hook for cold audiences.']]
+    ];
+    const MD = [["nbp", "Nano Banana Pro", "Google", "image", 6000, "image", "Fast", "Photoreal product shots, keeps your product exact", "Starter", "Creator Pro", 1], ["img4", "Imagen 4", "Google", "image", 5000, "image", "Fast", "Lifestyle scenes and text on images", "Starter", "Creator Pro", 0], ["flux", "FLUX 1.1 Pro", "Black Forest Labs", "image", 4000, "image", "Fastest", "Stylized looks and quick drafts", "Starter", "Creator Pro", 0], ["kling", "Kling 2.1", "Kuaishou", "video", 28000, "5s clip", "Medium", "Product motion and food close-ups", "Growth", "Creator Pro", 1], ["veo3", "Veo 3", "Google", "video", 60000, "8s clip", "Slow", "Cinematic shots with native sound", "Pro", "Creator Studio", 0], ["runway", "Runway Gen-4", "Runway", "video", 35000, "5s clip", "Medium", "Consistent characters across shots", "Growth", "Creator Studio", 0], ["heygen", "HeyGen Avatar IV", "HeyGen", "avatar", 40000, "30s video", "Medium", "Talking presenter in Egyptian Arabic", "Growth", "Creator Studio", 1], ["eleven", "ElevenLabs v3", "ElevenLabs", "voice", 3000, "minute", "Fast", "Arabic and English voice-overs", "Starter", "Creator Pro", 1], ["sonnet", "Claude Sonnet 5.5", "Anthropic", "copy", 1500, "draft", "Fast", "Captions, hooks, scripts in your voice", "Starter", "Free", 1], ["haiku", "Claude Haiku 5.5", "Anthropic", "copy", 400, "draft", "Fastest", "Quick caption variations", "Starter", "Free", 0]];
+    const KT = ['video', 'image', 'image', 'avatar', 'image', 'video'];
+    const myPlan = 1, PLANS = ["Starter", "Growth", "Pro"];
+    const mtype = KT[kind];
+    const pool = MD.filter(m => m[3] === mtype);
+    const msel = (S.mdl || {})[kind] || 'auto';
+    const def = pool.find(m => m[10]) || pool[0];
+    const fmtT = n => n >= 1000 ? Math.round(n / 1000) + 'k' : String(n);
+    const mbox = on => 'display:flex;gap:10px;align-items:center;width:100%;padding:9px 11px;border-radius:12px;cursor:pointer;color:#f6f1e9;font-family:Manrope,sans-serif;background:' + (on ? 'rgba(255,107,61,.12)' : 'rgba(255,244,230,.03)') + ';border:1px solid ' + (on ? 'rgba(255,107,61,.5)' : 'rgba(255,236,214,.1)');
+    const mdls = [{ name: 'Auto', provider: 'Content studio picks', tag: 'Recommended', tagCls: 'chip ai', best: 'Best model for this format and idea; uses ' + def[1] + ' now', cost: '~' + fmtT(def[4]) + ' / ' + def[5], speed: def[6], box: mbox(msel === 'auto'), pick: () => this.setState({ mdl: { ...(S.mdl || {}), [kind]: 'auto' } }) }]
+      .concat(pool.filter(m => PLANS.indexOf(m[8]) <= myPlan).map(m => ({ name: m[1], provider: m[2], tag: m[10] ? 'Default' : '', tagCls: m[10] ? 'chip' : '', best: m[7], cost: '~' + fmtT(m[4]) + ' / ' + m[5], speed: m[6], box: mbox(msel === m[0]), pick: () => this.setState({ mdl: { ...(S.mdl || {}), [kind]: m[0] } }) })));
+    const locked = pool.filter(m => PLANS.indexOf(m[8]) > myPlan);
+    const useM = msel === 'auto' ? def : (pool.find(m => m[0] === msel) || def);
+    const studioOut = { mdls, modelType: mtype === 'avatar' ? 'Avatar video' : mtype.charAt(0).toUpperCase() + mtype.slice(1), hasLocked: locked.length > 0, lockedNote: locked.length ? locked.map(m => m[1]).join(', ') + ' available on ' + locked[0][8] + ' →' : '', toPlans: () => PR.onOpen && PR.onOpen('Usage', 'plans'),
+      genLabel: 'Generate 3 variants · ~' + fmtT(useM[4] * 3) + ' tokens', modelName: useM[1] };
+    const variants = sets[(S.gen || 0) % 2].map(([k, hook, score, note]) => ({ bg: 'background:' + ART[k], hook, score, note, kind: kl[kind], model: useM[1] }));
+    const RQ = [['Ramadan blend launch', '2 Reels + 3 Stories · EGP 5k to 6.5k each', '1,240 creators saw it', '23 pitches · 5 shortlisted', 'Open', 'chip ok'], ['Gift box UGC', '3 hooks, no posting · EGP 2.5k to 3.5k', '860 saw it', '9 pitches · 3 shortlisted', 'Open', 'chip ok'], ['Café partners shoot', 'Photo set in 4 cafés · EGP 2k to 3k', 'Draft', 'Talent agent wrote it', 'Draft', 'chip']];
+    const ri = S.ri || 0;
+    const reqs = RQ.map(([title, meta, seen, pitches, st, cls], j) => ({ title, meta, seen, pitches, st, cls, pick: () => this.setState({ ri: j }), box: 'text-align:left;cursor:pointer;color:#f6f1e9;padding:16px;border-radius:18px;background:' + (ri === j ? 'rgba(255,200,87,.08)' : 'rgba(255,244,230,.03)') + ';border:1px solid ' + (ri === j ? 'rgba(255,200,87,.5)' : 'rgba(255,236,214,.1)') }));
+    const pst = S.pst || {};
+    const PT = [['MA', 'Mariam Adel', '94%', 'Zain', 'My taste tests drove 975 orders for you last time. I can shoot a suhoor setup with the Ramadan blend.', 'Top match. Real audience 97%, predicted EGP 38 per order. Asked a bit above your band; the agents settled at EGP 6,500.', 'EGP 6,800', '#ffc857,#ff7a9c', 1], ['OL', 'Omar Lens', '88%', 'his agent', 'Cinematic slow pours with Ramadan lanterns, ready for ads.', 'Strong visuals, smaller audience. Good for ad creative.', 'EGP 5,200', '#6cc7ff,#7ee8c1', 0], ['LH', 'Laila Hassan', '86%', 'Rafi (her agent)', 'Family suhoor table, 3 generations, coffee as the moment.', 'High trust with mothers; fits the Omar gifting persona.', 'EGP 6,200', '#ff9b6b,#b9a6ff', 0], ['YS', 'Youssef Saad', '71%', 'his agent', 'Gym-to-suhoor energy routine.', 'Audience is 70% male 18 to 24; weaker fit for Hana.', 'EGP 4,800', '#d7f06a,#6cc7ff', 0]];
+    const pitches = PT.map(([ini, name, fit, agent, pitch, ev, ask, g, live], j) => { const v = pst[j]; return { ini, name, fit, agent, pitch, eval: ev, ask,
+      av: 'flex:none;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#1a0b04;background:linear-gradient(135deg,' + g + ')',
+      passLabel: v === 'pass' ? 'Passed' : 'Pass', pass: () => this.setState({ pst: { ...pst, [j]: 'pass' } }),
+      goLabel: live ? 'Watch A2A deal' : v === 'neg' ? 'Agents negotiating' : 'Let agents negotiate', goCls: live || v === 'neg' ? 'btn sm' : 'ghost sm',
+      go: () => { if (live) { PR.onOpen && PR.onOpen('A2A', ''); } else this.setState({ pst: { ...pst, [j]: 'neg' } }); } }; });
+    const out0 = { reqs, pitches, reqTitle: RQ[ri][0], postReq: () => this.setState({ posted: true }), postLabel: S.posted ? 'Talent agent is drafting it' : 'Post a request', toRequests: () => this.setState({ tab: 'requests' }), watchA2A: () => PR.onOpen && PR.onOpen('A2A', 'approve') };
+    const out = { ...out0, ...studioOut, facets, applied, sorts, fOpen: !!S.fOpen, toggleF: () => this.setState({ fOpen: !S.fOpen }), resetF: () => this.setState({ fs: {} }), fCount: nSel, fBtnCls: S.fOpen || nSel ? 'btn sm' : 'ghost sm', matchCount: Math.max(9, 214 - nSel * 9), autoCls: S.noAuto ? 'off' : 'on', toggleAuto: () => this.setState({ noAuto: !S.noAuto }), filters, creators, briefCount: Object.values(added).filter(Boolean).length, deals, sel, store, kinds, variants,
+      confirm: () => this.setState({ signed: { ...signed, [si]: 1 } }), generate: () => this.setState({ gen: (S.gen || 0) + 1 }) };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

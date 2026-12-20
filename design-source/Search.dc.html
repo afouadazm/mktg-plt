@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Search and AI visibility</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M8.5 11h5M11 8.5v5"/></svg></span><span style="font-size: 17px; font-weight: 800">Search and AI visibility</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">11 · Search and AI visibility</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Search and AI visibility</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Whether people find you on Google, and whether ChatGPT, Gemini and other assistants recommend you, in Arabic and English.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/a77dbd651bae06da44bc7d1deefd7e09" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Search agent <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>120 questions tracked · 5 fixes ready</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Search</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">6,200</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Search visits</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">22%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">AI answer share</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">31</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Top-3 searches</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask about search, e.g. “Why don’t AI assistants mention us?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Search agent is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/a77dbd651bae06da44bc7d1deefd7e09" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_overview}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px"><div class="inset"><div class="num" style="font-size: 26px">6,200</div><div class="sub">Visits from search, 30 days</div></div><div class="inset"><div class="num" style="font-size: 26px; color: #7ee8c1">+24%</div><div class="sub">vs last month</div></div><div class="inset"><div class="num" style="font-size: 26px; color: #ffc857">22%</div><div class="sub">Share of AI answers about your category</div></div><div class="inset"><div class="num" style="font-size: 26px">31</div><div class="sub">Searches you rank top 3 for</div></div></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 18px">
+    <section class="card">
+      <h2 class="h2">Who gets recommended</h2><div class="sub" style="margin-top: 4px">How often each brand is named when people ask AI assistants and Google about coffee in Egypt. 120 questions, checked weekly.</div>
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px; font-size: 13px"><sc-for list="{{sov}}" as="s" hint-placeholder-count="4"><div><div style="display: flex; justify-content: space-between; margin-bottom: 5px"><b>{{s.n}}</b><span class="sub">{{s.v}}</span></div><div class="bar" style="height: 10px"><div style="{{s.w}}"></div></div></div></sc-for></div>
+    </section>
+    <section class="card hl">
+      <span class="chip ai">Content studio · search</span>
+      <h2 class="h2" style="margin-top: 10px">Why Brew Brothers gets named more</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px; font-size: 13px">
+        <div class="inset">They’re in the “best coffee in Cairo” lists that AI assistants quote. You’re in one of five.</div>
+        <div class="inset">Their product pages answer price, grind and delivery questions in plain text. Yours hide them in images.</div>
+        <div class="inset">They have 3× more Google reviews on their roastery listing.</div>
+      </div>
+      <button class="btn sm" onClick="{{toAi}}" style="margin-top: 12px">See the fixes</button>
+    </section>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_ai}}" hint-placeholder-val="{{ false }}">
+  <section class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">What AI assistants say about you</h2><div class="seg"><sc-for list="{{plats}}" as="p" hint-placeholder-count="4"><button class="{{p.cls}}" onClick="{{p.pick}}">{{p.l}}</button></sc-for></div></div>
+    <div class="sub" style="margin-top: 4px">Real questions your customers ask, in Arabic and English. Checked every Monday.</div>
+    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px"><sc-for list="{{qs}}" as="q" hint-placeholder-count="4"><div class="inset"><div style="display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap"><b style="font-size: 14px">“{{q.q}}”</b><span class="{{q.cls}}" style="font-size: 11px">{{q.st}}</span></div><div class="sub" style="font-size: 12px; margin-top: 6px">Named: {{q.named}}</div><div class="sub" style="font-size: 12px; margin-top: 2px">Sources it used: {{q.src}}</div></div></sc-for></div>
+  </section>
+  <section class="card" style="margin-top: 18px">
+    <h2 class="h2">Fixes, ranked</h2>
+    <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><sc-for list="{{fixes}}" as="f" hint-placeholder-count="5"><div class="inset" style="display: flex; gap: 12px; align-items: center"><div style="flex: 1; min-width: 0"><b style="font-size: 13px">{{f.n}}</b><div class="sub" style="font-size: 12px; margin-top: 2px">{{f.why}}</div></div><span class="chip" style="font-size: 10px">{{f.who}}</span><button class="{{f.cls}}" onClick="{{f.go}}">{{f.btn}}</button></div></sc-for></div>
+    <div class="sub" style="font-size: 12px; margin-top: 10px">We never post fake reviews or hidden ads. Any comment in a forum is from your brand account, clearly labeled.</div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_keywords}}" hint-placeholder-val="{{ false }}">
+  <section class="card scroll-x">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">Searches that matter to you</h2><div class="seg"><sc-for list="{{langs}}" as="l" hint-placeholder-count="3"><button class="{{l.cls}}" onClick="{{l.pick}}">{{l.l}}</button></sc-for></div></div>
+    <table class="t" style="margin-top: 12px; min-width: 900px"><thead><tr><th scope="col" style="width: 28%">Search</th><th scope="col" style="width: 12%; text-align: end">Searches / month</th><th scope="col" style="width: 10%; text-align: end">Your position</th><th scope="col" style="width: 12%">Trend</th><th scope="col" style="width: 18%">Page</th><th scope="col" style="width: 20%">Next step</th></tr></thead>
+      <tbody><sc-for list="{{kws}}" as="k" hint-placeholder-count="8"><tr><th scope="row" dir="auto">{{k.q}}</th><td style="text-align: end">{{k.v}}</td><td style="{{k.ps}}">{{k.p}}</td><td><span class="{{k.tcls}}" style="font-size: 11px">{{k.t}}</span></td><td class="sub">{{k.pg}}</td><td class="sub">{{k.nx}}</td></tr></sc-for></tbody></table>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_content}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; align-items: start">
+    <section class="card">
+      <h2 class="h2">Articles and guides</h2><div class="sub" style="margin-top: 4px">Written in your voice, Arabic and English, checked by a person on your team before publishing.</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><sc-for list="{{arts}}" as="a" hint-placeholder-count="5"><div class="inset" style="display: flex; gap: 12px; align-items: center"><div style="flex: 1; min-width: 0"><b style="font-size: 13px" dir="auto">{{a.t}}</b><div class="sub" style="font-size: 11px; margin-top: 2px">{{a.why}}</div></div><span class="{{a.cls}}" style="font-size: 10px">{{a.st}}</span></div></sc-for></div>
+    </section>
+    <section class="card hl">
+      <span class="chip ai">Idea worth more than 10 articles</span>
+      <h3 class="h3" style="margin-top: 10px">“How old is supermarket coffee in Egypt?”</h3>
+      <div class="sub" style="margin-top: 6px">Buy 20 bags from 5 supermarkets, read the roast dates, publish the results. Original data like this gets quoted by journalists, creators and AI assistants, and it proves your freshness claim without naming anyone.</div>
+      <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{study}}">{{studyLabel}}</button></div>
+    </section>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_tech}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; align-items: start">
+    <section class="card"><h2 class="h2">Technical health</h2><div style="display: flex; flex-direction: column; gap: 9px; margin-top: 14px; font-size: 13px"><sc-for list="{{tech}}" as="t" hint-placeholder-count="6"><div style="display: flex; justify-content: space-between; gap: 10px"><span>{{t.n}}</span><span class="{{t.cls}}" style="font-size: 11px">{{t.v}}</span></div></sc-for></div></section>
+    <section class="card"><h2 class="h2">Google Business Profile</h2><div class="sub" style="margin-top: 4px">Your roastery in Maadi</div><div style="display: flex; flex-direction: column; gap: 9px; margin-top: 14px; font-size: 13px"><div style="display: flex; justify-content: space-between"><span>Rating</span><b>4.6 · 214 reviews</b></div><div style="display: flex; justify-content: space-between"><span>Photos</span><span class="chip warn" style="font-size: 11px">12 · add 20 more</span></div><div style="display: flex; justify-content: space-between"><span>Posts</span><span class="chip ok" style="font-size: 11px">Weekly, by Scheduler</span></div><div style="display: flex; justify-content: space-between"><span>Questions answered</span><span class="chip ok" style="font-size: 11px">9 of 9</span></div></div></section>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'overview', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'cnt';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['ai|chatgpt|gemini|assistant|recommend', 'You’re named in 22% of AI answers about coffee in Egypt; Brew Brothers in 41%. Assistants mostly quote a “best coffee in Cairo” list and Google reviews. Getting into that list and putting answers on your pages as text are the two biggest fixes.'], ['arabic|بن|عربي', 'Arabic searches are bigger than English: “بن طازة” alone is 8,100 a month and you don’t rank yet. I drafted an Arabic guide for it.'], ['', 'Search brought 6,200 visits in 30 days, up 24%. You’re top 3 for 31 searches. The fastest gain: publish the Ramadan gift page now, because Ramadan gift searches are already rising.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["overview", "Overview"], ["ai", "AI answers"], ["keywords", "Searches"], ["content", "Articles"], ["tech", "Technical"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Why don’t AI assistants mention us?', 'What do people search in Arabic?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const sov = [['Brew Brothers', 41], ['Nile Roast', 22], ['Tribe Coffee', 18], ['Kahwa Lab', 11], ['Others', 8]].map(([n, v]) => ({ n, v: v + '%', w: 'width:' + v * 2 + '%' + (n === 'Nile Roast' ? '' : ';background:rgba(255,244,230,.28)') }));
+    const pl = S.pl || 'chatgpt';
+    const PL = { chatgpt: 'ChatGPT', gemini: 'Gemini', google: 'Google AI results', perplexity: 'Perplexity' };
+    const plats = Object.keys(PL).map(k => ({ l: PL[k], cls: pl === k ? 'on' : '', pick: () => this.setState({ pl: k }) }));
+    const Q = {
+      chatgpt: [['What’s the best coffee subscription in Egypt?', 'Not named', 'chip bad', 'Brew Brothers, Tribe Coffee', '“Cairo Coffee Guide” top-10 list, a Reddit thread'], ['أحسن بن طازة في القاهرة', 'Named 3rd', 'chip warn', 'Brew Brothers, Kahwa Lab, Nile Roast', 'Google Maps reviews, a food blog'], ['Where can I buy fresh roasted coffee beans in Cairo?', 'Named 2nd', 'chip ok', 'Brew Brothers, Nile Roast', 'Your site, Google Maps'], ['Ramadan coffee gift ideas Egypt', 'Not named', 'chip bad', 'Tribe Coffee, a gift shop', 'A 2025 gift guide']],
+      gemini: [['What’s the best coffee subscription in Egypt?', 'Named 3rd', 'chip warn', 'Brew Brothers, Tribe Coffee, Nile Roast', 'Your FAQ page'], ['أحسن بن طازة في القاهرة', 'Named 2nd', 'chip ok', 'Kahwa Lab, Nile Roast', 'Google Maps'], ['Where can I buy fresh roasted coffee beans in Cairo?', 'Named 1st', 'chip ok', 'Nile Roast, Brew Brothers', 'Your site'], ['Ramadan coffee gift ideas Egypt', 'Not named', 'chip bad', 'Tribe Coffee', 'A gift guide']],
+      google: [['coffee subscription egypt', 'In the AI summary', 'chip ok', 'Nile Roast, Brew Brothers', 'Your FAQ page'], ['بن طازة القاهرة', 'Not in summary', 'chip warn', 'Kahwa Lab, Brew Brothers', 'Google Maps'], ['fresh coffee beans cairo', 'In the AI summary', 'chip ok', 'Nile Roast', 'Your site'], ['ramadan coffee gift', 'No AI summary', 'chip', 'n/a', 'n/a']],
+      perplexity: [['What’s the best coffee subscription in Egypt?', 'Not named', 'chip bad', 'Brew Brothers', '“Cairo Coffee Guide”'], ['أحسن بن طازة في القاهرة', 'Not named', 'chip bad', 'Kahwa Lab', 'A food blog'], ['Where can I buy fresh roasted coffee beans in Cairo?', 'Named 2nd', 'chip ok', 'Brew Brothers, Nile Roast', 'Your site'], ['Ramadan coffee gift ideas Egypt', 'Not named', 'chip bad', 'Tribe Coffee', 'A gift guide']]
+    };
+    const qs = Q[pl].map(([q, st, cls, named, src]) => ({ q, st, cls, named, src }));
+    const fx = S.fx || {};
+    const fixes = [['a', 'Get into the “Cairo Coffee Guide” list', 'Quoted by 3 assistants. Send samples and the roast-date story to the editor.', 'Analyst'], ['b', 'Put answers on product pages as text', 'Price per cup, grind options, delivery areas, cash on delivery, in Arabic and English.', 'Content studio'], ['c', 'Add product and FAQ data to every page', 'Helps Google and assistants read your prices, ratings and stock.', 'Content studio'], ['d', 'Ask happy customers for Google reviews', 'Day-10 message links to Google Maps for people who rated 5.', 'Lifecycle'], ['e', 'Answer the Reddit thread from the brand account', 'Clearly as Nile Roast, with roast dates, no hard sell.', 'Community']]
+      .map(([k, n, why, who]) => ({ n, why, who, cls: fx[k] ? 'chip ok' : 'ghost sm', btn: fx[k] ? 'Started ✓' : 'Start', go: () => this.setState({ fx: { ...fx, [k]: 1 } }) }));
+    const lg = S.lg || 'all';
+    const KW = [['coffee subscription egypt', 'en', '1,900', 2, 'Up', 'chip ok', 'Subscription home', 'Hold: add reviews'], ['اشتراك قهوة', 'ar', '2,400', 6, 'Up', 'chip ok', 'Subscription home (Arabic)', 'Arabic FAQ section'], ['بن طازة', 'ar', '8,100', 14, 'Flat', 'chip', 'None', 'New Arabic guide'], ['fresh coffee beans cairo', 'en', '1,300', 1, 'Up', 'chip ok', 'Subscription home', 'Hold'], ['قهوة مختصة القاهرة', 'ar', '3,600', 9, 'Up', 'chip ok', 'Blog: specialty basics', 'Add roastery photos'], ['v60 coffee egypt', 'en', '880', 4, 'Flat', 'chip', 'Brew guide', 'Add video'], ['هدايا رمضان قهوة', 'ar', '5,400', null, 'Rising fast', 'chip warn', 'Ramadan gift box (Feb 1)', 'Publish page early'], ['ramadan coffee gift', 'en', '1,100', null, 'Rising fast', 'chip warn', 'Ramadan gift box (Feb 1)', 'Publish page early']];
+    const langs = [['all', 'All'], ['ar', 'Arabic'], ['en', 'English']].map(([k, l]) => ({ l, cls: lg === k ? 'on' : '', pick: () => this.setState({ lg: k }) }));
+    const kws = KW.filter(k => lg === 'all' || k[1] === lg).map(([q, l, v, p, t, tcls, pg, nx]) => ({ q, v, p: p ? '#' + p : 'Not ranking', ps: 'text-align:end;color:' + (!p ? '#ff8a8a' : p <= 3 ? '#9cf0cf' : p <= 10 ? '#f6f1e9' : '#ffc857'), t, tcls, pg, nx }));
+    const arts = [['كيف تعرف إن البن طازة؟', 'Targets “بن طازة” (8,100 a month)', 'Draft', 'chip warn'], ['Moka pot vs French press: which suits you?', 'Mai’s questions in comments', 'Published', 'chip ok'], ['دليل هدايا رمضان للقهوة', 'Rising: 5,400 a month', 'Brief ready', 'chip ai'], ['Price per cup: café vs home', 'Answers the main objection', 'Published', 'chip ok'], ['Cold brew at home in 3 steps', 'Summer search peak, schedule for April', 'Planned', 'chip']]
+      .map(([t, why, st, cls]) => ({ t, why, st, cls }));
+    const tech = [['Pages indexed', '41 of 42', 'chip ok'], ['Product and FAQ data', '2 of 6 pages', 'chip warn'], ['Arabic and English versions linked', 'Yes', 'chip ok'], ['Mobile speed', 'Good (from Pages)', 'chip ok'], ['Broken links', '2 on café page', 'chip warn'], ['Sitemap', 'Updated daily', 'chip ok']].map(([n, v, cls]) => ({ n, v, cls }));
+    const out = { sov, toAi: () => this.setState({ tab: 'ai' }), plats, qs, fixes, langs, kws, arts, tech, study: () => this.setState({ st: true }), studyLabel: S.st ? 'Planned · bags ordered' : 'Plan the study' };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

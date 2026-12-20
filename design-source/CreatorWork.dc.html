@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Creator workspace</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050507;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#f5f4f7}
+a{color:inherit;text-decoration:none}
+.tabs button{border:0;background:transparent;color:#a7a3b3;font:600 15px 'Plus Jakarta Sans',sans-serif;padding:10px 16px;border-radius:12px;cursor:pointer}
+.card{background:#0f0e14;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px}
+.lbl{display:block;font-size:12px;font-weight:600;color:#a7a3b3;margin-bottom:6px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.06);color:#d6d2df}
+.btnw{border:0;background:#fff;color:#0b0a10;font:700 13px 'Plus Jakarta Sans',sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer}
+.btng{border:1px solid rgba(255,255,255,.14);background:transparent;color:#fff;font:600 13px 'Plus Jakarta Sans',sans-serif;padding:8px 14px;border-radius:999px;cursor:pointer}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px}
+.t th{text-align:left;font-size:12px;color:#a7a3b3;font-weight:600;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.1)}
+.t td{padding:12px;border-bottom:1px solid rgba(255,255,255,.06)}
+.t tbody tr:last-child td{border-bottom:0}
+</style>
+</helmet>
+<div style="min-height: 100vh; box-sizing: border-box; padding: 40px 24px; background: radial-gradient(ellipse at 50% 0%, rgba(157,23,77,.18), rgba(5,5,7,0) 55%)">
+<div style="max-width: 1240px; margin: 0 auto; background: #0b0a0f; border: 1px solid rgba(255,255,255,.08); border-radius: 32px; overflow: hidden">
+  <div style="display: flex; align-items: center; justify-content: space-between; padding: 20px 32px; border-bottom: 1px solid rgba(255,255,255,.06)">
+    <div style="display: flex; align-items: center; gap: 14px"><div style="width: 48px; height: 48px; border-radius: 50%; background: #9d174d; display: flex; align-items: center; justify-content: center; font-weight: 800">MA</div><span style="font-size: 18px; font-weight: 600; color: #d6d2df">Mariam Adel · Creator workspace</span></div>
+    <a href="CreatorHome.dc.html" aria-label="Close" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+  </div>
+  <div style="padding: 36px 40px 44px">
+    <h1 style="margin: 0; font-size: 46px; font-weight: 700; letter-spacing: -1px">Your creator business</h1>
+    <p style="margin: 10px 0 26px; font-size: 18px; color: #c9c5d3">Your agent finds and negotiates the work. You create, get paid on time, and keep the rights you didn't sell.</p>
+    <div class="tabs" role="tablist" style="display: inline-flex; gap: 4px; padding: 5px; border-radius: 16px; background: #131219; border: 1px solid rgba(255,255,255,.06); margin-bottom: 24px; flex-wrap: wrap">
+      <sc-for list="{{tabs}}" as="t" hint-placeholder-count="6"><button role="tab" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for>
+    </div>
+
+    <sc-if value="{{isOpp}}" hint-placeholder-val="{{ true }}">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <sc-for list="{{offers}}" as="o" hint-placeholder-count="3">
+          <div class="card" style="display: flex; gap: 20px; flex-wrap: wrap; align-items: center">
+            <div style="{{o.logo}}">{{o.mono}}</div>
+            <div style="flex: 1; min-width: 260px">
+              <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><b style="font-size: 17px">{{o.brand}}</b><span class="pill">{{o.status}}</span></div>
+              <div style="font-size: 14px; color: #c9c5d3; margin-top: 4px">{{o.what}}</div>
+              <div style="font-size: 12px; color: #c4b5fd; margin-top: 8px">Why it fits: {{o.why}}</div>
+              <div style="font-size: 12px; color: #a7a3b3; margin-top: 4px">{{o.rep}}</div>
+            </div>
+            <div style="text-align: right"><div style="font-size: 22px; font-weight: 700">{{o.price}}</div><div style="font-size: 12px; color: #a7a3b3">{{o.rights}}</div></div>
+            <sc-if value="{{o.open}}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 8px"><button class="btng" onClick="{{o.decline}}">Decline</button><button class="btng">Counter</button><button class="btnw" onClick="{{o.accept}}">Accept</button></div></sc-if>
+            <sc-if value="{{o.closed}}" hint-placeholder-val="{{ false }}"><span style="font-weight: 600; font-size: 14px; color: #6ee7b7">{{o.result}}</span></sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isAgent}}" hint-placeholder-val="{{ false }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+        <div class="card">
+          <b style="font-size: 18px">Floor rates</b><div style="font-size: 13px; color: #a7a3b3; margin: 4px 0 10px">Your agent never goes below these. Suggested from what creators like you earn on mavn.</div>
+          <table class="t">
+            <thead><tr><th scope="col" style="width: 40%">Format</th><th scope="col" style="width: 30%; text-align: right">Organic</th><th scope="col" style="width: 30%; text-align: right">+ paid ad rights</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" style="text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.06)">Reel / TikTok</th><td style="text-align: right">EGP 4,500</td><td style="text-align: right">EGP 6,800</td></tr>
+              <tr><th scope="row" style="text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.06)">Story set (3)</th><td style="text-align: right">EGP 1,800</td><td style="text-align: right">EGP 2,600</td></tr>
+              <tr><th scope="row" style="text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.06)">UGC video (no posting)</th><td style="text-align: right">n/a</td><td style="text-align: right">EGP 3,200</td></tr>
+              <tr><th scope="row" style="text-align: left; padding: 12px">Photo set (10)</th><td style="text-align: right">EGP 2,000</td><td style="text-align: right">EGP 2,900</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card" style="display: flex; flex-direction: column; gap: 16px">
+          <b style="font-size: 18px">Rules</b>
+          <div><span class="lbl">I work with</span><div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="pill">Coffee and food</span><span class="pill">Home and lifestyle</span><span class="pill">Cafés</span><span class="pill">Kitchenware</span></div></div>
+          <div><span class="lbl">Never</span><div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="pill" style="color: #fca5a5">Skincare</span><span class="pill" style="color: #fca5a5">Betting</span><span class="pill" style="color: #fca5a5">Crypto</span><span class="pill" style="color: #fca5a5">Diet products</span></div></div>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; font-size: 14px"><div><span class="lbl">Max deals per week</span>3</div><div><span class="lbl">Turnaround</span>5 working days</div><div><span class="lbl">Revisions included</span>1</div><div><span class="lbl">Exclusivity</span>Only same category, 30 days max</div></div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 14px"><div style="font-size: 14px">Auto-accept offers that meet every rule</div><button aria-label="Toggle auto-accept" onClick="{{toggleAuto}}" style="{{autoStyle}}"><span style="width: 26px; height: 26px; border-radius: 50%; background: #fff"></span></button></div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isProfile}}" hint-placeholder-val="{{ false }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+        <div class="card">
+          <b style="font-size: 18px">Connected accounts</b><div style="font-size: 13px; color: #a7a3b3; margin: 4px 0 14px">Stats come from the platforms, not typed in. Brands see the verified badge.</div>
+          <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px">
+            <div style="display: flex; justify-content: space-between"><span><b>Instagram</b> @mariam.brews</span><span style="color: #6ee7b7">86.2k · verified</span></div>
+            <div style="display: flex; justify-content: space-between"><span><b>TikTok</b> @mariambrews</span><span style="color: #6ee7b7">41.0k · verified</span></div>
+            <div style="display: flex; justify-content: space-between"><span><b>YouTube</b></span><button class="btng">Connect</button></div>
+          </div>
+        </div>
+        <div class="card">
+          <b style="font-size: 18px">Audience</b>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px; font-size: 13px">
+            <div style="display: flex; align-items: center; gap: 10px"><span style="width: 90px">Cairo</span><div style="flex: 1; height: 8px; border-radius: 4px; background: #1d1b25"><div style="width: 58%; height: 8px; border-radius: 4px; background: #f472b6"></div></div><span>58%</span></div>
+            <div style="display: flex; align-items: center; gap: 10px"><span style="width: 90px">Alexandria</span><div style="flex: 1; height: 8px; border-radius: 4px; background: #1d1b25"><div style="width: 14%; height: 8px; border-radius: 4px; background: #f472b6"></div></div><span>14%</span></div>
+            <div style="display: flex; align-items: center; gap: 10px"><span style="width: 90px">Riyadh</span><div style="flex: 1; height: 8px; border-radius: 4px; background: #1d1b25"><div style="width: 9%; height: 8px; border-radius: 4px; background: #f472b6"></div></div><span>9%</span></div>
+            <div style="display: flex; align-items: center; gap: 10px"><span style="width: 90px">Age 25 to 34</span><div style="flex: 1; height: 8px; border-radius: 4px; background: #1d1b25"><div style="width: 52%; height: 8px; border-radius: 4px; background: #a78bfa"></div></div><span>52%</span></div>
+          </div>
+          <div style="font-size: 13px; color: #a7a3b3; margin-top: 12px">Real-audience score 97% · avg engagement 5.8%</div>
+        </div>
+        <div class="card">
+          <b style="font-size: 18px">Media kit</b><div style="font-size: 13px; color: #a7a3b3; margin: 4px 0 14px">Built and updated by your agent. Share the link in your bio; brands that book through it get a first-deal credit.</div>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px"><span class="pill">UGC creator</span><span class="pill">Influencer</span><span class="pill">Photographer</span></div>
+          <div style="padding: 12px 14px; border-radius: 14px; background: #15131c; font-size: 14px">mavn.co/mariam.brews</div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isStudio}}" hint-placeholder-val="{{ false }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px">
+        <div class="card">
+          <b style="font-size: 18px">Brief checker</b><div style="font-size: 13px; color: #a7a3b3; margin: 4px 0 14px">Draft: Nile Roast Ramadan teaser v2 · checked before the brand sees it</div>
+          <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+            <div style="display: flex; gap: 10px"><span style="color: #6ee7b7; font-weight: 700">Pass</span>Product on screen 9s (brief asks 5s)</div>
+            <div style="display: flex; gap: 10px"><span style="color: #6ee7b7; font-weight: 700">Pass</span>Says “Ramadan blend” and the launch date</div>
+            <div style="display: flex; gap: 10px"><span style="color: #6ee7b7; font-weight: 700">Pass</span>#ad and paid-partnership tag</div>
+            <div style="display: flex; gap: 10px"><span style="color: #fcd34d; font-weight: 700">Fix</span>Logo is small in the last frame; brief asks for a clear end card</div>
+          </div>
+          <div style="display: flex; gap: 10px; margin-top: 16px"><button class="btng">Upload new draft</button><a class="btnw" href="CreatorHome.dc.html">Send to brand</a></div>
+        </div>
+        <div class="card">
+          <b style="font-size: 18px">Tools</b>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px">
+            <button class="btng" style="border-radius: 14px; padding: 16px; text-align: left">Hook writer<br><span style="font-size: 12px; color: #a7a3b3; font-weight: 500">trained on your top posts</span></button>
+            <button class="btng" style="border-radius: 14px; padding: 16px; text-align: left">Script and teleprompter<br><span style="font-size: 12px; color: #a7a3b3; font-weight: 500">Arabic and English</span></button>
+            <button class="btng" style="border-radius: 14px; padding: 16px; text-align: left">Auto captions<br><span style="font-size: 12px; color: #a7a3b3; font-weight: 500">Egyptian Arabic</span></button>
+            <button class="btng" style="border-radius: 14px; padding: 16px; text-align: left">Repurpose<br><span style="font-size: 12px; color: #a7a3b3; font-weight: 500">one video to 5 formats</span></button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isStore}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px"><div style="font-size: 14px; color: #c9c5d3">4 listings · EGP 9,600 earned from the store this year</div><button class="btnw">List new content</button></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+        <sc-for list="{{listings}}" as="l" hint-placeholder-count="4">
+          <div class="card" style="padding: 0; overflow: hidden"><div style="{{l.thumb}}"></div><div style="padding: 16px">
+            <div style="font-weight: 700">{{l.title}}</div><div style="font-size: 12px; color: #a7a3b3; margin-top: 3px">{{l.tiers}}</div>
+            <div style="display: flex; justify-content: space-between; margin-top: 12px; font-size: 14px"><b>{{l.price}}</b><span style="color: #6ee7b7">{{l.sales}}</span></div>
+          </div></div>
+        </sc-for>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isMoney}}" hint-placeholder-val="{{ false }}">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 18px">
+        <div class="card" style="padding: 18px"><span class="lbl">Available</span><div style="font-size: 28px; font-weight: 700">{{avail}}</div><button class="btnw" style="margin-top: 10px" onClick="{{withdraw}}">{{wdLabel}}</button></div>
+        <div class="card" style="padding: 18px"><span class="lbl">In escrow</span><div style="font-size: 28px; font-weight: 700">EGP 21,700</div><div style="font-size: 13px; color: #a7a3b3">3 deals · released on approval</div></div>
+        <div class="card" style="padding: 18px"><span class="lbl">Early payout</span><div style="font-size: 15px; line-height: 1.5; margin-top: 4px">Get escrowed money now for a 2% fee.</div></div>
+        <div class="card" style="padding: 18px"><span class="lbl">This year</span><div style="font-size: 28px; font-weight: 700">EGP 214k</div><div style="font-size: 13px; color: #a7a3b3">tax summary ready</div></div>
+      </div>
+      <div class="card" style="overflow-x: auto">
+        <b style="font-size: 18px">Invoices</b>
+        <table class="t" style="margin-top: 10px; min-width: 640px">
+          <thead><tr><th scope="col" style="width: 16%">Invoice</th><th scope="col" style="width: 30%">Brand and deal</th><th scope="col" style="width: 16%">Date</th><th scope="col" style="width: 18%; text-align: right">Amount</th><th scope="col" style="width: 20%">Status</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" style="text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.06)">MA-0142</th><td>Nile Roast · Ramadan Reels</td><td>Dec 14</td><td style="text-align: right">EGP 6,500</td><td style="color: #fcd34d">In escrow</td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.06)">MA-0141</th><td>Store · suhoor flat-lays</td><td>Dec 11</td><td style="text-align: right">EGP 2,100</td><td style="color: #6ee7b7">Paid</td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.06)">MA-0139</th><td>Nile Roast · taste-test Reel</td><td>Nov 28</td><td style="text-align: right">EGP 6,000</td><td style="color: #6ee7b7">Paid in 1 day</td></tr>
+            <tr><th scope="row" style="text-align: left; padding: 12px">MA-0136</th><td>Brew Lab · Stories</td><td>Nov 19</td><td style="text-align: right">EGP 2,600</td><td style="color: #6ee7b7">Paid</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </sc-if>
+  </div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: 'opp', dec: {}, auto: true, wd: false }; }
+  renderVals() {
+    const S = this.state, tab = S.tab, on = 'background:#fff;color:#0b0a10';
+    const tabs = [['opp', 'Opportunities'], ['agent', 'My agent'], ['profile', 'Profile and media kit'], ['studio', 'Studio'], ['store', 'Store'], ['money', 'Earnings and invoices']].map(([id, label]) => ({ label, pick: () => this.setState({ tab: id }), style: tab === id ? on : '' }));
+    const offers = [
+      ['o1', 'Nile Roast Coffee', 'NR', '#3b2412', '2 Reels + 3 Stories · Ramadan launch · Feb 10', 'EGP 6,500', '3-month paid rights', 'coffee niche, your taste-test Reel was their best ad', 'Pays in 1.2 days on average · 14 deals on mavn', 'Agreed by agents · needs your tap'],
+      ['o2', 'Brew Lab', 'BL', '#1e3a8a', '1 Reel · V60 tutorial · due Jan 20', 'EGP 5,000', 'organic only', 'home-brewing audience, 5.8% engagement', 'Pays in 2.4 days · 6 deals', 'Your agent countered at 6,000'],
+      ['o3', 'Cairo Bakehouse', 'CB', '#7c2d12', '3 Stories · Ramadan kunafa box', 'EGP 3,200', 'organic only', 'suhoor content does well for you', 'New brand on mavn · escrow required', 'Meets all your rules']
+    ].map(([id, brand, mono, c, what, price, rights, why, rep, status]) => ({ brand, mono, what, price, rights, why, rep, status,
+      logo: 'flex:none;width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;background:' + c,
+      open: !S.dec[id], closed: !!S.dec[id], result: S.dec[id] === 'ok' ? 'Accepted · contract sent' : 'Declined politely by your agent',
+      accept: () => this.setState({ dec: { ...S.dec, [id]: 'ok' } }), decline: () => this.setState({ dec: { ...S.dec, [id]: 'no' } }) }));
+    const listings = [
+      ['Suhoor table flat-lays', 'Organic EGP 2,100 · Paid +40% · Exclusive on request', 'from EGP 2,100', '5 sold', '#4a2c0a,#a16207'],
+      ['Latte art B-roll', 'Organic + paid, 1 year', 'from EGP 1,400', '2 sold', '#3b2412,#7c4a1e'],
+      ['Morning kitchen preset pack', 'Personal use', 'EGP 250', '31 sold', '#3f1d38,#9d174d'],
+      ['Custom product shoot', 'You send the product, I shoot 10 photos', 'from EGP 2,900', 'Booked 2×', '#1f3a33,#3f6f5c']
+    ].map(([title, tiers, price, sales, g]) => ({ title, tiers, price, sales, thumb: 'height:140px;background:linear-gradient(160deg,' + g + ')' }));
+    return { tabs, isOpp: tab === 'opp', isAgent: tab === 'agent', isProfile: tab === 'profile', isStudio: tab === 'studio', isStore: tab === 'store', isMoney: tab === 'money',
+      offers, listings, toggleAuto: () => this.setState({ auto: !S.auto }),
+      autoStyle: 'flex:none;width:56px;height:32px;border-radius:999px;border:0;cursor:pointer;padding:3px;display:flex;' + (S.auto ? 'background:#8b5cf6;justify-content:flex-end' : 'background:#2a2733;justify-content:flex-start'),
+      avail: S.wd ? 'EGP 0' : 'EGP 18,400', wdLabel: S.wd ? 'On its way · 1 working day' : 'Withdraw to bank', withdraw: () => this.setState({ wd: true }) };
+  }
+}
+</script>
+</body>
+</html>

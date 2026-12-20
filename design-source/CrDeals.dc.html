@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deals and production</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11l3 3 5-6"/><rect x="3.5" y="4" width="17" height="16" rx="3"/></svg></span><span style="font-size: 17px; font-weight: 800">Deals and production</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px; align-items: center"><span style="width: 18px; height: 18px; border-radius: 50%; background: linear-gradient(135deg,#ffc857,#ff7a9c); color: #1a0b04; font-size: 8px; font-weight: 800; display: flex; align-items: center; justify-content: center">MA</span>Mariam Adel · Creator</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">02 · Deals and production</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Deals and production</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Every booked deal in one place: the brief, the brand kit, deliverables, deadlines and escrow. Zain checks each draft before the brand sees it.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_CrAgentProfile}}">Zain, your manager <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>5 active deals · 1 draft ready to send</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Zain, your manager</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">5</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Active</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">EGP 21.7k</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">In escrow</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">Jan 28</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Next deadline</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask Zain, e.g. “What is due this week?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Zain, your manager is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_board}}" hint-placeholder-val="{{ true }}">
+  <div class="scroll-x"><div style="display: grid; grid-template-columns: repeat(6, minmax(190px, 1fr)); gap: 12px; min-width: 1180px">
+    <sc-for list="{{cols}}" as="c" hint-placeholder-count="6">
+      <div class="inset" style="padding: 12px; min-height: 260px">
+        <div style="display: flex; justify-content: space-between; align-items: center"><span class="mono" style="color: #b3aa9c">{{c.name}}</span><span class="chip" style="padding: 2px 8px">{{c.n}}</span></div>
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px">
+          <sc-for list="{{c.cards}}" as="d" hint-placeholder-count="1"><button onClick="{{d.open}}" class="card lift" style="padding: 12px; text-align: left; cursor: pointer; color: #f6f1e9; width: 100%"><div style="font-weight: 800; font-size: 13px">{{d.brand}}</div><div class="sub" style="font-size: 12px; margin-top: 2px">{{d.what}}</div><div style="display: flex; justify-content: space-between; margin-top: 8px; font-size: 12px"><b>{{d.price}}</b><span style="{{d.dueStyle}}">{{d.due}}</span></div></button></sc-for>
+        </div>
+      </div>
+    </sc-for>
+  </div></div>
+</sc-if>
+
+<sc-if value="{{tab_room}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 16px"><h2 class="display" style="margin: 0; font-size: 28px; font-weight: 800">Nile Roast · Ramadan Reels</h2><span class="chip ok">Escrow funded · EGP 6,500</span><span class="chip warn">Draft 2 due Jan 28</span></div>
+  <section class="card" style="padding: 16px 18px">
+    <div style="display: flex; gap: 0; align-items: center; overflow-x: auto">
+      <sc-for list="{{steps}}" as="s" hint-placeholder-count="7"><div style="flex: 1 0 90px; text-align: center"><div style="{{s.dot}}">{{s.n}}</div><div style="font-size: 11px; font-weight: 700; margin-top: 6px; color: #d9d1c5">{{s.name}}</div></div></sc-for>
+    </div>
+  </section>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 16px">
+    <section class="card">
+      <h2 class="h2">The brief</h2>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; font-size: 14px">
+        <div><span class="lbl">Deliverables</span>2 Reels + 3 Stories</div><div><span class="lbl">Live window</span>Feb 10 to Mar 1</div>
+        <div><span class="lbl">Rights</span>Paid ads, 3 months, Egypt</div><div><span class="lbl">Revisions</span>1 included</div>
+      </div>
+      <div class="lbl" style="margin-top: 14px">Must include</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip">Bag on screen 5s+</span><span class="chip">“Roasted 48h ago”</span><span class="chip">#ad + partner tag</span><span class="chip">Suhoor setting</span></div>
+      <div class="lbl" style="margin-top: 16px">Brand kit from Nile Roast</div>
+      <div class="inset" style="display: flex; gap: 12px; align-items: center; padding: 12px; flex-wrap: wrap">
+        <span style="width: 40px; height: 40px; border-radius: 50%; background: #1d4b3c; color: #f2c879; display: flex; align-items: center; justify-content: center; font: 800 13px 'Plus Jakarta Sans',sans-serif; flex: none">NR</span>
+        <div style="display: flex; gap: 4px"><span style="width: 18px; height: 18px; border-radius: 5px; background: #1d4b3c"></span><span style="width: 18px; height: 18px; border-radius: 5px; background: #f2c879"></span><span style="width: 18px; height: 18px; border-radius: 5px; background: #f6f1e9"></span><span style="width: 18px; height: 18px; border-radius: 5px; background: #3a2418"></span></div>
+        <div style="flex: 1 1 160px; min-width: 0"><div style="font-weight: 800; font-size: 13px">Logos, end card, voice, photo style</div><div class="sub" style="font-size: 12px">Never: discounts first, competitor names</div></div>
+        <button class="ghost sm">Download kit</button>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="h2">Deliverables</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px">
+        <sc-for list="{{dels}}" as="d" hint-placeholder-count="5"><div class="inset" style="display: flex; gap: 12px; align-items: center; padding: 10px 12px"><span style="{{d.tile}}"></span><div style="flex: 1; min-width: 0"><div style="font-weight: 800; font-size: 14px">{{d.name}}</div><div class="sub" style="font-size: 12px">{{d.meta}}</div></div><span class="{{d.cls}}">{{d.st}}</span></div></sc-for>
+      </div>
+      <div style="margin-top: 14px; border: 1.5px dashed rgba(255,236,214,.22); border-radius: 16px; padding: 18px; text-align: center"><div style="font-weight: 800">Drop your draft here</div><div class="sub" style="font-size: 13px; margin-top: 4px">Zain checks it against the brief and the brand kit before the brand sees it.</div><button class="btn sm" style="margin-top: 12px" onClick="{{upload}}">{{uploadLabel}}</button></div>
+    </section>
+  </div>
+  <section class="card hl" style="margin-top: 16px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><div><h2 class="h2">Pre-check: Reel 1, draft 2</h2><div class="sub" style="margin-top: 4px">Checked by Zain before the brand sees it · brand fit 96%</div></div><span class="chip ok">Ready to send</span></div>
+    <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px">
+      <sc-for list="{{checks}}" as="c" hint-placeholder-count="5"><div class="inset" style="display: flex; gap: 10px; align-items: center; padding: 10px 12px; font-size: 14px"><span class="{{c.cls}}">{{c.res}}</span>{{c.t}}</div></sc-for>
+    </div>
+    <div style="display: flex; gap: 8px; margin-top: 14px; justify-content: flex-end; flex-wrap: wrap"><button class="ghost sm">Fix with Studio</button><button class="btn sm" onClick="{{send}}">{{sendLabel}}</button></div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_cal}}" hint-placeholder-val="{{ false }}">
+  <div class="stagger" style="display: flex; flex-direction: column; gap: 10px">
+    <sc-for list="{{cal}}" as="c" hint-placeholder-count="6"><div class="card" style="display: flex; gap: 16px; align-items: center; padding: 14px 18px; flex-wrap: wrap"><div style="width: 64px; text-align: center"><div class="mono" style="color: #ff9b6b">{{c.mon}}</div><div class="num" style="font-size: 26px">{{c.day}}</div></div><div style="flex: 1 1 240px; min-width: 0"><div style="font-weight: 800">{{c.what}}</div><div class="sub" style="font-size: 13px">{{c.brand}}</div></div><span class="{{c.cls}}">{{c.kind}}</span></div></sc-for>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'board', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'mgr';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['due|deadline|when', 'Next up: shoot Reel 2 on Jan 25, deliver both Reels on Jan 28. Brew Lab’s tutorial is due Feb 3. You have 2 free days between them.'], ['paid|money|escrow', 'Nile Roast funded EGP 6,500 in escrow before you started. It releases when they approve, usually within 48 hours of delivery.'], ['', 'Reel 1 draft 2 passed every check at 96% brand fit. I recommend sending it now so the brand has time before the Jan 28 deadline.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["board", "Board"], ["room", "Deal room"], ["cal", "Deadlines"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['What is due this week?', 'When do I get paid?', 'Is my draft ready?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const ART = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"};
+    const C = [['Agreed', [['Hekaya Kitchenware', 'UGC · 3 hooks', 'EGP 3,600', 'Feb 6', 0]]], ['Contract', [['Brew Lab', 'V60 tutorial', 'EGP 4,900', 'Feb 3', 0]]], ['Escrow funded', [['Nile Roast', '2 Reels + 3 Stories', 'EGP 6,500', 'Jan 28', 1]]], ['In review', [['Nile Roast', 'Taste-test Reel (rebook)', 'EGP 6,000', 'Today', 1], ['Studio Kemet', 'Photo set', 'EGP 2,100', 'Tomorrow', 0]]], ['Approved', [['Zahra Bakery', 'Story set', 'EGP 1,800', 'Paying', 0]]], ['Paid', [['Brew Lab', 'Stories', 'EGP 2,600', 'Nov 19', 0], ['Nile Roast', 'Taste test', 'EGP 6,000', 'Nov 28', 0]]]];
+    const cols = C.map(([name, ds]) => ({ name, n: ds.length, cards: ds.map(([brand, what, price, due, hot]) => ({ brand, what, price, due, dueStyle: 'font-weight:800;color:' + (hot ? '#ffd88a' : '#b3aa9c'), open: () => this.setState({ tab: 'room' }) })) }));
+    const SN = ['Agreed', 'Contract', 'Escrow', 'Produce', 'Pre-check', 'Brand review', 'Paid'];
+    const steps = SN.map((name, i) => ({ name, n: i < 3 ? '✓' : String(i + 1), dot: 'width:30px;height:30px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;' + (i < 3 ? 'background:#7ee8c1;color:#0b2a20' : i === 3 ? 'background:#ff6b3d;color:#1a0b04;box-shadow:0 0 18px rgba(255,107,61,.5)' : 'background:rgba(255,244,230,.06);color:#b3aa9c;border:1px solid rgba(255,236,214,.14)') }));
+    const dels = [['pour', 'Reel 1 · taste test', 'Draft 2 · 38s', 'Pre-checked', 'chip ok'], ['suhoor', 'Reel 2 · suhoor setup', 'Shoot Jan 25', 'To do', 'chip'], ['gold', 'Story set (3)', 'Due Feb 8', 'To do', 'chip'], ['latte', 'Raw footage for ads', 'With Reel 1', 'Uploaded', 'chip ok']].map(([a, name, meta, st, cls]) => ({ name, meta, st, cls, tile: 'flex:none;width:40px;height:52px;border-radius:10px;background:' + ART[a] }));
+    const checks = [['Pass', 'Bag on screen for 9 seconds (brief asks 5)'], ['Pass', 'Says “Roasted 48 hours ago” and the launch date'], ['Pass', '#ad and paid-partnership tag in caption'], ['Pass', 'Colors and end card match the Nile Roast kit'], ['Fixed', 'Logo was small in the last frame; Studio enlarged the end card']].map(([res, t]) => ({ res, t, cls: res === 'Pass' ? 'chip ok' : 'chip ai' }));
+    const cal = [['JAN', '25', 'Shoot Reel 2 · suhoor setup', 'Nile Roast', 'Shoot', 'chip'], ['JAN', '28', 'Deliver Reel 1 and 2', 'Nile Roast', 'Deadline', 'chip warn'], ['FEB', '3', 'Deliver V60 tutorial', 'Brew Lab', 'Deadline', 'chip warn'], ['FEB', '6', 'Deliver 3 UGC hooks', 'Hekaya Kitchenware', 'Deadline', 'chip warn'], ['FEB', '10', 'Post Reel 1 at 8 pm', 'Nile Roast', 'Posting', 'chip ai'], ['FEB', '14', 'License ends: taste-test Reel', 'Nile Roast', 'Rights', 'chip']].map(([mon, day, what, brand, kind, cls]) => ({ mon, day, what, brand, kind, cls }));
+    const out = { cols, steps, dels, checks, cal, upload: () => this.setState({ up: true }), uploadLabel: S.up ? 'Draft 3 uploaded · checking' : 'Upload a draft', send: () => this.setState({ sent: true }), sendLabel: S.sent ? 'Sent to Nile Roast' : 'Send to brand' };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

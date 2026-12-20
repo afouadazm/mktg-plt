@@ -1,0 +1,644 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "A2A.dc.html": {
+   "expand": "fill",
+   "h": 1300,
+   "is_interactive": true,
+   "title": "A2A deal: match to close, with approvals",
+   "w": 1440,
+   "x": 1520,
+   "y": 7620
+  },
+  "Admin.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: overview",
+   "w": 1440,
+   "x": 0,
+   "y": 13500
+  },
+  "AdminAgent.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: agent editor (.md files)",
+   "w": 1440,
+   "x": 3040,
+   "y": 13500
+  },
+  "AdminAgents.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: agent registry",
+   "w": 1440,
+   "x": 1520,
+   "y": 13500
+  },
+  "AdminBilling.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: subscriptions",
+   "w": 1440,
+   "x": 7600,
+   "y": 13500
+  },
+  "AdminCRM.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: CRM",
+   "w": 1440,
+   "x": 4560,
+   "y": 13500
+  },
+  "AdminComms.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: communication",
+   "w": 1440,
+   "x": 6080,
+   "y": 13500
+  },
+  "AdminModels.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: AI models",
+   "w": 1440,
+   "x": 10640,
+   "y": 13500
+  },
+  "AdminTokens.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Control: token usage",
+   "w": 1440,
+   "x": 9120,
+   "y": 13500
+  },
+  "Agency.dc.html": {
+   "expand": "fill",
+   "h": 960,
+   "is_interactive": true,
+   "title": "Agency portfolio (older style)",
+   "w": 1440,
+   "x": 1520,
+   "y": 4200
+  },
+  "Agent.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "Agent profiles",
+   "w": 1440,
+   "x": 0,
+   "y": 7720
+  },
+  "Context.dc.html": {
+   "expand": "fill",
+   "h": 2100,
+   "is_interactive": true,
+   "title": "1 Business context",
+   "w": 1440,
+   "x": 0,
+   "y": 5500
+  },
+  "CrAgentProfile.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "Creator agent profiles",
+   "w": 1440,
+   "x": 10640,
+   "y": 11300
+  },
+  "CrDeals.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "is_interactive": true,
+   "title": "C2 Deals and production",
+   "w": 1440,
+   "x": 1520,
+   "y": 11300
+  },
+  "CrEarn.dc.html": {
+   "expand": "fill",
+   "h": 1300,
+   "is_interactive": true,
+   "title": "C6 Earnings",
+   "w": 1440,
+   "x": 4560,
+   "y": 11300
+  },
+  "CrGrowth.dc.html": {
+   "expand": "fill",
+   "h": 1400,
+   "is_interactive": true,
+   "title": "C7 Growth",
+   "w": 1440,
+   "x": 6080,
+   "y": 11300
+  },
+  "CrOffers.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "C1 Marketplace",
+   "w": 1440,
+   "x": 0,
+   "y": 11300
+  },
+  "CrServices.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "C3 Services and profile",
+   "w": 1440,
+   "x": 7600,
+   "y": 11300
+  },
+  "CrSetup.dc.html": {
+   "expand": "fill",
+   "h": 1600,
+   "is_interactive": true,
+   "title": "C8 Team and connectors",
+   "w": 1440,
+   "x": 9120,
+   "y": 11300
+  },
+  "CrStore.dc.html": {
+   "expand": "fill",
+   "h": 1300,
+   "is_interactive": true,
+   "title": "C4 Content store",
+   "w": 1440,
+   "x": 3040,
+   "y": 11300
+  },
+  "CreatorHome.dc.html": {
+   "expand": "fill",
+   "h": 960,
+   "is_interactive": true,
+   "title": "Creator home: Zain, your AI manager",
+   "w": 1440,
+   "x": 0,
+   "y": 10100
+  },
+  "CreatorPhone.dc.html": {
+   "h": 844,
+   "is_interactive": true,
+   "title": "Creator home on a phone",
+   "w": 390,
+   "x": 1520,
+   "y": 10100
+  },
+  "CreatorProfile.dc.html": {
+   "expand": "fill",
+   "h": 2000,
+   "is_interactive": true,
+   "title": "3a Creator profile",
+   "w": 1440,
+   "x": 3040,
+   "y": 7620
+  },
+  "CreatorWork.dc.html": {
+   "h": 1100,
+   "w": 1440,
+   "x": 19760,
+   "y": 2700
+  },
+  "Creators.dc.html": {
+   "expand": "fill",
+   "h": 1900,
+   "is_interactive": true,
+   "title": "3 Creators",
+   "w": 1440,
+   "x": 3040,
+   "y": 5500
+  },
+  "Finance.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "13 Marketing P&L",
+   "w": 1440,
+   "x": 18240,
+   "y": 5500
+  },
+  "Intel.dc.html": {
+   "expand": "fill",
+   "h": 1900,
+   "is_interactive": true,
+   "title": "7 Market intelligence",
+   "w": 1440,
+   "x": 9120,
+   "y": 5500
+  },
+  "Lifecycle.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "is_interactive": true,
+   "title": "9 Customers and retention",
+   "w": 1440,
+   "x": 12160,
+   "y": 5500
+  },
+  "LifecycleAr.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "is_interactive": true,
+   "title": "9 Customers and retention, Arabic",
+   "w": 1440,
+   "x": 6080,
+   "y": 7620
+  },
+  "Main.dc.html": {
+   "expand": "fill",
+   "h": 960,
+   "is_interactive": true,
+   "title": "Home: agent island (older dark style)",
+   "w": 1440,
+   "x": 0,
+   "y": 4200
+  },
+  "MainAr.dc.html": {
+   "expand": "fill",
+   "h": 960,
+   "is_interactive": true,
+   "title": "Home in Arabic (right-to-left)",
+   "w": 1440,
+   "x": 3510,
+   "y": 4200
+  },
+  "MainPhone.dc.html": {
+   "h": 844,
+   "is_interactive": true,
+   "title": "Home on a phone",
+   "w": 390,
+   "x": 3040,
+   "y": 4200
+  },
+  "Media.dc.html": {
+   "expand": "fill",
+   "h": 2100,
+   "is_interactive": true,
+   "title": "5 Media buying",
+   "w": 1440,
+   "x": 6080,
+   "y": 5500
+  },
+  "Onboarding.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Onboarding: start here (first run)",
+   "w": 1440,
+   "x": 0,
+   "y": 2700
+  },
+  "OnboardingAr.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Onboarding in Arabic",
+   "w": 1440,
+   "x": 4560,
+   "y": 2700
+  },
+  "OnboardingReview.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Onboarding: review what Sana built",
+   "w": 1440,
+   "x": 3040,
+   "y": 2700
+  },
+  "OnboardingScan.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "is_interactive": true,
+   "title": "Onboarding: Sana reads your brand (Arabic)",
+   "w": 1440,
+   "x": 1520,
+   "y": 2700
+  },
+  "Pages.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "10 Landing pages",
+   "w": 1440,
+   "x": 13680,
+   "y": 5500
+  },
+  "Performance.dc.html": {
+   "expand": "fill",
+   "h": 1800,
+   "is_interactive": true,
+   "title": "6 Performance",
+   "w": 1440,
+   "x": 7600,
+   "y": 5500
+  },
+  "Pipeline.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "is_interactive": true,
+   "title": "8 Pipeline and content",
+   "w": 1440,
+   "x": 10640,
+   "y": 5500
+  },
+  "Reputation.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "12 Reputation",
+   "w": 1440,
+   "x": 16720,
+   "y": 5500
+  },
+  "ReputationAr.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "12 Reputation, Arabic",
+   "w": 1440,
+   "x": 7600,
+   "y": 7620
+  },
+  "Schedule.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "is_interactive": true,
+   "title": "4 Schedule and execution",
+   "w": 1440,
+   "x": 4560,
+   "y": 5500
+  },
+  "Search.dc.html": {
+   "expand": "fill",
+   "h": 1500,
+   "is_interactive": true,
+   "title": "11 Search and AI visibility",
+   "w": 1440,
+   "x": 15200,
+   "y": 5500
+  },
+  "Setup.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "is_interactive": true,
+   "title": "2 Setup",
+   "w": 1440,
+   "x": 1520,
+   "y": 5500
+  },
+  "Usage.dc.html": {
+   "expand": "fill",
+   "h": 1300,
+   "is_interactive": true,
+   "title": "Plan and usage (brand)",
+   "w": 1440,
+   "x": 4560,
+   "y": 7620
+  },
+  "UsageCreator.dc.html": {
+   "expand": "fill",
+   "h": 1300,
+   "is_interactive": true,
+   "title": "Creator plan and usage",
+   "w": 1440,
+   "x": 12160,
+   "y": 11300
+  },
+  "Hq.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "HQ home: 3D island with the crew (start here)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqPhone.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "HQ on a phone",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqProfile.dc.html": {
+   "x": 1990,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "Agent profile (Luna)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqChat.dc.html": {
+   "x": 3510,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "Agent chat (Nadia)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqWorkspace.dc.html": {
+   "x": 5030,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "Agent workspace (Nadia)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqMarket.dc.html": {
+   "x": 6550,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "Creator marketplace",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqCreator.dc.html": {
+   "x": 8070,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "Creator profile (Omar Lens)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqContext.dc.html": {
+   "x": 0,
+   "y": 1060,
+   "w": 1440,
+   "h": 960,
+   "title": "Top menu · Context",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqSetup.dc.html": {
+   "x": 1520,
+   "y": 1060,
+   "w": 1440,
+   "h": 960,
+   "title": "Top menu · Setup",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqAssets.dc.html": {
+   "x": 3040,
+   "y": 1060,
+   "w": 1440,
+   "h": 960,
+   "title": "Top menu · Assets",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HqActivity.dc.html": {
+   "x": 4560,
+   "y": 1060,
+   "w": 1440,
+   "h": 960,
+   "title": "Top menu · Activity",
+   "expand": "fill",
+   "is_interactive": true
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-12-14T22:49:00Z",
+  "v": 1
+ },
+ "designSystems": [],
+ "launch": {
+  "view": "focused",
+  "file": "Hq.dc.html"
+ },
+ "notes": {
+  "t0": {
+   "kind": "title1",
+   "maxW": 5960,
+   "text": "First run: onboarding with Sana",
+   "w": 240,
+   "x": 0,
+   "y": 2400
+  },
+  "t1": {
+   "kind": "title1",
+   "maxW": 4950,
+   "text": "Home, phone, Arabic and agency view",
+   "w": 240,
+   "x": 0,
+   "y": 3900
+  },
+  "t2": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "Brand workspaces",
+   "w": 240,
+   "x": 0,
+   "y": 5200
+  },
+  "t3": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "Creator side",
+   "w": 240,
+   "x": 0,
+   "y": 9800
+  },
+  "t4": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "Control system (backend)",
+   "w": 240,
+   "x": 0,
+   "y": 13200
+  },
+  "tnew": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "New design: 3D island HQ (start here)",
+   "w": 240,
+   "x": 0,
+   "y": -300
+  }
+ },
+ "order": [
+  "Hq.dc.html",
+  "HqPhone.dc.html",
+  "HqProfile.dc.html",
+  "HqChat.dc.html",
+  "HqWorkspace.dc.html",
+  "HqMarket.dc.html",
+  "HqCreator.dc.html",
+  "HqContext.dc.html",
+  "HqSetup.dc.html",
+  "HqAssets.dc.html",
+  "HqActivity.dc.html",
+  "Onboarding.dc.html",
+  "OnboardingScan.dc.html",
+  "OnboardingReview.dc.html",
+  "OnboardingAr.dc.html",
+  "Main.dc.html",
+  "Agency.dc.html",
+  "MainPhone.dc.html",
+  "MainAr.dc.html",
+  "Context.dc.html",
+  "Setup.dc.html",
+  "Creators.dc.html",
+  "Schedule.dc.html",
+  "Media.dc.html",
+  "Performance.dc.html",
+  "Intel.dc.html",
+  "Pipeline.dc.html",
+  "Lifecycle.dc.html",
+  "Pages.dc.html",
+  "Search.dc.html",
+  "Reputation.dc.html",
+  "Finance.dc.html",
+  "LifecycleAr.dc.html",
+  "ReputationAr.dc.html",
+  "CreatorProfile.dc.html",
+  "Agent.dc.html",
+  "A2A.dc.html",
+  "Usage.dc.html",
+  "CreatorHome.dc.html",
+  "CreatorPhone.dc.html",
+  "CrOffers.dc.html",
+  "CrDeals.dc.html",
+  "CrStore.dc.html",
+  "CrEarn.dc.html",
+  "CrGrowth.dc.html",
+  "CrServices.dc.html",
+  "CrSetup.dc.html",
+  "CrAgentProfile.dc.html",
+  "UsageCreator.dc.html",
+  "Admin.dc.html",
+  "AdminAgents.dc.html",
+  "AdminAgent.dc.html",
+  "AdminCRM.dc.html",
+  "AdminComms.dc.html",
+  "AdminBilling.dc.html",
+  "AdminTokens.dc.html",
+  "AdminModels.dc.html",
+  "CreatorWork.dc.html"
+ ],
+ "pages": [],
+ "title": "mavn prototype"
+}

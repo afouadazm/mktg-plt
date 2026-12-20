@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Landing pages</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+
+.pg-frame{border-radius:18px;overflow:hidden;border:1px solid rgba(255,236,214,.14);background:#f4ecdf;color:#22301f;font-family:Manrope,sans-serif;margin:0 auto;transition:max-width .35s}
+.pg-bar{display:flex;gap:6px;align-items:center;padding:9px 12px;background:#e7ddcd;font-size:11px;color:#6b6152}
+.pg-bar i{width:9px;height:9px;border-radius:50%;background:#cbbfae;display:inline-block}
+.pg-sec{position:relative;padding:22px 24px;border-bottom:1px solid rgba(34,48,31,.08)}
+.pg-sec.sel{outline:2px solid #ff6b3d;outline-offset:-2px}
+.pg-tag{position:absolute;top:8px;inset-inline-end:8px;font:700 10px Manrope,sans-serif;background:#ff6b3d;color:#fff;padding:2px 8px;border-radius:999px}
+.pg-btn{display:inline-block;background:#1f5c45;color:#f4ecdf;font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px}
+.pg-h{font:800 26px/1.15 'Plus Jakarta Sans',sans-serif;margin:0;color:#1d2b1a}
+.pg-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.pg-card{background:#fffaf2;border-radius:12px;padding:10px 12px;font-size:12px;color:#3c4a37}
+.pg-frame.mob .pg-row{grid-template-columns:1fr}
+.pg-frame.mob .pg-h{font-size:21px}
+
+@media (max-width: 860px){.pg-grid{grid-template-columns:1fr!important}}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18M6 6.3h.01M8.5 6.3h.01M7 12h6M7 15.5h10"/></svg></span><span style="font-size: 17px; font-weight: 800">Landing pages</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">10 · Landing pages</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Landing pages</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Pages your ads, creators and messages send people to, built from your brand kit, in Arabic and English, and tested on paid and delivered orders.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/a77dbd651bae06da44bc7d1deefd7e09" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Content studio agent <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>6 pages live · 2 tests running</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Content studio</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">6</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Pages</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">3.4%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Converts</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">2.1 s</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Mobile load</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask Content studio, e.g. “Why do people leave at checkout?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Content studio agent is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/a77dbd651bae06da44bc7d1deefd7e09" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_pages}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px"><div class="inset"><div class="num" style="font-size: 26px">6</div><div class="sub">Live pages</div></div><div class="inset"><div class="num" style="font-size: 26px">3.4%</div><div class="sub">Visit to first box, main page</div></div><div class="inset"><div class="num" style="font-size: 26px; color: #7ee8c1">2.1 s</div><div class="sub">Mobile load time</div></div><div class="inset"><div class="num" style="font-size: 26px; color: #ffc857">41%</div><div class="sub">Leave when shipping cost appears</div></div></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 18px">
+    <sc-for list="{{pages}}" as="p" hint-placeholder-count="6">
+      <section class="card" style="padding: 0; overflow: hidden">
+        <div style="{{p.bg}}"><div style="padding: 12px; display: flex; justify-content: space-between"><span class="chip" style="background: rgba(0,0,0,.45); font-size: 10px">{{p.url}}</span><span class="{{p.stCls}}" style="font-size: 10px">{{p.st}}</span></div></div>
+        <div style="padding: 14px 16px">
+          <b style="font-size: 15px">{{p.n}}</b><div class="sub" style="font-size: 12px; margin-top: 3px">{{p.who}}</div>
+          <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; font-size: 12px"><div><div class="sub" style="font-size: 10px">Visits 30d</div><b>{{p.v}}</b></div><div><div class="sub" style="font-size: 10px">Converts</div><b>{{p.cr}}</b></div><div><div class="sub" style="font-size: 10px">Traffic from</div><b>{{p.src}}</b></div></div>
+          <div style="display: flex; gap: 6px; margin-top: 12px"><button class="ghost sm" onClick="{{p.edit}}">Open in editor</button><sc-if value="{{p.hasTest}}" hint-placeholder-val="{{ false }}"><span class="chip ai" style="font-size: 10px">A/B test running</span></sc-if></div>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+  <section class="card hl" style="margin-top: 18px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap">
+    <div style="flex: 1; min-width: 300px"><span class="chip ai">Content studio suggests</span><h3 class="h3" style="margin-top: 8px">A page for every creator deal</h3><div class="sub" style="margin-top: 4px">When Mariam’s Reel goes live, her followers land on a page with her video, her words and the same free-grinder offer, instead of the generic home page. Creator pages convert about 1.6× better in your category.</div></div>
+    <button class="btn" onClick="{{mkCreator}}">{{mkCreatorLabel}}</button>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_editor}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 18px; align-items: start" class="pg-grid">
+    <section>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px"><div class="seg"><sc-for list="{{edPages}}" as="e" hint-placeholder-count="3"><button class="{{e.cls}}" onClick="{{e.pick}}">{{e.l}}</button></sc-for></div><div class="seg"><button class="{{deskCls}}" onClick="{{toDesk}}">Desktop</button><button class="{{mobCls}}" onClick="{{toMob}}">Phone</button></div></div>
+      <div class="{{frameCls}}" style="{{frameSt}}">
+        <div class="pg-bar"><i></i><i></i><i></i><span style="margin-inline-start: 8px">{{pg.url}}</span><span style="margin-inline-start: auto" class="pg-lang">{{pg.lang}}</span></div>
+        <sc-for list="{{secs}}" as="s" hint-placeholder-count="6"><div class="{{s.cls}}" style="{{s.st}}" onClick="{{s.pick}}"><sc-if value="{{s.isSel}}" hint-placeholder-val="{{ false }}"><span class="pg-tag">{{s.tag}}</span></sc-if>
+          <sc-if value="{{s.hero}}" hint-placeholder-val="{{ false }}"><div style="display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; align-items: center"><div><div style="font-size: 11px; font-weight: 800; color: #b5862a; letter-spacing: .08em">{{s.eyebrow}}</div><h3 class="pg-h" style="margin-top: 6px">{{s.h}}</h3><p style="font-size: 13px; color: #4b5945; margin: 8px 0 12px">{{s.p}}</p><span class="pg-btn">{{s.cta}}</span><div style="font-size: 11px; color: #6b6152; margin-top: 8px">{{s.note}}</div></div><div style="{{s.img}}"></div></div></sc-if>
+          <sc-if value="{{s.cards}}" hint-placeholder-val="{{ false }}"><div style="font: 800 16px 'Plus Jakarta Sans',sans-serif; color: #1d2b1a">{{s.h}}</div><div class="pg-row"><sc-for list="{{s.items}}" as="i" hint-placeholder-count="3"><div class="pg-card"><b style="display: block; color: #1d2b1a; margin-bottom: 3px">{{i.a}}</b>{{i.b}}</div></sc-for></div></sc-if>
+        </div></sc-for>
+      </div>
+    </section>
+    <aside class="card" style="position: sticky; top: 16px">
+      <div style="display: flex; justify-content: space-between; align-items: center"><h2 class="h2" style="font-size: 18px">Sections</h2><span class="chip ok" style="font-size: 10px">Brand check 97%</span></div>
+      <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 12px"><sc-for list="{{secList}}" as="s" hint-placeholder-count="6"><button onClick="{{s.pick}}" style="{{s.box}}"><span style="flex: 1; text-align: start; font-size: 13px; font-weight: 700">{{s.l}}</span><span class="sub" style="font-size: 11px">{{s.why}}</span></button></sc-for></div>
+      <div class="lbl" style="margin-top: 16px">Hero version</div>
+      <div class="seg"><sc-for list="{{heroV}}" as="h" hint-placeholder-count="2"><button class="{{h.cls}}" onClick="{{h.pick}}">{{h.l}}</button></sc-for></div>
+      <div class="sub" style="font-size: 12px; margin-top: 6px">{{heroNote}}</div>
+      <div class="lbl" style="margin-top: 16px">Change it</div>
+      <div class="inset" style="font-size: 12px; color: #b3aa9c">e.g. “Add a section for cafés” or “Make the hero about suhoor”</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><button class="btn" onClick="{{publish}}">{{pubLabel}}</button><button class="ghost" onClick="{{toTests}}">Test hero A vs B</button></div>
+      <div class="sub" style="font-size: 11px; margin-top: 10px">Built from your brand kit. Every section is checked against your brand rules and your delivery areas.</div>
+    </aside>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_tests}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; align-items: start">
+    <section class="card">
+      <h2 class="h2">Where visitors leave</h2><div class="sub" style="margin-top: 4px">Main subscription page, last 30 days, from your store data</div>
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 16px; font-size: 13px"><sc-for list="{{funnel}}" as="f" hint-placeholder-count="5"><div><div style="display: flex; justify-content: space-between; margin-bottom: 5px"><span>{{f.l}}</span><span class="sub">{{f.v}}</span></div><div class="bar" style="height: 10px"><div style="{{f.w}}"></div></div><sc-if value="{{f.leak}}" hint-placeholder-val="{{ false }}"><div style="font-size: 12px; color: #ffd88a; margin-top: 5px">{{f.note}}</div></sc-if></div></sc-for></div>
+    </section>
+    <section class="card hl">
+      <span class="chip ai">Biggest fix</span>
+      <h3 class="h3" style="margin-top: 10px">Show shipping before checkout</h3>
+      <div class="sub" style="margin-top: 6px">41% of people leave the moment the EGP 45 shipping fee appears. Two options to test, both inside your brand rules:</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px; font-size: 13px"><div class="inset">A. Show “EGP 45 delivery, arrives in 48 hours” on the product page</div><div class="inset">B. Free delivery on subscriptions, priced into the box (EGP 690 → 720)</div></div>
+      <div class="sub" style="font-size: 12px; margin-top: 10px">B changes your price, so it needs your OK even in autopilot.</div>
+      <button class="btn" onClick="{{shipTest}}" style="margin-top: 12px">{{shipLabel}}</button>
+    </section>
+  </div>
+  <section class="card scroll-x" style="margin-top: 18px">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">Page tests</h2><span class="sub">Run with the Media buyer: same traffic split, judged on paid and delivered first boxes</span></div>
+    <table class="t" style="margin-top: 12px; min-width: 880px"><thead><tr><th scope="col" style="width: 34%">Test</th><th scope="col" style="width: 16%">Page</th><th scope="col" style="width: 14%; text-align: end">Result</th><th scope="col" style="width: 18%">Confidence</th><th scope="col" style="width: 18%">Status</th></tr></thead>
+      <tbody><sc-for list="{{tests}}" as="t" hint-placeholder-count="5"><tr><th scope="row">{{t.n}}</th><td class="sub">{{t.p}}</td><td style="{{t.rs}}">{{t.r}}</td><td><div class="bar"><div style="{{t.c}}"></div></div></td><td><span class="{{t.cls}}">{{t.st}}</span></td></tr></sc-for></tbody></table>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_health}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; align-items: start">
+    <section class="card"><h2 class="h2">Speed on phones</h2><div class="sub" style="margin-top: 4px">88% of your visitors are on phones</div>
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px; font-size: 13px"><sc-for list="{{speed}}" as="s" hint-placeholder-count="4"><div style="display: flex; justify-content: space-between; gap: 10px"><span>{{s.n}}<span class="sub" style="display: block; font-size: 11px">{{s.d}}</span></span><span class="{{s.cls}}" style="font-size: 11px; align-self: center">{{s.v}}</span></div></sc-for></div></section>
+    <section class="card"><h2 class="h2">Tracking on every page</h2>
+      <div style="display: flex; flex-direction: column; gap: 9px; margin-top: 14px; font-size: 13px"><div style="display: flex; justify-content: space-between"><span>Meta and TikTok events</span><span class="chip ok" style="font-size: 11px">All 6 pages</span></div><div style="display: flex; justify-content: space-between"><span>GA4 and UTMs</span><span class="chip ok" style="font-size: 11px">All 6 pages</span></div><div style="display: flex; justify-content: space-between"><span>Consent banner</span><span class="chip ok" style="font-size: 11px">On</span></div><div style="display: flex; justify-content: space-between"><span>Broken links</span><span class="chip warn" style="font-size: 11px">2 on café page</span></div></div></section>
+    <section class="card"><h2 class="h2">Arabic versions</h2>
+      <div style="display: flex; flex-direction: column; gap: 9px; margin-top: 14px; font-size: 13px"><div style="display: flex; justify-content: space-between"><span>Subscription page</span><span class="chip ok" style="font-size: 11px">Arabic + English</span></div><div style="display: flex; justify-content: space-between"><span>Ramadan gift box</span><span class="chip ok" style="font-size: 11px">Arabic first</span></div><div style="display: flex; justify-content: space-between"><span>Café supply</span><span class="chip warn" style="font-size: 11px">English only</span></div></div>
+      <div class="sub" style="font-size: 12px; margin-top: 10px">62% of visitors browse in Arabic. Content studio writes both; it doesn’t machine-translate.</div></section>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'pages', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'cnt';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['leave|drop|checkout|shipping', '41% of visitors leave when the EGP 45 shipping fee first appears at checkout. Showing it on the product page is the quickest fix; free delivery priced into the box is bigger but changes your price, so it needs your OK.'], ['creator|mariam', 'Mariam’s page shows her Reel, her quote and the free-grinder offer, at nileroast.com/mariam. Her followers convert about 1.6× better there than on the home page.'], ['ramadan|gift', 'The Ramadan gift box page is ready for Feb 1, Arabic first, with delivery dates and cash on delivery up front. Two hero versions: the occasion for Omar, freshness for Hana.'], ['', 'You have 6 pages. The main one converts 3.4% of visitors into a first box; the biggest leak is the shipping fee appearing late. Two page tests are collecting data.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["pages", "Pages"], ["editor", "Editor"], ["tests", "Conversion tests"], ["health", "Speed and tracking"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Why do people leave at checkout?', 'Make Mariam’s page', 'Is the Ramadan page ready?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const ART = {"gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)"};
+    const PG = [['main', 'Subscription home', 'nileroast.com', 'Everyone · Hana first', 'Live', 'chip ok', '18.2k', '3.4%', 'Ads, search', 'pour', 1], ['gift', 'Ramadan gift box', 'nileroast.com/ramadan', 'Gift-giving Omar', S.pub ? 'Live' : 'Draft · launches Feb 1', S.pub ? 'chip ok' : 'chip warn', 'n/a', 'n/a', 'Ads, WhatsApp', 'suhoor', 0], ['mariam', 'Mariam’s page', 'nileroast.com/mariam', 'Mariam’s followers', S.mkc ? 'Draft ready' : 'Suggested', S.mkc ? 'chip ok' : 'chip', 'n/a', 'n/a', 'Her Reel', 'gold', 0], ['mai', 'Student 250g bag', 'nileroast.com/start', 'Student Mai', 'Live', 'chip ok', '4.1k', '2.2%', 'TikTok', 'latte', 1], ['cafe', 'Café supply', 'nileroast.com/cafes', 'Cafés (wholesale leads)', 'Live', 'chip ok', '640', '18 leads', 'Search, DMs', 'kitchen', 0], ['ref', 'Referral landing', 'nileroast.com/friend', 'Friends of subscribers', 'Ready when referrals launch', 'chip', 'n/a', 'n/a', 'Referral links', 'mint', 0]];
+    const pages = PG.map(([k, n, url, who, st, stCls, v, cr, src, art, test]) => ({ n, url, who, st, stCls, v, cr, src, hasTest: !!test, bg: 'height:120px;background:' + ART[art], edit: () => this.setState({ tab: 'editor', pg: k === 'mai' || k === 'main' || k === 'gift' ? k : 'gift' }) }));
+    const pg = S.pg || 'gift', mob = !!S.mob, hv = S.hv || 'A', sel = S.sel || 'hero';
+    const PAGES = {
+      gift: { url: 'nileroast.com/ramadan', lang: 'العربية · EN', hero: { eyebrow: 'RAMADAN 2027', A: ['A gift that arrives before iftar', 'Our Ramadan blend, roasted this week, in a box worth giving. Handwritten card included.', 'Order a gift box · EGP 950'], B: ['Ramadan tastes better fresh', 'Cardamom, dates and a little cocoa, roasted 48 hours before it reaches them.', 'Send a gift box · EGP 950'], note: 'Delivered in Cairo, Giza and Alexandria within 48 hours. Order by Feb 20 for delivery before iftar.', art: 'suhoor' },
+        rest: [['proof', 'Why it’s different', [['Roasted this week', 'Every box shows the roast date.'], ['Arrives on time', 'Pick the delivery day; we text when it’s out.'], ['Looks the part', 'Gold-foil box, handwritten card.']]], ['inside', 'What’s inside', [['Ramadan blend 250g', 'Cardamom, dates, cocoa'], ['Brewing card', 'Arabic and English'], ['QR gift', 'They get a free bag if they subscribe']]], ['social', 'What people said last year', [['“Arrived the day before Ramadan, my mother loved it.”', 'Omar · New Cairo'], ['“The card was a nice touch.”', 'Dina · Zamalek'], ['4.8 from 612 reviews', 'Verified buyers']]], ['faq', 'Questions', [['Cash on delivery?', 'Yes, in all delivery areas.'], ['Where do you deliver?', 'Cairo, Giza, Alexandria.'], ['Can I add a message?', 'Yes, at checkout.']]]] },
+      main: { url: 'nileroast.com', lang: 'EN · العربية', hero: { eyebrow: 'SPECIALTY COFFEE SUBSCRIPTION', A: ['Café coffee at home, roasted 48 hours ago', 'Fresh beans every month from our Cairo roastery. Skip or pause any time.', 'Start my box · EGP 690/month'], B: ['Stop drinking stale coffee', 'Supermarket beans sit for months. Ours reach you within 48 hours of roasting.', 'Get fresh beans · EGP 690/month'], note: 'EGP 45 delivery · cash on delivery available · cancel in one tap', art: 'pour' },
+        rest: [['proof', 'How it works', [['Pick your roast', 'Or let us choose'], ['We roast it fresh', 'Ships in 48 hours'], ['Skip or pause', 'Any time, one tap']]], ['social', 'From creators and subscribers', [['Mariam Adel’s taste test', '975 orders from one Reel'], ['Nour Samir’s unboxing', '“The smell when you open it…”'], ['4.8 from 612 reviews', 'Verified buyers']]], ['faq', 'Questions', [['Cash on delivery?', 'Yes.'], ['Can I pause?', 'Any time.'], ['Grind?', 'Whole bean or ground for your brewer.']]]] },
+      mai: { url: 'nileroast.com/start', lang: 'العربية', hero: { eyebrow: 'FOR STUDY NIGHTS', A: ['Good coffee, student budget', 'A 250g bag of fresh-roasted beans for EGP 260. No subscription needed.', 'Get a 250g bag · EGP 260'], B: ['Your first bag of real coffee', 'Fresh from the roaster, ground for your French press or moka pot.', 'Try a 250g bag · EGP 260'], note: 'Delivered in 48 hours · cash on delivery', art: 'latte' },
+        rest: [['proof', 'Why fresh matters', [['More flavour', 'Beans lose aroma within weeks'], ['Ground your way', 'French press, moka pot, V60'], ['No commitment', 'One bag, no subscription']]], ['faq', 'Questions', [['Cheaper per cup?', 'About EGP 9 a cup.'], ['Student discount?', 'We gift a brew guide instead.'], ['Delivery?', 'Cairo, Giza, Alexandria.']]]] }
+    };
+    const PX = PAGES[pg], HX = PX.hero[hv];
+    const SECN = { hero: 'Hero', proof: PX.rest.find(r => r[0] === 'proof') ? 'Why it works' : '', inside: 'What’s inside', social: 'Social proof', faq: 'Questions' };
+    const secs = [{ k: 'hero', hero: true, cards: false, eyebrow: PX.hero.eyebrow, h: HX[0], p: HX[1], cta: HX[2], note: PX.hero.note, img: 'aspect-ratio:4/3;border-radius:14px;background:' + ART[PX.hero.art] }]
+      .concat(PX.rest.map(([k, h, items]) => ({ k, hero: false, cards: true, h, items: items.map(([a, b]) => ({ a, b })) })))
+      .map(s => ({ ...s, isSel: sel === s.k, tag: sel === s.k ? 'Selected' : '', cls: 'pg-sec' + (sel === s.k ? ' sel' : ''), st: s.k === 'hero' ? 'background:#f4ecdf' : 'background:#efe5d6', pick: () => this.setState({ sel: s.k }) }));
+    const WHY = { hero: hv === 'A' ? 'Version A' : 'Version B', proof: 'Answers “why pay more”', inside: 'For gift buyers', social: 'Creator videos and reviews', faq: 'COD and delivery areas' };
+    const secList = secs.map(s => ({ l: SECN[s.k] || s.h, why: WHY[s.k] || '', pick: () => this.setState({ sel: s.k }), box: 'display:flex;gap:8px;align-items:center;width:100%;padding:9px 12px;border-radius:12px;cursor:pointer;color:#f6f1e9;font-family:inherit;border:1px solid ' + (sel === s.k ? 'rgba(255,107,61,.55);background:rgba(255,107,61,.08)' : 'rgba(255,236,214,.08);background:rgba(255,244,230,.02)') }));
+    const edPages = [['gift', 'Ramadan gift box'], ['main', 'Subscription home'], ['mai', 'Student bag']].map(([k, l]) => ({ l, cls: pg === k ? 'on' : '', pick: () => this.setState({ pg: k, sel: 'hero' }) }));
+    const heroV = ['A', 'B'].map(v => ({ l: 'Version ' + v, cls: hv === v ? 'on' : '', pick: () => this.setState({ hv: v }) }));
+    const funnel = [['Visited', '18,200', 100, 0, ''], ['Viewed a product', '9,100', 50, 0, ''], ['Added to cart', '2,400', 13, 0, ''], ['Saw shipping cost', '1,420', 7.8, 1, '41% leave here: EGP 45 shipping appears for the first time'], ['Paid and delivered first box', '620', 3.4, 0, '']]
+      .map(([l, v, p, leak, note]) => ({ l, v, w: 'width:' + p + '%' + (leak ? ';background:linear-gradient(90deg,#ffc857,#ff7a9c)' : ''), leak: !!leak, note }));
+    const tests = [['Hero A “Café coffee at home” vs B “Stop drinking stale coffee”', 'Subscription home', '+9% first boxes', 'color:#9cf0cf;text-align:end', 72, 'Collecting · 5 days', 'chip ai'], ['First box EGP 690 vs EGP 649', 'Subscription home', '+11% conversion', 'color:#9cf0cf;text-align:end', 91, 'Needs your call: margin', 'chip'], ['Free grinder vs EGP 40 off first box', 'Subscription home', '+6%', 'text-align:end', 63, 'Collecting', 'chip ai'], ['“Cash on delivery” badge in hero', 'Student bag', '+14% conversion', 'color:#9cf0cf;text-align:end', 95, 'Winner rolled out', 'chip ok'], ['Shipping shown on product page', 'Subscription home', S.ship ? 'Just started' : 'n/a', 'text-align:end', S.ship ? 8 : 0, S.ship ? 'Running · 14 days' : 'Proposed', S.ship ? 'chip ai' : 'chip warn']]
+      .map(([n, p, r, rs, c, st, cls]) => ({ n, p, r, rs, c: 'width:' + c + '%', st, cls }));
+    const speed = [['Largest image loads', 'Time until the main picture shows', '2.1 s · good', 'chip ok'], ['Page reacts to taps', 'Delay after a tap', '120 ms · good', 'chip ok'], ['Layout stays still', 'Nothing jumps while loading', 'Good', 'chip ok'], ['Gift page photos', '3 images are 2 MB each', 'Compress: −1.4 s', 'chip warn']].map(([n, d, v, cls]) => ({ n, d, v, cls }));
+    const out = { pages, mkCreator: () => this.setState({ mkc: true }), mkCreatorLabel: S.mkc ? 'Draft ready · in Pages' : 'Make Mariam’s page',
+      edPages, deskCls: mob ? '' : 'on', mobCls: mob ? 'on' : '', toDesk: () => this.setState({ mob: false }), toMob: () => this.setState({ mob: true }),
+      frameCls: 'pg-frame' + (mob ? ' mob' : ''), frameSt: 'max-width:' + (mob ? '380px' : '100%'), pg: { url: PX.url, lang: PX.lang }, secs, secList, heroV,
+      heroNote: hv === 'A' ? 'A leads with the occasion. Best for Omar.' : 'B leads with freshness. Best for Hana.',
+      publish: () => this.setState({ pub: true }), pubLabel: S.pub ? 'Scheduled · goes live Feb 1' : 'Approve and schedule', toTests: () => this.setState({ tab: 'tests' }),
+      funnel, tests, shipTest: () => this.setState({ ship: true }), shipLabel: S.ship ? 'Testing option A · 14 days' : 'Test option A now', speed };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

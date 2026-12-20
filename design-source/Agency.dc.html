@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agency portfolio</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050507;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#f5f4f7}
+a{color:inherit;text-decoration:none}
+.seg a{padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;color:#a7a3b3}
+.card{background:#0f0e14;border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:20px}
+.lbl{display:block;font-size:12px;font-weight:600;color:#a7a3b3;margin-bottom:6px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.06);color:#d6d2df}
+.btnw{border:0;background:#fff;color:#0b0a10;font:700 13px 'Plus Jakarta Sans',sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer}
+.btng{border:1px solid rgba(255,255,255,.14);background:transparent;color:#fff;font:600 13px 'Plus Jakarta Sans',sans-serif;padding:8px 14px;border-radius:999px;cursor:pointer}
+</style>
+</helmet>
+<div style="min-height: 100vh; box-sizing: border-box; padding: 24px 32px 40px; background: radial-gradient(ellipse at 50% 0%, rgba(124,58,237,.16), rgba(5,5,7,0) 50%)">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+    <div style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap">
+      <div style="font-size: 34px; font-weight: 800; letter-spacing: -1.5px">mavn<span style="color: #8b5cf6">...</span></div>
+      <nav class="seg" aria-label="Workspace" style="display: flex; gap: 2px; padding: 4px; border-radius: 999px; background: #0f0e14; border: 1px solid rgba(255,255,255,.08)">
+        <a href="Main.dc.html">Brand</a><a href="Agency.dc.html" style="background: #fff; color: #0b0a10">Agency</a><a href="CreatorHome.dc.html">Creator</a>
+      </nav>
+      <div style="font-size: 13px; color: #a7a3b3"><b style="color: #fff">Orbit Digital</b> · Agency plan · 6 client workspaces</div>
+    </div>
+    <button class="btnw">Add client</button>
+  </div>
+
+  <div style="max-width: 1320px; margin: 28px auto 0">
+    <div style="display: flex; gap: 14px; align-items: center; padding: 16px 20px; border-radius: 20px; background: rgba(139,92,246,.1); border: 1px solid rgba(167,139,250,.28); flex-wrap: wrap">
+      <div style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%,#ede9fe,#8b5cf6 45%,#3b0764)"></div>
+      <div style="flex: 1; min-width: 260px; font-size: 15px; line-height: 1.5"><b>Sana:</b> 9 approvals are waiting across clients; 4 are older than 24 hours. Glow Pharmacy is 30% under its spend pace, and Tribe Fit's monthly report is ready to send under your logo.</div>
+      <button class="btng">Show the 9 approvals</button>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 20px 0">
+      <div class="card"><span class="lbl">Managed spend, December</span><div style="font-size: 28px; font-weight: 700">EGP 1.42M</div><div style="font-size: 13px; color: #a7a3b3">media + creator fees</div></div>
+      <div class="card"><span class="lbl">Agency margin</span><div style="font-size: 28px; font-weight: 700">EGP 168k</div><div style="font-size: 13px; color: #6ee7b7">rebilled through mavn</div></div>
+      <div class="card"><span class="lbl">Private creator roster</span><div style="font-size: 28px; font-weight: 700">48</div><div style="font-size: 13px; color: #a7a3b3">+ open mavn network</div></div>
+      <div class="card"><span class="lbl">Client approvals waiting</span><div style="font-size: 28px; font-weight: 700">9</div><div style="font-size: 13px; color: #fcd34d">4 older than 24h</div></div>
+    </div>
+
+    <div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start">
+      <div style="flex: 3 1 640px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px">
+        <sc-for list="{{brands}}" as="b" hint-placeholder-count="6">
+          <div class="card" style="display: flex; flex-direction: column; gap: 12px">
+            <div style="display: flex; gap: 12px; align-items: center"><div style="{{b.logo}}">{{b.mono}}</div><div style="min-width: 0"><div style="font-weight: 700">{{b.name}}</div><div style="font-size: 12px; color: #a7a3b3">{{b.kind}}</div></div></div>
+            <div><div style="display: flex; justify-content: space-between; font-size: 12px; color: #c9c5d3; margin-bottom: 6px"><span>Spend pace</span><span>{{b.pace}}</span></div><div style="height: 6px; border-radius: 3px; background: #1d1b25"><div style="{{b.bar}}"></div></div></div>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="pill">{{b.kpi}}</span><span class="pill" style="{{b.apStyle}}">{{b.ap}}</span></div>
+            <a href="Main.dc.html" style="align-self: flex-start; font-size: 13px; font-weight: 600; color: #c4b5fd">Open workspace</a>
+          </div>
+        </sc-for>
+      </div>
+      <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+        <div class="card"><b>Client approval portal</b><div style="font-size: 13px; color: #a7a3b3; margin-top: 6px; line-height: 1.5">Clients approve plans, briefs and content from a link under your brand. No seat needed.</div><div style="padding: 10px 12px; border-radius: 12px; background: #15131c; font-size: 13px; margin-top: 12px">approve.orbitdigital.co</div></div>
+        <div class="card"><b>White-label reports</b><div style="font-size: 13px; color: #a7a3b3; margin-top: 6px; line-height: 1.5">Sana writes each client's monthly report in your template and logo.</div><button class="btng" style="margin-top: 12px">Edit template</button></div>
+        <div class="card"><b>Playbooks</b>
+          <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 10px; font-size: 13px"><div style="display: flex; justify-content: space-between"><span>Ramadan F&amp;B launch</span><span style="color: #a7a3b3">used 4×</span></div><div style="display: flex; justify-content: space-between"><span>DTC subscription growth</span><span style="color: #a7a3b3">used 3×</span></div><div style="display: flex; justify-content: space-between"><span>Founder-led LinkedIn</span><span style="color: #a7a3b3">used 2×</span></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const brands = [
+      ['NR', '#3b2412', 'Nile Roast Coffee', 'DTC coffee · company', 92, 'On pace', 'ROAS 3.4', 2],
+      ['GP', '#065f46', 'Glow Pharmacy', 'Retail chain · company', 70, '30% under', 'CAC EGP 140', 3],
+      ['TF', '#1e3a8a', 'Tribe Fit', 'Gyms · company', 96, 'On pace', '+410 members', 0],
+      ['DS', '#6d28d9', 'Dr. Salma Nabil', 'Dermatologist · personal brand', 88, 'On pace', '+6.2k followers', 1],
+      ['KS', '#9a3412', 'Koshary Street', 'Restaurants · company', 104, '4% over', 'Orders +27%', 2],
+      ['AH', '#334155', 'Ahmed Hossam', 'Startup founder · personal brand', 81, 'On pace', '3 inbound VCs', 1]
+    ].map(([mono, c, name, kind, p, pace, kpi, ap]) => ({ mono, name, kind, pace, kpi,
+      logo: 'flex:none;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff;background:' + c,
+      bar: 'height:6px;border-radius:3px;width:' + Math.min(p, 100) + '%;background:' + (p < 80 ? '#fbbf24' : p > 100 ? '#f87171' : '#a78bfa'),
+      ap: ap ? ap + ' approvals' : 'All clear', apStyle: ap ? 'color:#fcd34d' : 'color:#6ee7b7' }));
+    return { brands };
+  }
+}
+</script>
+</body>
+</html>

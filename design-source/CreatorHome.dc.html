@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mavn for creators</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+
+.wsb{position:relative;width:44px;height:44px;border-radius:12px;border:0;background:transparent;color:#d9d1c5;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.wsb:hover{background:rgba(255,244,230,.08);color:#fff}
+.wsb i{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:#ff6b3d;box-shadow:0 0 0 2px #14100d}
+.wst{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px;background:#f6f1e9;color:#140b06;opacity:0;pointer-events:none;transition:opacity .15s;z-index:20}
+.wsb:hover .wst{opacity:1}
+.nsep{width:1px;align-self:stretch;margin:8px 4px;background:rgba(255,236,214,.14)}
+.tok{display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:999px;border:1px solid rgba(255,236,214,.14);background:rgba(255,244,230,.04);color:#f6f1e9;cursor:pointer;font:800 12px Manrope,sans-serif}
+.tok .rg{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.tok .rg span{width:20px;height:20px;border-radius:50%;background:#17120f}
+.tok small{display:block;font-size:10px;color:#b3aa9c;font-weight:700}
+.mkt-wrap{border-radius:16px;background:conic-gradient(from var(--ang),rgba(126,232,193,.25) 0deg,rgba(126,232,193,.25) 200deg,#7ee8c1 270deg,#6cc7ff 310deg,#ffc857 340deg,rgba(126,232,193,.25) 360deg)}
+.mkt{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border:0;cursor:pointer;color:#f6f1e9;text-align:left;border-radius:14.5px!important;background:linear-gradient(135deg,#0f241d,#17120f 70%)!important;font-family:Manrope,sans-serif;transition:filter .2s}
+.mkt:hover{filter:brightness(1.2)}
+.mkt b{display:block;font-size:13px;font-weight:800;color:#9cf0cf}
+.mkt small{display:block;font-size:11px;color:#b3aa9c;margin-top:1px}
+.mgr{position:relative;border-radius:28px;padding:26px;overflow:hidden;background:radial-gradient(circle at 50% 38%,rgba(255,107,61,.22),rgba(255,107,61,0) 55%),rgba(20,16,13,.9);border:1px solid rgba(255,236,214,.12)}
+.mgr-stage{position:relative;height:300px;display:flex;align-items:flex-end;justify-content:center}
+.mgr-stage img{position:relative;height:280px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.6));animation:mgrb 3.6s ease-in-out infinite;cursor:pointer}
+@keyframes mgrb{50%{transform:translateY(-10px)}}
+.mgr-ring{position:absolute;left:50%;bottom:6px;width:260px;height:64px;transform:translateX(-50%);border-radius:50%;border:1.5px solid rgba(255,155,107,.5);animation:mring 3s ease-out infinite}
+.mgr-ring.r2{animation-delay:1.5s}
+@keyframes mring{0%{transform:translateX(-50%) scale(.7);opacity:.9}100%{transform:translateX(-50%) scale(1.35);opacity:0}}
+.orbit{position:absolute;inset:0;pointer-events:none}
+.orb{position:absolute;padding:6px 11px;border-radius:12px;font:800 11px Manrope,sans-serif;white-space:nowrap;background:rgba(14,11,9,.85);border:1px solid rgba(255,236,214,.16);animation:orbf 4s ease-in-out infinite}
+.orb span{color:#b3aa9c;font-weight:700}
+@keyframes orbf{50%{transform:translateY(-6px)}}
+.say{margin-top:14px;padding:12px 16px;border-radius:16px 16px 16px 4px;background:#f6f1e9;color:#1a0b04;font-size:14px;font-weight:700;line-height:1.45}
+.ticker{height:22px;overflow:hidden;margin-top:12px}
+.ticker div{animation:tick 12s steps(1) infinite}
+.ticker p{margin:0;height:22px;font-size:13px;color:#d9d1c5;display:flex;align-items:center;gap:8px}
+@keyframes tick{0%{transform:translateY(0)}25%{transform:translateY(-22px)}50%{transform:translateY(-44px)}75%{transform:translateY(-66px)}}
+.ctl{display:flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;border:1px solid rgba(255,236,214,.14);background:rgba(255,244,230,.04);color:#f6f1e9;font:700 12px Manrope,sans-serif;cursor:pointer;white-space:nowrap}
+.ctl:hover{background:rgba(255,244,230,.08)}
+.ctl.on{border-color:rgba(255,107,61,.5);background:rgba(255,107,61,.1)}
+.pop2{position:absolute;bottom:calc(100% + 8px);left:0;z-index:20;width:min(420px,88vw);border-radius:18px;background:#1b1511;border:1px solid rgba(255,236,214,.16);box-shadow:0 24px 60px rgba(0,0,0,.55);padding:14px;animation:rise .25s both;text-align:left}
+.opt{display:flex;gap:10px;align-items:center;width:100%;padding:9px 11px;border-radius:12px;cursor:pointer;color:#f6f1e9;font-family:Manrope,sans-serif;border:1px solid rgba(255,236,214,.08);background:rgba(255,244,230,.02);text-align:left}
+.opt.on{border-color:rgba(255,107,61,.5);background:rgba(255,107,61,.1)}
+.stbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.stbar .seg button{font-size:12px;padding:6px 10px}
+.tlx{position:relative;border-radius:12px;overflow:hidden}
+.tlx .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.tlx .play span{width:38px;height:38px;border-radius:50%;background:rgba(14,11,9,.6);display:flex;align-items:center;justify-content:center}
+@media (max-width:760px){.stbar .est{display:none}.pop2{position:fixed;left:12px;right:12px;bottom:150px;width:auto}}
+
+.outc{border-radius:16px;border:1px solid rgba(255,236,214,.14);background:#16110e;overflow:hidden;max-width:640px}
+.outc-h{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;background:transparent;color:#f6f1e9;cursor:pointer;text-align:left;font-family:Manrope,sans-serif}
+.outc-h:hover{background:rgba(255,244,230,.03)}
+.outc-h::after{content:"";width:8px;height:8px;border-right:2px solid #b3aa9c;border-bottom:2px solid #b3aa9c;transform:rotate(45deg);margin:0 4px 4px 0;flex:none}
+.outc-ic{flex:none;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(255,107,61,.12);color:#ff9b6b;font-weight:800}
+.outc-b{border-top:1px solid rgba(255,236,214,.08);padding:12px 14px;animation:rise .35s cubic-bezier(.2,.8,.2,1) both}
+.fi{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.msg{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
+@media (max-width: 760px){
+  .hdr{grid-template-columns:1fr auto!important;padding:12px 14px!important;row-gap:10px!important}
+  .hcenter{grid-column:1 / -1;grid-row:2;flex-direction:column;align-items:stretch!important;gap:8px!important}
+  .hnav{overflow-x:auto;justify-content:space-between;scrollbar-width:none}
+  .hnav::-webkit-scrollbar{display:none}
+  .wst{display:none}
+  .mkt{width:100%}
+  .nsep{margin:8px 2px}
+  .tok small{display:none}
+  .pop{right:12px!important;left:12px!important;width:auto!important}
+  .crow{padding:0 12px 24px!important;gap:14px!important}
+  .mgr{padding:18px}
+  .mgr-stage{height:230px}
+  .mgr-stage img{height:210px}
+  .orb{display:none}
+  .crow .num{font-size:20px!important;white-space:nowrap}
+  .chat-top{padding:12px 14px!important}
+  .chat-body{padding:6px 14px 16px!important}
+  .chat-foot{padding:10px 12px 14px!important}
+  .chat-av{display:none!important}
+  .umsg{max-width:88%!important}
+}
+</style>
+</helmet>
+<div style="position: relative; min-height: 100vh; overflow: hidden; display: flex; flex-direction: column">
+<div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div>
+
+<header class="hdr" style="position: relative; z-index: 8; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 18px 28px">
+  <div style="display: flex; align-items: center; gap: 10px"><span class="mini-orb" style="width: 26px; height: 26px"></span><span class="display" style="font-size: 26px; font-weight: 800">mavn</span><span class="chip" style="padding: 3px 10px; color: #9cf0cf; border-color: rgba(126,232,193,.35)">for creators</span></div>
+  <div class="hcenter" style="display: flex; align-items: center; gap: 12px">
+    <nav aria-label="Workspaces" class="glass hnav" style="display: flex; gap: 2px; padding: 5px; border-radius: 16px"><button class="wsb" onClick="{{ws_CrDeals}}" aria-label="Deals and production"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11l3 3 5-6"/><rect x="3.5" y="4" width="17" height="16" rx="3"/></svg><i></i><span class="wst">Work · Deals and production</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_CrServices}}" aria-label="Services and profile"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></svg><span class="wst">Sell · Services and profile</span></button><button class="wsb" onClick="{{ws_CrStore}}" aria-label="Content store"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="wst">Sell · Content store</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_CrEarn}}" aria-label="Earnings"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M3 10h18M16 15h2"/><path d="M6 6l9-3 1.5 3"/></svg><span class="wst">Money and growth · Earnings</span></button><button class="wsb" onClick="{{ws_CrGrowth}}" aria-label="Growth"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg><i></i><span class="wst">Money and growth · Growth</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_CrSetup}}" aria-label="Team and connectors"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span class="wst">Team · Team and connectors</span></button></nav>
+    <div class="gl mkt-wrap"><button class="gl-in mkt" onClick="{{openMarket}}" aria-label="Open the marketplace"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7ee8c1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l2.5-7.5A2 2 0 0 1 8.4 4h7.2a2 2 0 0 1 1.9 1.5L20 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 13h4l1.5 2.5h5L16 13h4"/></svg><span><b>Marketplace</b><small>3 offers in · 38 brand requests</small></span></button></div>
+  </div>
+  <div style="display: flex; align-items: center; justify-content: flex-end; gap: 10px">
+    <button class="tok" onClick="{{openUsage}}" aria-label="Plan and usage: 72% of tokens used"><span class="rg" style="background: conic-gradient(#ffc857 259deg, rgba(255,244,230,.1) 0)"><span></span></span><span>72%<small>tokens</small></span></button>
+    <button class="icb" onClick="{{toggleNotif}}" aria-label="Notifications" style="position: relative"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: #ff6b3d; color: #1a0b04; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span></button>
+    <button onClick="{{toggleProf}}" aria-label="Profile and settings" style="width: 42px; height: 42px; border-radius: 12px; border: 0; cursor: pointer; color: #1a0b04; font-weight: 800; font-size: 14px; background: linear-gradient(135deg,#ffc857,#ff7a9c)">MA</button>
+  </div>
+  <sc-if value="{{profOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="glass fi pop" style="position: absolute; right: 28px; top: 70px; width: 270px; border-radius: 18px; padding: 12px; background: rgba(22,18,15,.97); z-index: 30">
+      <div style="padding: 6px 8px 12px; border-bottom: 1px solid rgba(255,236,214,.08)"><div style="font-weight: 800">Mariam Adel</div><div class="sub">Creator Pro · @mariam.brews</div></div>
+      <div style="display: flex; flex-direction: column; padding-top: 6px; font-size: 14px; font-weight: 700">
+        <button class="lnk" onClick="{{openKit}}" style="padding: 10px 8px">Profile and media kit</button>
+        <button class="lnk" onClick="{{openRules}}" style="padding: 10px 8px">Zain’s rules</button>
+        <button class="lnk" onClick="{{openUsage}}" style="padding: 10px 8px">Plan and usage</button>
+        <button class="lnk" onClick="{{ws_CrEarn}}" style="padding: 10px 8px">Payouts and taxes</button>
+        <a href="Main.dc.html" style="padding: 10px 8px; color: #b3aa9c">Switch to brand view</a>
+        <a href="Admin.dc.html" style="padding: 10px 8px; margin-top: 6px; border-top: 1px solid rgba(255,236,214,.08); color: #ffd88a">Control system (admin)</a>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{notifOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="glass fi pop" style="position: absolute; right: 80px; top: 70px; width: 360px; border-radius: 18px; padding: 16px; background: rgba(22,18,15,.97); z-index: 30">
+      <b>Needs you</b>
+      <div class="stagger" style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px"><sc-for list="{{needs}}" as="n" hint-placeholder-count="3"><button class="inset" onClick="{{n.go}}" style="text-align: left; color: #f6f1e9; cursor: pointer; border: 0; width: 100%"><div style="font-size: 13px; font-weight: 800">{{n.title}}</div><div class="sub" style="font-size: 12px">{{n.sub}}</div></button></sc-for></div>
+    </div>
+  </sc-if>
+</header>
+
+<main class="crow" style="position: relative; z-index: 2; flex: 1; display: flex; gap: 20px; padding: 0 28px 28px; align-items: flex-start; flex-wrap: wrap; max-width: 1440px; width: 100%; margin: 0 auto; box-sizing: border-box">
+  <section aria-label="Zain, your AI manager" class="mgr fi" style="flex: 1 1 400px; min-width: 0">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div><div class="eyebrow">Your AI manager</div><h1 class="display" style="margin: 6px 0 0; font-size: 34px; font-weight: 800">Zain</h1></div><span class="chip ok"><span class="dot pulse" style="background: #7ee8c1"></span>Working</span></div>
+    <div class="mgr-stage">
+      <span class="mgr-ring"></span><span class="mgr-ring r2"></span>
+      <img src="/_blob/29be210dd0716c8bfb6ca7bcc33da1e1" alt="Zain" onClick="{{openZainProfile}}">
+      <div class="orbit" aria-hidden="true">
+        <div class="orb" style="left: 2%; top: 18%; animation-delay: -1s">EGP 6,500 <span>agreed</span></div>
+        <div class="orb" style="right: 2%; top: 30%; animation-delay: -2.4s">Brew Lab <span>round 2</span></div>
+        <div class="orb" style="left: 6%; bottom: 26%; animation-delay: -.4s">Draft <span>96% fit</span></div>
+        <div class="orb" style="right: 6%; bottom: 14%; animation-delay: -3s">2 pitches <span>sent</span></div>
+      </div>
+    </div>
+    <div class="say">Nile Roast agreed to EGP 6,500, 18% over your floor. Want me to send the contract?</div>
+    <div class="ticker" aria-live="off"><div><p><span class="dot pulse" style="background: #ff9b6b"></span>Negotiating with Brew Lab’s agent…</p><p><span class="dot pulse" style="background: #7ee8c1"></span>Pre-checked Reel 1 against Nile Roast’s brand kit</p><p><span class="dot pulse" style="background: #ffc857"></span>Pitched you to Zahra Bakery’s suhoor brief</p><p><span class="dot pulse" style="background: #6cc7ff"></span>Chasing Studio Kemet’s approval</p></div></div>
+    <div style="display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap"><button class="btn" onClick="{{acceptNR}}">{{acceptLabel}}</button><button class="ghost" onClick="{{openZain}}">Talk to Zain</button><button class="ghost" onClick="{{openZainProfile}}">Profile</button></div>
+  </section>
+
+  <div style="flex: 1.4 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+    <section class="stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
+      <button class="card lift" onClick="{{ws_CrEarn}}" style="text-align: left; cursor: pointer; color: #f6f1e9"><div class="mono" style="color: #8f877b">Available</div><div class="num" style="font-size: 26px; margin-top: 6px">EGP 18,400</div><div class="sub" style="font-size: 12px">Withdraw any time</div></button>
+      <button class="card lift" onClick="{{ws_CrEarn}}" style="text-align: left; cursor: pointer; color: #f6f1e9"><div class="mono" style="color: #8f877b">In escrow</div><div class="num" style="font-size: 26px; margin-top: 6px">EGP 21,700</div><div class="sub" style="font-size: 12px">Safe until approval</div></button>
+      <button class="card lift" onClick="{{ws_CrOffers}}" style="text-align: left; cursor: pointer; color: #f6f1e9"><div class="mono" style="color: #8f877b">Live offers</div><div class="num" style="font-size: 26px; margin-top: 6px">EGP 15,000</div><div class="sub" style="font-size: 12px; color: #9cf0cf">3 negotiating</div></button>
+    </section>
+
+    <section class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h2 class="h2">Zain’s team</h2><button class="lnk" onClick="{{ws_CrSetup}}" style="font-size: 13px; font-weight: 800; color: #ff9b6b">Team and connectors →</button></div>
+      <div class="stagger" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 12px">
+        <sc-for list="{{crew}}" as="t" hint-placeholder-count="6"><button class="inset" onClick="{{t.talk}}" style="display: flex; gap: 10px; align-items: center; padding: 10px; cursor: pointer; color: #f6f1e9; border: 0; text-align: left; width: 100%"><img src="{{t.img}}" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none"><span style="min-width: 0"><span style="display: block; font-weight: 800; font-size: 13px">{{t.name}}</span><span style="display: block; font-size: 11px; color: #b3aa9c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{t.task}}</span></span></button></sc-for>
+      </div>
+    </section>
+
+    <section class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center"><h2 class="h2">Needs you</h2><span class="chip warn">{{needCount}}</span></div>
+      <div class="stagger" style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px">
+        <sc-for list="{{needs}}" as="n" hint-placeholder-count="3"><div class="inset" style="display: flex; gap: 12px; align-items: center; padding: 12px 14px; flex-wrap: wrap"><span style="{{n.icon}}"></span><div style="flex: 1 1 220px; min-width: 0"><div style="font-weight: 800; font-size: 14px">{{n.title}}</div><div class="sub" style="font-size: 12px">{{n.sub}}</div></div><button class="btn sm" onClick="{{n.go}}">{{n.act}}</button></div></sc-for>
+      </div>
+    </section>
+
+    <section class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h2 class="h2">Zain is negotiating</h2><button class="lnk" onClick="{{ws_CrOffers}}" style="font-size: 13px; font-weight: 800; color: #ff9b6b">All offers →</button></div>
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 14px">
+        <sc-for list="{{negs}}" as="g" hint-placeholder-count="3"><div><div style="display: flex; justify-content: space-between; gap: 10px; font-size: 14px"><b>{{g.brand}}</b><span><b>{{g.price}}</b> <span class="sub">· {{g.st}}</span></span></div><div class="bar" style="height: 6px; margin-top: 8px"><div style="{{g.bar}}"></div></div></div></sc-for>
+      </div>
+    </section>
+
+    <section class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h2 class="h2">Coming up</h2><button class="lnk" onClick="{{ws_CrDeals}}" style="font-size: 13px; font-weight: 800; color: #ff9b6b">All deals →</button></div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 12px">
+        <sc-for list="{{soon}}" as="s" hint-placeholder-count="3"><div style="display: flex; gap: 12px; align-items: center; font-size: 14px"><span class="mono" style="width: 56px; color: #ff9b6b">{{s.d}}</span><span style="flex: 1">{{s.t}}</span><span class="{{s.cls}}">{{s.k}}</span></div></sc-for>
+      </div>
+    </section>
+  </div>
+</main>
+
+<sc-if value="{{modOpen}}" hint-placeholder-val="{{ false }}">
+  <div class="overlay" style="position: fixed; inset: 0; z-index: 50; background: rgba(8,6,5,.62); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); overflow-y: auto"><sc-if value="{{is_CrOffers}}" hint-placeholder-val="{{ false }}"><dc-import name="CrOffers" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrDeals}}" hint-placeholder-val="{{ false }}"><dc-import name="CrDeals" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrStore}}" hint-placeholder-val="{{ false }}"><dc-import name="CrStore" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrEarn}}" hint-placeholder-val="{{ false }}"><dc-import name="CrEarn" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrGrowth}}" hint-placeholder-val="{{ false }}"><dc-import name="CrGrowth" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_A2A}}" hint-placeholder-val="{{ false }}"><dc-import name="A2A" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrServices}}" hint-placeholder-val="{{ false }}"><dc-import name="CrServices" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrSetup}}" hint-placeholder-val="{{ false }}"><dc-import name="CrSetup" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CrAgentProfile}}" hint-placeholder-val="{{ false }}"><dc-import name="CrAgentProfile" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Usage}}" hint-placeholder-val="{{ false }}"><dc-import name="Usage" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{modAgent}}" side="creator" hint-size="100%,1400px"></dc-import></sc-if></div>
+</sc-if>
+
+<sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+  <section aria-label="Chat with Zain" class="overlay" style="position: fixed; inset: 0; z-index: 60; background: #0b0a09; display: flex; flex-direction: column">
+    <div class="aurora"><i></i><i></i><i></i></div>
+    <div class="chat-top" style="position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 24px">
+      <div style="display: flex; align-items: center; gap: 12px"><img src="{{ca.img}}" alt="" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover"><div><div style="font-weight: 800">{{ca.name}}</div><div class="sub" style="font-size: 12px">{{ca.role}}</div></div></div>
+      <div class="chat-switch" style="display: flex; gap: 6px; flex-wrap: wrap; justify-content: center"><sc-for list="{{switcher}}" as="w" hint-placeholder-count="7"><button onClick="{{w.pick}}" style="{{w.box}}" aria-label="Talk to {{w.name}}"><img src="{{w.img}}" alt="" style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover">{{w.short}}</button></sc-for></div>
+      <button class="icb" onClick="{{closeChat}}" aria-label="Close chat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="chat-body" ref="{{chatBodyRef}}" style="position: relative; z-index: 2; flex: 1; overflow-y: auto; padding: 10px 24px 20px">
+      <div style="max-width: 820px; margin: 0 auto">
+        <div class="fi" style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: 8px 0 22px"><img src="{{ca.cut}}" alt="" class="bob" style="height: 150px"><h2 class="display" style="margin: 12px 0 0; font-size: 28px; font-weight: 700">{{ca.name}}</h2><p class="sub" style="max-width: 480px; margin: 6px 0 0; font-size: 14px">{{ca.desc}}</p></div>
+        <div style="display: flex; flex-direction: column; gap: 22px">
+          <sc-for list="{{msgs}}" as="m" hint-placeholder-count="2">
+            <sc-if value="{{m.isAgent}}" hint-placeholder-val="{{ true }}">
+              <div class="msg" style="display: flex; gap: 12px; align-items: flex-start">
+                <img src="{{ca.img}}" alt="" style="flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover">
+                <div style="flex: 1; min-width: 0">
+                  <div class="mono" style="{{ca.lbl}}">{{ca.name}}</div>
+                  <sc-if value="{{m.hasSteps}}" hint-placeholder-val="{{ false }}"><div class="mono" style="color: #8f877b; font-size: 10px; margin-top: 6px; text-transform: none; letter-spacing: .02em"><span style="color: #7ee8c1">●</span> {{m.stepsLabel}}</div></sc-if>
+                  <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px"><sc-for list="{{m.paras}}" as="p" hint-placeholder-count="1"><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #f2ebe1">{{p.t}}</p></sc-for></div>
+                  <sc-if value="{{m.hasOut}}" hint-placeholder-val="{{ false }}"><div class="outc" style="margin-top: 12px">
+                    <button class="outc-h" onClick="{{m.outToggle}}"><span class="outc-ic">{{m.outIcon}}</span><span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 800; font-size: 14px">{{m.outTitle}}</span><span style="display: block; font-size: 12px; color: #b3aa9c; margin-top: 2px">{{m.outMeta}}</span></span><span class="mono" style="color: #8f877b; font-size: 10px">{{m.outHint}}</span></button>
+                    <sc-if value="{{m.outOpen}}" hint-placeholder-val="{{ false }}"><div class="outc-b">
+                      <sc-if value="{{m.hasRows}}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-direction: column; gap: 6px"><sc-for list="{{m.outRows}}" as="r" hint-placeholder-count="4"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 12px; padding: 8px 10px; border-radius: 10px; background: rgba(255,244,230,.03); font-size: 13px"><b>{{r.a}}</b><span style="color: #d9d1c5">{{r.b}}</span></div></sc-for></div></sc-if>
+                      <sc-if value="{{m.hasTiles}}" hint-placeholder-val="{{ false }}"><div style="{{m.outGrid}}"><sc-for list="{{m.outTiles}}" as="t" hint-placeholder-count="3"><div class="tlx" style="{{t.bg}}"><sc-if value="{{t.isGen}}" hint-placeholder-val="{{ false }}"><span class="chip ai" style="position: absolute; left: 8px; top: 8px; background: rgba(14,11,9,.7); font-size: 10px; padding: 2px 8px">{{t.tag}}</span></sc-if><sc-if value="{{t.video}}" hint-placeholder-val="{{ false }}"><span class="play"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f6f1e9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></span></sc-if><div style="position: absolute; left: 8px; right: 8px; bottom: 8px; font: 800 12px/1.25 'Plus Jakarta Sans',sans-serif; text-shadow: 0 2px 8px rgba(0,0,0,.6)">{{t.cap}}</div></div></sc-for></div></sc-if>
+                      <sc-if value="{{m.isGen}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><button class="ghost sm" onClick="{{m.more}}">More like these</button><button class="ghost sm">Upscale</button><button class="ghost sm">Edit with a prompt</button><button class="ghost sm">Save to library</button><button class="btn sm" onClick="{{m.use}}">{{m.useLabel}}</button></div><div class="sub" style="font-size: 11px; margin-top: 8px">Brand fit checked · labeled as AI when published</div></sc-if>
+                      <sc-if value="{{m.notGen}}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><button class="ghost sm">Copy</button><button class="ghost sm">Open full screen</button><button class="ghost sm">Share</button></div></sc-if>
+                    </div></sc-if>
+                  </div></sc-if>
+                  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px"><sc-for list="{{m.actions}}" as="a" hint-placeholder-count="0"><button class="ghost sm" onClick="{{a.go}}">{{a.label}}</button></sc-for></div>
+                  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px"><sc-for list="{{m.chips}}" as="c" hint-placeholder-count="0"><button class="chip" onClick="{{c.pick}}" style="cursor: pointer; padding: 8px 13px; font-size: 13px">{{c.label}}</button></sc-for></div>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{m.isUser}}" hint-placeholder-val="{{ false }}"><div class="msg umsg" style="align-self: flex-end; max-width: 70%; padding: 11px 16px; border-radius: 16px 16px 4px 16px; font-size: 15px; font-weight: 600; background: rgba(255,244,230,.08); border: 1px solid rgba(255,236,214,.1)">{{m.text}}</div></sc-if>
+          </sc-for>
+          <sc-if value="{{typing}}" hint-placeholder-val="{{ false }}"><div class="msg" style="display: flex; gap: 12px; align-items: center"><img src="{{ca.img}}" alt="" style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover"><span class="typing" style="font-size: 14px; font-weight: 700">{{typingLabel}}</span></div></sc-if>
+        </div>
+      </div>
+    </div>
+    <div class="chat-foot" style="position: relative; z-index: 2; padding: 12px 24px 18px">
+      <div style="max-width: 900px; margin: 0 auto">
+        <sc-if value="{{stOn}}" hint-placeholder-val="{{ false }}">
+            <div class="stbar">
+              <div class="seg" role="tablist" aria-label="What to make"><sc-for list="{{stTypes}}" as="t" hint-placeholder-count="5"><button class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+              <div style="position: relative"><button class="{{stMBtn}}" onClick="{{stToggleM}}" aria-label="Choose AI model"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg> {{stModelName}} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+                <sc-if value="{{stMOpen}}" hint-placeholder-val="{{ false }}"><div class="pop2"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px"><b>Model</b><span class="sub" style="font-size: 11px">{{stTypeLabel}} models on your plan</span></div><div style="display: flex; flex-direction: column; gap: 6px; margin-top: 10px"><sc-for list="{{stMopts}}" as="o" hint-placeholder-count="3"><button class="{{o.cls}}" onClick="{{o.pick}}"><span style="flex: 1; min-width: 0"><span style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap"><b style="font-size: 13px">{{o.name}}</b><span class="sub" style="font-size: 11px">{{o.provider}}</span><span class="{{o.tagCls}}" style="padding: 1px 7px; font-size: 10px">{{o.tag}}</span></span><span style="display: block; font-size: 11px; color: #b3aa9c; margin-top: 2px">{{o.best}}</span></span><span style="text-align: right; font-size: 11px; white-space: nowrap">{{o.cost}}<span style="display: block; color: #8f877b">{{o.speed}}</span></span></button></sc-for></div><sc-if value="{{stHasLocked}}" hint-placeholder-val="{{ false }}"><button class="lnk" onClick="{{stToPlans}}" style="font-size: 12px; font-weight: 800; color: #ffd88a; margin-top: 10px">{{stLockedNote}}</button></sc-if></div></sc-if>
+              </div>
+              <div style="position: relative"><button class="{{stSBtn}}" onClick="{{stToggleS}}" aria-label="Output settings"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg> {{stSummary}}</button>
+                <sc-if value="{{stSOpen}}" hint-placeholder-val="{{ false }}"><div class="pop2" style="width: min(460px,88vw)"><b>Output settings</b>
+                  <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 12px"><sc-for list="{{stSettings}}" as="g" hint-placeholder-count="3"><div><span class="lbl">{{g.n}}</span><div class="seg" style="flex-wrap: wrap"><sc-for list="{{g.opts}}" as="o" hint-placeholder-count="3"><button class="{{o.cls}}" onClick="{{o.pick}}" style="font-size: 12px; padding: 5px 10px">{{o.label}}</button></sc-for></div></div></sc-for>
+                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div><div style="font-weight: 700; font-size: 13px">Use brand kit</div><div class="sub" style="font-size: 11px">Colors, fonts, logo rules and banned words go into every prompt</div></div><button class="tg {{stKitCls}}" onClick="{{stToggleKit}}" aria-label="Use brand kit"><span></span></button></div>
+                  </div></div></sc-if>
+              </div>
+              <span class="sub est" style="font-size: 12px; margin-left: auto">{{stEstimate}}</span>
+            </div>
+          </sc-if>
+          <div class="gl"><div class="gl-in" style="display: flex; gap: 10px; align-items: center; padding: 8px 8px 8px 14px">
+          <label class="sr" for="zin">Message</label>
+          <input id="zin" value="{{draft}}" onChange="{{onDraft}}" onKeyDown="{{onKey}}" placeholder="{{placeholder}}" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #f6f1e9; font: 600 15px Manrope,sans-serif; padding: 8px 0">
+          <button class="lnk" aria-label="Voice input" style="color: #b3aa9c; display: flex"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+          <button class="btn" onClick="{{send}}" aria-label="Send" style="width: 42px; height: 42px; padding: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a0b04" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div></div>
+        <div style="font-size: 11px; color: #8f877b; margin-top: 8px; text-align: center">Your agents never accept, sign or pay without your OK. Replies here are a scripted demo.</div>
+      </div>
+    </div>
+  </section>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { open: null, modTab: '', modAgent: 'mgr', chatOpen: false, chatAgent: 'mgr', threads: {}, draft: '', typing: false, typingLabel: '', notifOpen: false, profOpen: false, acc: false, outOpen: {} };
+  }
+  crew() { return [{"k": "mgr", "name": "Zain", "role": "Manager · leads the team", "c": "#ff6b3d", "task": "Negotiating 3 offers", "desc": "Talks to brands’ agents, negotiates inside your rules, and decides which teammate handles what.", "img": "/_blob/a37a1e7d9a79be8da233ed397847fa2a", "cut": "/_blob/29be210dd0716c8bfb6ca7bcc33da1e1", "greet": "Morning, Mariam. Nile Roast agreed to EGP 6,500 for the Ramadan Reels, 18% over your floor. One tap from you and I send the contract. Your Reel 1 draft also passed every check.", "chips": ["Should I accept Nile Roast?", "What is due this week?", "How much will I make this month?", "Find me more coffee brands"], "replies": [["accept|nile|roast|offer", ["Reading the offer", "Checking your rules"], ["Yes, I recommend it. EGP 6,500 is 18% over your floor, rights are 3 months not 6, and escrow is funded before you shoot.", "Nile Roast rebooked you twice and approves in under a day."], [["Review and accept", "A2A", "approve"], ["Open the offer", "CrOffers", "offers"]]], ["due|week|deadline", ["Reading your calendar"], ["Sat Jan 25: shoot Reel 2 (suhoor setup). Tue Jan 28: deliver both Nile Roast Reels. Mon Feb 3: Brew Lab tutorial.", "Reel 1 is pre-checked and ready to send now."], [["Open deals", "CrDeals", "room"]]], ["month|make|earn|money", ["Adding up deals and store sales"], ["January so far: EGP 18,400 paid out, EGP 21,700 in escrow, and EGP 15,000 in live offers. If Nile Roast and Brew Lab close, January will be your best month: about EGP 41k."], [["Open earnings", "CrEarn", ""]]], ["", ["Searching 38 open briefs"], ["I found 4 coffee and food briefs that fit you above your floor: Tribe cold brew, Zahra Bakery suhoor, Dalia Dates gift boxes and Kahwa App. I pitched you to the first two already."], [["See open briefs", "CrOffers", "briefs"]]]]}, {"k": "scout", "name": "Sales scout", "role": "Finds work and sells your services", "c": "#ffc857", "task": "2 pitches sent today", "desc": "Watches brand requests, pitches your services to the right ones, and follows up with brands that booked you before.", "img": "/_blob/c580e37094d9b6a49d7bbbd7869babc8", "cut": "/_blob/a83ece29fdeb33862f8f59b0ddf99e78", "greet": "I pitched you to Tribe Coffee’s cold brew request and Zahra Bakery’s suhoor request this morning. Want me to push your monthly partner package to past clients before Ramadan?", "chips": ["Who did you pitch?", "Push the monthly package", "Which brands rebook me?"], "replies": [["pitch|who", ["Reading today’s pitches"], ["Tribe Coffee (91% fit, EGP 3k to 5k) and Zahra Bakery (89% fit, EGP 5k to 8k). Both inside your rules. Zahra’s agent already opened a conversation with Zain."], [["See brand requests", "CrOffers", "briefs"]], {"icon": "list", "title": "Today’s pitches", "meta": "2 sent · both inside your rules", "rows": [["Tribe Coffee", "Cold brew request · 91% fit · EGP 3k to 5k"], ["Zahra Bakery", "Suhoor request · 89% fit · EGP 5k to 8k"]]}], ["", ["Checking past clients"], ["Nile Roast, Brew Lab and Dalia Dates rebooked you before. I can offer them the monthly partner package at EGP 14,000 a month; it goes out only after you approve the package."], [["Open services", "CrServices", ""]]]]}, {"k": "prod", "name": "Producer", "role": "Plans shoots and checks drafts", "c": "#ff7a9c", "task": "Shot list for Jan 25 ready", "desc": "Turns each brief into a shot list, script and shoot schedule, books props and locations, and checks drafts against the brief and brand kit.", "img": "/_blob/4fc4fc497f92d4dd002f3b2a0a80644c", "cut": "/_blob/ff62b084ff37da3ddd36b0a57d824762", "greet": "The shot list for Saturday’s suhoor shoot is ready: 14 shots, 2 hours, props listed. Reel 1 draft 2 passed every check.", "chips": ["Show the shot list", "What props do I need?"], "replies": [["shot|list", ["Reading the brief"], ["Opening: steam over the cup, bag in frame (3s). Sip and honest reaction (8s). Suhoor table wide (6s). Pour close-up with “roasted 48 hours ago” line. End card with logo for 2s."], [["Open deal room", "CrDeals", "room"]], {"icon": "list", "title": "Shot list · Saturday suhoor shoot", "meta": "14 shots · 2 hours · props listed", "rows": [["Opening", "Steam over the cup, bag in frame (3s)"], ["Reaction", "Sip and honest reaction (8s)"], ["Wide", "Suhoor table, family hands (6s)"], ["Close", "Pour, close on label (4s)"], ["Props", "Lantern, dates, glass cups, Nile Roast bag"]]}], ["", ["Checking the brief"], ["Lantern, dates plate, brass dallah, the Ramadan blend bag (on its way from Nile Roast), and a warm lamp for golden light."], []]]}, {"k": "fan", "name": "Fan manager", "role": "Comments, DMs and brand inquiries", "c": "#b9a6ff", "task": "22 replies drafted · 1 inquiry", "desc": "Replies to comments and DMs in your voice, spots brand inquiries in your inbox and hands them to Zain.", "img": "/_blob/9f180abc5e07a2f5881fc53894b98cbb", "cut": "/_blob/ac903549729555a15d5b4f3e3eb18530", "greet": "I drafted 22 replies in your voice and found a brand inquiry in your DMs: Kahwa App wants a walkthrough video. I handed it to Zain.", "chips": ["Show the inquiry", "Any negative comments?"], "replies": [["inquir|dm|kahwa", ["Reading DMs"], ["Kahwa App asked for a 45-second app walkthrough in Arabic. Zain turned it into an offer at your UGC rate, EGP 3,400; it is in Offers."], [["Open offers", "CrOffers", "offers"]]], ["", ["Reading 340 comments"], ["Two rude comments hidden. One follower asked where to buy the Ramadan blend; I drafted a reply with Nile Roast’s link and #ad, waiting for you."], []]]}, {"k": "acct", "name": "Accountant", "role": "Invoices, escrow, payouts and taxes", "c": "#7ee8c1", "task": "Invoice MA-0142 sent", "desc": "Issues invoices, tracks escrow, moves money to your payout method and keeps your tax records ready.", "img": "/_blob/9c97a2948b982a975b8e670e4d9201bd", "cut": "/_blob/15b50627790dc7f0c7127db8af7127b0", "greet": "EGP 18,400 is ready to withdraw and EGP 21,700 is in escrow. I sent invoice MA-0142 to Nile Roast and logged 3 receipts as business costs.", "chips": ["When do I get paid?", "Withdraw to InstaPay"], "replies": [["paid|when", ["Reading escrow"], ["Studio Kemet releases Jan 30 (EGP 2,100). Nile Roast releases within 48 hours of approving your Reels, about Jan 30. Brew Lab after Feb 3."], [["Open earnings", "CrEarn", ""]], {"icon": "doc", "title": "Money this month", "meta": "Ready, escrow and invoices", "rows": [["Ready to withdraw", "EGP 18,400"], ["In escrow", "EGP 21,700 (Nile Roast, Studio Kemet)"], ["Invoices", "MA-0142 sent to Nile Roast"], ["Costs logged", "3 receipts · EGP 1,150"]]}], ["", ["Preparing payout"], ["Ready to send EGP 18,400 to InstaPay instantly. Moving money needs your OK, so tap Withdraw in Earnings."], [["Open earnings", "CrEarn", ""]]]]}, {"k": "coach", "name": "Growth coach", "role": "Stats, rates and trends", "c": "#d7f06a", "task": "Suggests a Reel rate raise", "desc": "Reads your stats across platforms, compares your rates with similar creators and tells you what to post and charge next.", "img": "/_blob/28eb1421bc9ba9bca85461455eab24bb", "cut": "/_blob/0885276c40e52dd278d85eddc7ff9738", "greet": "You grew 9.5k followers this month and your Reels are 12% under similar creators’ rates. I suggest raising your Reel floor to EGP 5,000.", "chips": ["Why raise my rate?", "What should I post?"], "replies": [["rate|raise|why", ["Comparing 120 similar creators"], ["Creators with your audience and 98% on-time record get about EGP 5,050 per Reel. Your last two Reels closed at 6,000 and 6,500, so a 5,000 floor is safe."], [["See rates", "CrGrowth", "rates"]], {"icon": "doc", "title": "Rate check", "meta": "Compared with 120 similar creators", "rows": [["Your Reel", "EGP 4,500"], ["Market for you", "about EGP 5,050"], ["Suggestion", "Raise the floor to EGP 5,000"], ["Why", "98% on-time record, 9.5k new followers this month"]]}], ["", ["Reading trends in your niche"], ["Suhoor setups are up 3× and “rate my coffee” duets are rising. Post one non-sponsored suhoor Reel a week as a trial Reel to reach new people."], [["See trends and ideas", "CrGrowth", "news"]]]]}]; }
+  openMod(name, tab) { if (name === 'Studio') { this.openChat(this.sd().key); return; } if (name === 'Main' || name === 'CreatorHome') { this.setState({ open: null }); return; } this.setState({ open: name, modTab: tab || '', chatOpen: false, notifOpen: false, profOpen: false }); }
+  openChat(k) { this.setState({ chatOpen: true, chatAgent: typeof k === 'string' ? k : 'mgr', open: null, notifOpen: false, profOpen: false, draft: '' }); }
+  thread(k) { if (!this.state.threads[k] && this.isStudio(k)) return this.stSeed(); const t = this.state.threads[k]; if (t) return t; const a = this.crew().find(x => x.k === k); return [{ from: 'agent', paras: [a.greet], steps: [], actions: [], chips: a.chips }]; }
+  ask(q) { if (this.isStudio(this.state.chatAgent) && (q || '').trim()) { this.stGen(q.trim()); return; }
+    q = (q || '').trim(); if (!q) return;
+    const k = this.state.chatAgent, a = this.crew().find(x => x.k === k), t = q.toLowerCase();
+    const r = a.replies.find(x => x[0] && new RegExp(x[0]).test(t)) || a.replies[a.replies.length - 1];
+    const withUser = [...this.thread(k).map(m => ({ ...m, chips: [] })), { from: 'user', text: q }];
+    this.setState({ threads: { ...this.state.threads, [k]: withUser }, draft: '', typing: true, typingLabel: r[1][0] + '…' });
+    setTimeout(() => this.setState({ typing: false, threads: { ...this.state.threads, [k]: [...withUser, { from: 'agent', paras: r[2], steps: r[1], actions: r[3], out: r[4] || null, chips: [] }] } }), 1300);
+  }
+  componentDidUpdate(pp, ps) { if (this.chatEl && (ps.threads !== this.state.threads || ps.typing !== this.state.typing || ps.chatAgent !== this.state.chatAgent)) this.chatEl.scrollTop = this.chatEl.scrollHeight; }
+
+  sd() { return {"key": "prod", "short": "Producer", "models": [["nbp", "Nano Banana Pro", "Google", "image", 6000, "image", "Fast", "Photoreal product shots, keeps your product exact", "Starter", "Creator Pro", 1], ["img4", "Imagen 4", "Google", "image", 5000, "image", "Fast", "Lifestyle scenes and text on images", "Starter", "Creator Pro", 0], ["flux", "FLUX 1.1 Pro", "Black Forest Labs", "image", 4000, "image", "Fastest", "Stylized looks and quick drafts", "Starter", "Creator Pro", 0], ["kling", "Kling 2.1", "Kuaishou", "video", 28000, "5s clip", "Medium", "Product motion and food close-ups", "Growth", "Creator Pro", 1], ["veo3", "Veo 3", "Google", "video", 60000, "8s clip", "Slow", "Cinematic shots with native sound", "Pro", "Creator Studio", 0], ["runway", "Runway Gen-4", "Runway", "video", 35000, "5s clip", "Medium", "Consistent characters across shots", "Growth", "Creator Studio", 0], ["heygen", "HeyGen Avatar IV", "HeyGen", "avatar", 40000, "30s video", "Medium", "Talking presenter in Egyptian Arabic", "Growth", "Creator Studio", 1], ["eleven", "ElevenLabs v3", "ElevenLabs", "voice", 3000, "minute", "Fast", "Arabic and English voice-overs", "Starter", "Creator Pro", 1], ["sonnet", "Claude Sonnet 5.5", "Anthropic", "copy", 1500, "draft", "Fast", "Captions, hooks, scripts in your voice", "Starter", "Free", 1], ["haiku", "Claude Haiku 5.5", "Anthropic", "copy", 400, "draft", "Fastest", "Quick caption variations", "Starter", "Free", 0]], "plans": ["Free", "Creator Pro", "Creator Studio"], "planCol": 9, "typeList": [["image", "Image"], ["video", "Video"], ["avatar", "Avatar"], ["voice", "Voice-over"], ["copy", "Copy"]], "labels": {"image": "image", "video": "video", "avatar": "avatar video", "voice": "voice-over", "copy": "caption set"}, "labelsCap": {"image": "Image", "video": "Video", "avatar": "Avatar", "voice": "Voice", "copy": "Writing"}, "arts": ["pour", "suhoor", "gold", "latte"], "types": ["image", "video", "voice", "copy"], "greet": "What are we making? I can do covers, short cuts, captions and voice-overs, and I follow the brand kit of the deal you’re working on.", "starters": ["Cover for Reel 1 in Nile Roast colors", "Captions in Egyptian Arabic", "A 15s cut of my taste test"], "caps": {"image": ["Cover: first sip", "Cover: bag + title", "Cover: suhoor table", "Cover: before and after"], "video": ["15s cut, new hook", "Loop for Stories"], "voice": ["“أول رشفة… فرق فعلاً”"], "copy": ["قهوة رمضان المحمصة من يومين ☕ تجربة طعم حقيقية #اعلان"]}, "done": {"image": "Covers ready. Pick one and I’ll put it on the draft before the pre-check.", "video": "Your cut is ready, with a new hook in the first second.", "voice": "Voice-over ready in your usual pace.", "copy": "Captions ready, with #اعلان and the partner tag for this deal."}, "next": {"image": ["Make a 1:1 version", "Brighter colors", "Add my name"], "video": ["Add captions", "Make a 9s version"], "voice": ["Slower", "Add music bed"], "copy": ["Shorter", "English version"]}, "more": "More like these", "useTo": ["CrDeals", "room"], "useLabel": "Add to the deal", "placeholders": {"image": "Describe the cover or image you need", "video": "What should the cut look like?", "voice": "Paste your script", "copy": "What is the post about?"}, "ex": {"q": "Covers for my Nile Roast taste-test Reel", "a": "Four covers in Nile Roast’s colors with room for your face on the left. The second one matches your best-performing covers.", "tiles": [["pour", "First sip reaction"], ["gold", "Bag + title"], ["suhoor", "Suhoor table"], ["latte", "Split before/after"]], "model": "Nano Banana Pro", "cfg": "9:16 · High · 4 images · Brand kit", "title": "4 Reel covers"}}; }
+  isStudio(k) { return k === this.sd().key; }
+  stS() { return this.state.st || { type: 'image', mdl: {}, cfg: { aspect: '4:5', quality: 'High', count: 4, length: '8s', style: 'Brand kit', lang: 'Egyptian Arabic' }, kit: true, mOpen: false, sOpen: false }; }
+  stSet(o) { this.setState({ st: { ...this.stS(), ...o } }); }
+  stModel() {
+    const S = this.stS(), D = this.sd(), pool = D.models.filter(m => m[3] === S.type);
+    const sel = S.mdl[S.type] || 'auto', def = pool.find(m => m[10]) || pool[0];
+    return sel === 'auto' ? def : (pool.find(m => m[0] === sel) || def);
+  }
+  stCfgText() {
+    const S = this.stS(), c = S.cfg, t = S.type;
+    if (t === 'image') return c.aspect + ' · ' + c.quality + ' · ' + c.count + ' images · ' + c.style;
+    if (t === 'video') return c.aspect + ' · ' + c.length + ' · ' + c.quality + ' · ' + c.style;
+    if (t === 'avatar') return c.aspect + ' · ' + c.length + ' · ' + c.lang;
+    if (t === 'voice') return c.lang + ' · ' + c.length;
+    return c.lang + ' · ' + c.count + ' options';
+  }
+  stOut(type, n, title, model, cfg, tiles, tokens) {
+    const ratio = cfg.startsWith('9:16') ? '9/16' : cfg.startsWith('16:9') ? '16/9' : cfg.startsWith('1:1') ? '1/1' : (type === 'voice' || type === 'copy') ? '4/1' : '4/5';
+    const cols = type === 'image' ? Math.min(n, 4) : type === 'video' ? Math.min(n, 2) : 1;
+    return { gen: true, icon: 'media', title, meta: model + ' · ' + cfg + ' · ' + (tokens >= 1000 ? Math.round(tokens / 1000) + 'k' : tokens) + ' tokens', tiles, ratio, cols, video: type === 'video' || type === 'avatar' };
+  }
+  stSeed() {
+    const D = this.sd(), ex = D.ex;
+    return [{ from: 'agent', paras: [D.greet], steps: [], actions: [], chips: D.starters },
+      { from: 'user', text: ex.q },
+      { from: 'agent', paras: [ex.a], steps: ['Read brief and brand kit', 'Wrote 4 prompts', 'Generated with ' + ex.model, 'Brand check passed'], actions: [], out: this.stOut('image', 4, ex.title, ex.model, ex.cfg, ex.tiles, 24000), chips: D.next.image }];
+  }
+  stGen(q) {
+    const D = this.sd(), S = this.stS(), k = this.state.chatAgent, m = this.stModel(), type = S.type, c = S.cfg;
+    const n = type === 'image' ? c.count : type === 'video' ? Math.min(c.count, 2) : 1;
+    const base = this.thread(k).map(x => ({ ...x, chips: [] }));
+    const caps = D.caps[type];
+    const tiles = Array.from({ length: n }, (_, i) => [D.arts[(i + base.length) % D.arts.length], caps[i % caps.length]]);
+    const title = n + ' ' + D.labels[type] + (n > 1 && type !== 'copy' ? 's' : '');
+    const out = this.stOut(type, n, title, m[1], this.stCfgText(), tiles, Math.round(m[4] * n * (c.quality === 'Draft' ? 0.5 : c.quality === 'High' ? 1.3 : 1)));
+    const withUser = [...base, { from: 'user', text: q }];
+    this.setState({ threads: { ...this.state.threads, [k]: withUser }, draft: '', typing: true, typingLabel: 'Creating with ' + m[1] + '…', st: { ...S, mOpen: false, sOpen: false } });
+    setTimeout(() => this.setState({ typing: false, threads: { ...this.state.threads, [k]: [...withUser, { from: 'agent', paras: [D.done[type]], steps: ['Read brief and brand kit', 'Wrote ' + n + ' prompt' + (n > 1 ? 's' : ''), 'Generated with ' + m[1], 'Brand check passed'], actions: [], out, chips: D.next[type] }] } }), 1600);
+  }
+  stVals() {
+    const D = this.sd(), S = this.stS(), T = S.type, c = S.cfg, PL = D.plans, myPlan = 1, pc = D.planCol;
+    const fmtT = n => n >= 1000 ? Math.round(n / 1000) + 'k' : String(n);
+    const pool = D.models.filter(m => m[3] === T), allowed = pool.filter(m => PL.indexOf(m[pc]) <= myPlan), locked = pool.filter(m => PL.indexOf(m[pc]) > myPlan);
+    const sel = S.mdl[T] || 'auto', cur = this.stModel();
+    const setCfg = (k, v) => this.stSet({ cfg: { ...c, [k]: v } });
+    const opt = (k, list) => list.map(v => ({ label: String(v), cls: c[k] === v ? 'on' : '', pick: () => setCfg(k, v) }));
+    const G = T === 'image' ? [['Aspect ratio', 'aspect', ['1:1', '4:5', '9:16', '16:9']], ['Quality', 'quality', ['Draft', 'Standard', 'High']], ['How many', 'count', [1, 2, 3, 4]], ['Style', 'style', ['Brand kit', 'Photoreal', 'Illustrated', 'Cinematic']]]
+      : T === 'video' ? [['Aspect ratio', 'aspect', ['9:16', '1:1', '16:9']], ['Length', 'length', ['5s', '8s', '15s']], ['Quality', 'quality', ['Draft', 'Standard', 'High']], ['Style', 'style', ['Brand kit', 'Cinematic', 'Handheld UGC']]]
+      : T === 'avatar' ? [['Aspect ratio', 'aspect', ['9:16', '1:1', '16:9']], ['Length', 'length', ['15s', '30s', '60s']], ['Language', 'lang', ['Egyptian Arabic', 'Gulf Arabic', 'English']]]
+      : T === 'voice' ? [['Language', 'lang', ['Egyptian Arabic', 'Gulf Arabic', 'English']], ['Length', 'length', ['15s', '30s', '60s']]]
+      : [['Language', 'lang', ['Egyptian Arabic', 'English', 'Both']], ['How many', 'count', [1, 3, 5]]];
+    const mult = (T === 'image' ? c.count : T === 'video' ? Math.min(c.count, 2) * (c.length === '15s' ? 2 : 1) : 1) * (c.quality === 'Draft' ? 0.5 : c.quality === 'High' ? 1.3 : 1);
+    const def = pool.find(m => m[10]) || pool[0];
+    return {
+      stOn: true, placeholder: D.placeholders[T],
+      stTypes: D.typeList.filter(t => D.types.includes(t[0])).map(([k, label]) => ({ label, cls: T === k ? 'on' : '', pick: () => this.stSet({ type: k, mOpen: false, sOpen: false }) })),
+      stTypeLabel: D.labelsCap[T], stModelName: sel === 'auto' ? 'Auto · ' + cur[1] : cur[1],
+      stMBtn: 'ctl' + (S.mOpen ? ' on' : ''), stToggleM: () => this.stSet({ mOpen: !S.mOpen, sOpen: false }), stMOpen: S.mOpen,
+      stMopts: [{ id: 'auto', name: 'Auto', provider: D.short + ' picks', tag: 'Recommended', tagCls: 'chip ai', best: 'Best model for the idea and format; now ' + def[1], cost: '', speed: '' }]
+        .concat(allowed.map(m => ({ id: m[0], name: m[1], provider: m[2], tag: m[10] ? 'Default' : '', tagCls: m[10] ? 'chip' : '', best: m[7], cost: '~' + fmtT(m[4]) + ' / ' + m[5], speed: m[6] })))
+        .map(o => ({ ...o, cls: 'opt' + (sel === o.id ? ' on' : ''), pick: () => this.stSet({ mdl: { ...S.mdl, [T]: o.id }, mOpen: false }) })),
+      stHasLocked: locked.length > 0, stLockedNote: locked.length ? locked.map(m => m[1]).join(', ') + ' available on ' + locked[0][pc] + ' →' : '', stToPlans: () => this.openMod('Usage', 'plans'),
+      stSBtn: 'ctl' + (S.sOpen ? ' on' : ''), stToggleS: () => this.stSet({ sOpen: !S.sOpen, mOpen: false }), stSOpen: S.sOpen, stSummary: this.stCfgText(),
+      stSettings: G.map(([n, k, list]) => ({ n, opts: opt(k, list) })),
+      stKitCls: S.kit ? 'on' : 'off', stToggleKit: () => this.stSet({ kit: !S.kit }),
+      stEstimate: '≈ ' + fmtT(Math.round(cur[4] * mult)) + ' tokens'
+    };
+  }
+  renderVals() {
+    const S = this.state;
+    const ic = c => 'flex:none;width:10px;height:10px;border-radius:50%;background:' + c + ';box-shadow:0 0 12px ' + c;
+    const N = [['Nile Roast agreed to EGP 6,500', '2 Reels + 3 Stories · 18% over your floor', S.acc ? 'Accepted' : 'Review and accept', '#7ee8c1', () => this.openMod('A2A', 'approve')], ['Reel 1 draft is ready to send', 'Pre-checked by Zain · 96% brand fit', 'Review', '#ffc857', () => this.openMod('CrDeals', 'room')], ['Raise your Reel floor to EGP 5,000?', 'You are 12% under similar creators', 'See why', '#ff9b6b', () => this.openMod('CrGrowth', 'rates')]];
+    const needs = N.map(([title, sub, act, c, go]) => ({ title, sub, act, go, icon: ic(c) }));
+    const negs = [['Nile Roast Coffee', 'EGP 6,500', 'agreed', 100, '#7ee8c1'], ['Brew Lab', 'EGP 4,900', 'round 2 of 3', 66, '#ffc857'], ['Hekaya Kitchenware', 'EGP 3,600', 'new offer', 20, '#6cc7ff']].map(([brand, price, st, p, c]) => ({ brand, price, st, bar: 'width:' + p + '%;background:' + c }));
+    const soon = [['Jan 25', 'Shoot Reel 2 · Nile Roast', 'Shoot', 'chip'], ['Jan 28', 'Deliver both Reels · Nile Roast', 'Deadline', 'chip warn'], ['Jan 30', 'Escrow release · Studio Kemet', 'EGP 2,100', 'chip ok'], ['Feb 3', 'V60 tutorial · Brew Lab', 'Deadline', 'chip warn']].map(([d, t, k, cls]) => ({ d, t, k, cls }));
+    const CR = this.crew(), ca0 = CR.find(x => x.k === S.chatAgent) || CR[0];
+    const ca = { name: ca0.name, role: ca0.role, desc: ca0.desc, img: ca0.img, cut: ca0.cut, lbl: 'color:' + ca0.c };
+    const switcher = CR.map(x => ({ name: x.name, short: x.name.split(' ')[0], img: x.img, pick: () => this.setState({ chatAgent: x.k }),
+      box: 'display:flex;align-items:center;gap:6px;cursor:pointer;font:700 12px Manrope,sans-serif;padding:4px 11px 4px 4px;border-radius:999px;color:' + (S.chatAgent === x.k ? '#140b06' : '#d9d1c5') + ';background:' + (S.chatAgent === x.k ? '#f6f1e9' : 'rgba(255,244,230,.05)') + ';border:1px solid rgba(255,236,214,.1)' }));
+    const crew = CR.filter(x => x.k !== 'mgr').map(x => ({ name: x.name, task: x.task, img: x.img, talk: () => this.setState({ open: 'CrAgentProfile', modAgent: x.k, chatOpen: false }) }));
+    const TH = this.thread(S.chatAgent), ARTS = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"}; let lastAgentIdx = -1; TH.forEach((x, i) => { if (x.from === 'agent' && x.out) lastAgentIdx = i; });
+    if (!this.chatBodyRef) this.chatBodyRef = el => { this.chatEl = el; if (el) el.scrollTop = el.scrollHeight; };
+    const msgs = TH.map((m, mi) => ({ isAgent: m.from === 'agent', isUser: m.from === 'user', text: m.text,
+      paras: (m.paras || []).map(t => ({ t })), hasSteps: !!(m.steps && m.steps.length), stepsLabel: (m.steps || []).length + ' step' + ((m.steps || []).length > 1 ? 's' : '') + ' · ' + (m.steps || []).join(' · '),
+      hasOut: !!m.out, outTitle: m.out ? m.out.title : '', outMeta: m.out ? m.out.meta : '', outIcon: m.out ? (m.out.icon === 'media' ? '▶' : m.out.icon === 'list' ? '☰' : '≡') : '',
+      outOpen: m.out ? (S.outOpen[S.chatAgent + ':' + mi] !== undefined ? S.outOpen[S.chatAgent + ':' + mi] : mi === lastAgentIdx) : false,
+      outRows: m.out && m.out.rows ? m.out.rows.map(([a, b]) => ({ a, b })) : [], outTiles: m.out && m.out.tiles ? m.out.tiles.map(([art, cap]) => ({ cap, isGen: !!m.out.gen, video: !!m.out.video, tag: 'AI · ' + ((m.out.meta || '').split(' · ')[0]), bg: 'aspect-ratio:' + (m.out.ratio || '9/16') + ';background:' + (ARTS[art] || '#333') })) : [], hasTiles: !!(m.out && m.out.tiles), hasRows: !!(m.out && m.out.rows),
+      outHint: '',
+      isGen: !!(m.out && m.out.gen), notGen: !(m.out && m.out.gen),
+      more: () => this.stGen(this.sd().more), use: () => this.openMod(this.sd().useTo[0], this.sd().useTo[1]), useLabel: this.sd().useLabel,
+      outGrid: 'display:grid;gap:8px;grid-template-columns:repeat(' + (m.out && m.out.cols ? m.out.cols : 3) + ',minmax(0,1fr))',
+      outToggle: () => { const key = S.chatAgent + ':' + mi, cur = this.state.outOpen[key] !== undefined ? this.state.outOpen[key] : mi === lastAgentIdx; this.setState({ outOpen: { ...this.state.outOpen, [key]: !cur } }); },
+      actions: (m.actions || []).map(([label, mod, tab]) => ({ label, go: () => this.openMod(mod, tab) })),
+      chips: (m.chips || []).map(l => ({ label: l, pick: () => this.ask(l) })) }));
+    const out = {
+      chatBodyRef: this.chatBodyRef,
+      modOpen: !!S.open, modTab: S.modTab, closeAll: () => this.setState({ open: null }), openMod: (n, t) => this.openMod(n, t), openChat: k => this.openChat(k), ca, switcher, crew, placeholder: 'Message ' + ca0.name + '…',
+      openMarket: () => this.openMod('CrOffers', 'offers'), openZain: () => this.openChat('mgr'), modAgent: S.modAgent,
+      openZainProfile: () => this.setState({ open: 'CrAgentProfile', modAgent: 'mgr', chatOpen: false }), openUsage: () => this.openMod('Usage', 'usage'), openKit: () => this.openMod('CrServices', 'preview'), openRules: () => this.openMod('CrSetup', 'rules'),
+      acceptNR: () => this.openMod('A2A', 'approve'), acceptLabel: 'Review Nile Roast deal',
+      needs, needCount: S.acc ? 2 : 3, negs, soon,
+      chatOpen: S.chatOpen, closeChat: () => this.setState({ chatOpen: false }), msgs, typing: S.typing, typingLabel: S.typingLabel, draft: S.draft,
+      onDraft: e => this.setState({ draft: e.target.value }), onKey: e => { if (e.key === 'Enter') this.ask(this.state.draft); }, send: () => this.ask(this.state.draft),
+      notifOpen: S.notifOpen, profOpen: S.profOpen, toggleNotif: () => this.setState({ notifOpen: !S.notifOpen, profOpen: false }), toggleProf: () => this.setState({ profOpen: !S.profOpen, notifOpen: false })
+    };
+    ["CrOffers", "CrDeals", "CrStore", "CrEarn", "CrGrowth", "A2A", "CrServices", "CrSetup", "CrAgentProfile", "Usage"].forEach(m => { out['is_' + m] = S.open === m; out['ws_' + m] = () => this.openMod(m); });
+    out.stOn = false; if (S.chatOpen && this.isStudio(S.chatAgent)) Object.assign(out, this.stVals());
+    return out;
+  }
+}
+</script>
+</body>
+</html>

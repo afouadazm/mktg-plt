@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mavn: get started</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+
+.ob{position:relative;min-height:100vh;overflow:hidden;color:#f6f1e9;font-family:Manrope,sans-serif}
+.ob.ar{font-family:'IBM Plex Sans Arabic',Manrope,sans-serif}
+.ob.ar .display,.ob.ar .h2,.ob.ar .h3{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0}
+.ob.ar .mono{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:0;text-transform:none}
+.ob-wrap{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:22px 28px 40px}
+.ob-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#8f877b;padding:6px 10px;border-radius:999px}
+.steps span.on{color:#f6f1e9;background:rgba(255,244,230,.07)}
+.steps span.done{color:#7ee8c1}
+.steps i{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:10px;border:1px solid currentColor}
+.ob-main{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;margin-top:26px;align-items:start}
+.sana-col{position:sticky;top:20px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.say{margin-top:14px;padding:14px 16px;border-radius:18px;background:rgba(255,244,230,.05);border:1px solid rgba(255,236,214,.12);font-size:15px;line-height:1.6;text-align:start}
+.pick{display:flex;gap:14px;align-items:flex-start;width:100%;padding:16px;border-radius:18px;border:1px solid rgba(255,236,214,.12);background:rgba(255,244,230,.03);color:#f6f1e9;cursor:pointer;text-align:start;font-family:inherit}
+.pick.on{border-color:rgba(255,107,61,.6);background:rgba(255,107,61,.08);box-shadow:0 0 0 1px rgba(255,107,61,.35)}
+.find{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:rgba(255,244,230,.03);border:1px solid rgba(255,236,214,.08);animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
+.find .ic{flex:none;width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:rgba(126,232,193,.12);color:#7ee8c1}
+.wake{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:#8f877b;transition:all .4s}
+.wake img{width:46px;height:46px;border-radius:50%;object-fit:cover;filter:grayscale(1) brightness(.5);transition:all .5s}
+.wake.on{color:#f6f1e9}.wake.on img{filter:none;box-shadow:0 0 0 2px #7ee8c1,0 0 18px rgba(126,232,193,.4)}
+.conn{display:flex;gap:12px;align-items:center;padding:14px;border-radius:16px;border:1px solid rgba(255,236,214,.1);background:rgba(255,244,230,.03)}
+.conn.on{border-color:rgba(126,232,193,.45);background:rgba(126,232,193,.05)}
+.logo{flex:none;width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#0b0a09}
+.sec{padding:14px 16px;border-radius:16px;border:1px solid rgba(255,236,214,.1);background:rgba(255,244,230,.03)}
+.conf{height:6px;border-radius:999px;background:rgba(255,244,230,.08);overflow:hidden;margin-top:8px}
+.conf i{display:block;height:100%;border-radius:999px}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.mate{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:16px;border:1px solid rgba(255,236,214,.1);background:rgba(255,244,230,.03);animation:rise .5s both}
+.mate img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none}
+.day{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,236,214,.07);font-size:14px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+.ob .in{font-family:inherit}
+@media (max-width: 860px){.ob-main{grid-template-columns:1fr}.sana-col{position:relative;top:0;flex-direction:row;text-align:start;gap:12px;align-items:flex-start}.sana-col .portrait{width:72px!important;height:72px!important}.say{margin-top:0;font-size:14px}.steps span b{display:none}.ob-wrap{padding:16px}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</helmet>
+<div class="{{rootCls}}" dir="{{dir}}">
+<div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div>
+<div class="ob-wrap">
+  <div class="ob-top">
+    <div style="display: flex; align-items: center; gap: 10px"><span class="mini-orb" style="width: 26px; height: 26px"></span><span class="display" style="font-size: 22px; font-weight: 800">mavn</span></div>
+    <div class="steps" aria-label="Setup steps"><sc-for list="{{stepList}}" as="s" hint-placeholder-count="7"><span class="{{s.cls}}"><i>{{s.n}}</i><b>{{s.l}}</b></span></sc-for></div>
+    <div class="seg" aria-label="Language"><button class="{{enCls}}" onClick="{{toEn}}">English</button><button class="{{arCls}}" onClick="{{toAr}}">العربية</button></div>
+  </div>
+
+  <div class="ob-main">
+    <aside class="sana-col">
+      <img src="/_blob/f2d0c413db1c75eac316d2496d40aa97" alt="" class="bob portrait" style="width: 190px; height: 190px; mix-blend-mode: screen; -webkit-mask-image: radial-gradient(circle,#000 52%,transparent 71%); mask-image: radial-gradient(circle,#000 52%,transparent 71%)">
+      <div class="say"><div class="mono" style="color: #ff9b6b; font-size: 11px">{{t.sana}}</div><div style="margin-top: 6px">{{say}}</div></div>
+    </aside>
+
+    <main class="card fi" style="padding: 26px">
+
+      <sc-if value="{{s0}}" hint-placeholder-val="{{ true }}">
+        <h1 class="display" style="font-size: 34px; margin: 0">{{t.w_h}}</h1>
+        <p class="sub" style="font-size: 15px; margin: 8px 0 0; line-height: 1.6">{{t.w_p}}</p>
+        <div class="lbl" style="margin-top: 22px">{{t.w_who}}</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+          <button class="{{brandCls}}" onClick="{{pickBrand}}"><span style="font-size: 26px">☕</span><span><b style="font-size: 16px">{{t.w_brand}}</b><span class="sub" style="display: block; font-size: 13px; margin-top: 4px">{{t.w_brand_d}}</span></span></button>
+          <button class="{{creatorCls}}" onClick="{{pickCreator}}"><span style="font-size: 26px">🎥</span><span><b style="font-size: 16px">{{t.w_creator}}</b><span class="sub" style="display: block; font-size: 13px; margin-top: 4px">{{t.w_creator_d}}</span></span></button>
+        </div>
+        <sc-if value="{{isCreator}}" hint-placeholder-val="{{ false }}"><div class="inset" style="margin-top: 14px; font-size: 14px">{{t.w_creator_note}} <a href="CreatorHome.dc.html" style="color: #ffb894; font-weight: 800">{{t.w_creator_go}}</a></div></sc-if>
+        <div class="lbl" style="margin-top: 22px">{{t.w_promise}}</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px"><sc-for list="{{promises}}" as="p" hint-placeholder-count="3"><div class="inset" style="font-size: 13px"><b>{{p.a}}</b><div class="sub" style="margin-top: 4px">{{p.b}}</div></div></sc-for></div>
+      </sc-if>
+
+
+      <sc-if value="{{s1}}" hint-placeholder-val="{{ false }}">
+        <h1 class="display" style="font-size: 30px; margin: 0">{{t.l_h}}</h1>
+        <p class="sub" style="font-size: 15px; margin: 8px 0 0">{{t.l_p}}</p>
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 20px">
+          <div><label class="lbl" for="u1">{{t.l_site}}</label><input id="u1" class="in" value="{{url}}" onChange="{{onUrl}}" dir="ltr"></div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+            <div><label class="lbl" for="u2">Instagram</label><input id="u2" class="in" value="@nileroast" dir="ltr"></div>
+            <div><label class="lbl" for="u3">TikTok</label><input id="u3" class="in" value="@nileroast.eg" dir="ltr"></div>
+            <div><label class="lbl" for="u4">{{t.l_comp}}</label><input id="u4" class="in" value="Brew Brothers, Tribe Coffee"></div>
+          </div>
+          <div><label class="lbl" for="u5">{{t.l_files}}</label><div class="inset" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; border-style: dashed"><span class="sub" style="font-size: 13px">{{t.l_files_d}}</span><span class="chip">Brand guide.pdf</span></div></div>
+        </div>
+        <div class="inset" style="margin-top: 16px; font-size: 13px; display: flex; gap: 10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>{{t.l_priv}}</span></div>
+      </sc-if>
+
+
+      <sc-if value="{{s2}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h1 class="display" style="font-size: 30px; margin: 0">{{t.r_h}}</h1><span class="chip ai">{{readCount}}</span></div>
+        <div class="bar" style="margin-top: 14px"><div style="{{readBar}}"></div></div>
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 18px"><sc-for list="{{finds}}" as="f" hint-placeholder-count="4"><div class="find"><span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><div><b style="font-size: 14px">{{f.a}}</b><div class="sub" style="font-size: 12px; margin-top: 2px">{{f.b}}</div></div></div></sc-for></div>
+        <div class="lbl" style="margin-top: 20px">{{t.r_team}}</div>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap"><sc-for list="{{wakers}}" as="w" hint-placeholder-count="10"><div class="{{w.cls}}"><img src="{{w.img}}" alt=""><span>{{w.n}}</span></div></sc-for></div>
+      </sc-if>
+
+
+      <sc-if value="{{s3}}" hint-placeholder-val="{{ false }}">
+        <h1 class="display" style="font-size: 30px; margin: 0">{{t.c_h}}</h1>
+        <p class="sub" style="font-size: 15px; margin: 8px 0 0">{{t.c_p}}</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; margin-top: 18px">
+          <sc-for list="{{conns}}" as="c" hint-placeholder-count="7"><div class="{{c.cls}}"><span class="logo" style="{{c.bg}}">{{c.ab}}</span><div style="flex: 1; min-width: 0"><div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap"><b style="font-size: 14px">{{c.n}}</b><sc-if value="{{c.req}}" hint-placeholder-val="{{ false }}"><span class="chip warn" style="font-size: 10px; padding: 1px 7px">{{t.c_req}}</span></sc-if></div><div class="sub" style="font-size: 12px; margin-top: 2px">{{c.d}}</div></div><button class="{{c.btnCls}}" onClick="{{c.go}}">{{c.btn}}</button></div></sc-for>
+        </div>
+        <div class="inset" style="margin-top: 14px; font-size: 13px; display: flex; gap: 10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>{{t.c_safe}}</span></div>
+      </sc-if>
+
+
+      <sc-if value="{{s4}}" hint-placeholder-val="{{ false }}">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h1 class="display" style="font-size: 30px; margin: 0">{{t.v_h}}</h1><span class="chip ok">{{okCount}}</span></div>
+        <p class="sub" style="font-size: 15px; margin: 8px 0 0">{{t.v_p}}</p>
+        <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 18px">
+          <sc-for list="{{secs}}" as="s" hint-placeholder-count="5"><div class="sec"><div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><div style="flex: 1; min-width: 0"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><b>{{s.n}}</b><span class="{{s.confCls}}" style="font-size: 10px; padding: 1px 8px">{{s.conf}}</span></div><div style="font-size: 13px; margin-top: 6px; line-height: 1.55; color: #d9d1c5">{{s.d}}</div><div class="sub" style="font-size: 11px; margin-top: 4px">{{s.src}}</div></div><button class="{{s.btnCls}}" onClick="{{s.ok}}">{{s.btn}}</button></div></div></sc-for>
+          <div class="sec" style="border-color: rgba(255,200,87,.45)">
+            <div style="display: flex; gap: 8px; align-items: center"><span class="chip warn" style="font-size: 10px">{{t.v_gap}}</span><b>{{t.v_margin}}</b></div>
+            <div class="sub" style="font-size: 13px; margin-top: 6px">{{t.v_margin_d}}</div>
+            <div style="display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; align-items: center"><sc-for list="{{marginOpts}}" as="m" hint-placeholder-count="5"><button class="{{m.cls}}" onClick="{{m.pick}}">{{m.l}}</button></sc-for><span class="sub" style="font-size: 12px">{{marginNote}}</span></div>
+          </div>
+          <div class="sec">
+            <b>{{t.v_deliver}}</b>
+            <div style="display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap"><sc-for list="{{areas}}" as="a" hint-placeholder-count="6"><button class="{{a.cls}}" onClick="{{a.pick}}">{{a.l}}</button></sc-for></div>
+          </div>
+        </div>
+      </sc-if>
+
+
+      <sc-if value="{{s5}}" hint-placeholder-val="{{ false }}">
+        <h1 class="display" style="font-size: 30px; margin: 0">{{t.g_h}}</h1>
+        <div class="lbl" style="margin-top: 18px">{{t.g_goal}}</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px"><sc-for list="{{goals}}" as="g" hint-placeholder-count="4"><button class="{{g.cls}}" onClick="{{g.pick}}" style="padding: 12px 14px"><span><b style="font-size: 14px">{{g.l}}</b><span class="sub" style="display: block; font-size: 12px; margin-top: 3px">{{g.d}}</span></span></button></sc-for></div>
+        <div class="lbl" style="margin-top: 18px">{{t.g_budget}}</div>
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><div class="sub" style="font-size: 13px; max-width: 360px">{{budgetNote}}</div><div style="display: flex; align-items: center; gap: 10px" dir="ltr"><button class="icb" style="width: 36px; height: 36px" onClick="{{bDown}}" aria-label="Lower budget">−</button><span class="num" style="font-size: 22px; min-width: 120px; text-align: center">{{bLabel}}</span><button class="icb" style="width: 36px; height: 36px" onClick="{{bUp}}" aria-label="Raise budget">+</button></div></div>
+        <div style="display: flex; height: 12px; border-radius: 999px; overflow: hidden; margin-top: 12px"><sc-for list="{{split}}" as="s" hint-placeholder-count="4"><span style="{{s.w}}"></span></sc-for></div>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 8px; font-size: 12px"><sc-for list="{{split}}" as="s" hint-placeholder-count="4"><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="{{s.dot}}"></span>{{s.l}} · <b>{{s.v}}</b></span></sc-for></div>
+        <div class="lbl" style="margin-top: 18px">{{t.g_mode}}</div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px"><sc-for list="{{modes}}" as="m" hint-placeholder-count="3"><button class="{{m.cls}}" onClick="{{m.pick}}" style="padding: 12px 14px"><span><b style="font-size: 14px">{{m.l}}</b><span class="sub" style="display: block; font-size: 12px; margin-top: 3px">{{m.d}}</span></span></button></sc-for></div>
+        <div class="lbl" style="margin-top: 18px">{{t.g_where}}</div>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{chans}}" as="c" hint-placeholder-count="4"><button class="{{c.cls}}" onClick="{{c.pick}}">{{c.l}}</button></sc-for></div>
+      </sc-if>
+
+
+      <sc-if value="{{s6}}" hint-placeholder-val="{{ false }}">
+        <h1 class="display" style="font-size: 30px; margin: 0">{{t.m_h}}</h1>
+        <p class="sub" style="font-size: 15px; margin: 8px 0 0">{{t.m_p}}</p>
+        <div class="team" style="margin-top: 18px"><sc-for list="{{mates}}" as="m" hint-placeholder-count="10"><div class="mate" style="{{m.delay}}"><img src="{{m.img}}" alt=""><div style="min-width: 0"><b style="font-size: 13px">{{m.n}}</b><div class="sub" style="font-size: 12px; margin-top: 2px; line-height: 1.45">{{m.task}}</div></div></div></sc-for></div>
+        <div class="lbl" style="margin-top: 22px">{{t.m_week}}</div>
+        <div><sc-for list="{{week}}" as="d" hint-placeholder-count="5"><div class="day"><span class="mono" style="color: #ff9b6b; font-size: 11px">{{d.d}}</span><span>{{d.a}}</span><span class="{{d.cls}}" style="font-size: 10px; padding: 2px 8px">{{d.b}}</span></div></sc-for></div>
+      </sc-if>
+
+      <div class="foot">
+        <sc-if value="{{hasBack}}" hint-placeholder-val="{{ false }}"><button class="ghost" onClick="{{back}}">{{t.back}}</button></sc-if>
+        <span style="flex: 1"></span>
+        <span class="sub" style="font-size: 12px">{{hint}}</span>
+        <sc-if value="{{notLast}}" hint-placeholder-val="{{ true }}"><button class="btn" onClick="{{next}}">{{nextLabel}}</button></sc-if>
+        <sc-if value="{{isLast}}" hint-placeholder-val="{{ false }}"><a class="btn" href="Main.dc.html" style="text-decoration: none">{{t.m_go}}</a></sc-if>
+      </div>
+    </main>
+  </div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"lang":{"editor":"enum","options":["en","ar"],"default":"en"},"step":{"editor":"enum","options":["0","1","2","3","4","5","6"],"default":"0"},"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { lang: p.lang || 'en', step: +(p.step || 0), type: 'brand', url: 'nileroast.com', read: +(p.step || 0) > 2 ? 99 : 0, conn: +(p.step || 0) > 3 ? { shop: 1, meta: 1, tt: 1, gads: 1, wa: 1, pay: 1 } : {}, ok: {}, margin: null, areas: { cai: 1, giz: 1, alx: 1 }, goal: 'sub', budget: 205, mode: 1, ch: { wa: 1, app: 1 } };
+  }
+  D() { return {"steps": [["Welcome", "أهلاً"], ["Your brand", "علامتك"], ["Sana reads", "سنا بتقرا"], ["Connect", "اربط حساباتك"], ["Review", "راجع"], ["Goals", "أهدافك"], ["Your team", "فريقك"]], "say": [["Hi, I'm Sana, your AI CMO. Give me 10 minutes and I'll set up your whole marketing team. You won't fill in long forms: I'll read, you check.", "أهلاً، أنا سنا، مديرة التسويق الذكية بتاعتك. اديني ١٠ دقايق وهجهّزلك فريق التسويق كله. مش هتملا استمارات طويلة: أنا هقرا وانت تراجع."], ["Your website and social accounts tell me most of what I need: what you sell, how you sound, who buys from you.", "موقعك وحساباتك على السوشيال بيقولولي معظم اللي محتاجاه: بتبيع إيه، أسلوبك إيه، ومين بيشتري منك."], ["Reading now. Each finding wakes up a teammate who will own it.", "بقرا دلوقتي. كل حاجة بلاقيها بتصحّي حد من الفريق هيكون مسؤول عنها."], ["Connecting your store is the most important one: it's how I know which ads bring real, paid orders.", "ربط المتجر أهم خطوة: كده هعرف أنهي إعلان بيجيب طلبات حقيقية مدفوعة."], ["Here's what I built. Approve what's right, fix what isn't. I need one number only you know.", "ده اللي جهّزته. وافق على الصح وعدّل الغلط. محتاجة منك رقم واحد بس انت اللي تعرفه."], ["Tell me what winning looks like and how much I can do on my own.", "قولّي النجاح بالنسبالك شكله إيه، وأقدر أعمل قد إيه لوحدي."], ["Your team is ready. Nothing spends money or goes public without your OK.", "فريقك جاهز. مفيش حاجة هتصرف فلوس أو تتنشر من غير موافقتك."], ["Done. I know your brand well enough to start. Next, connect your accounts so I can see real results.", "خلصت. عرفت علامتك كفاية عشان نبدأ. الخطوة الجاية: اربط حساباتك عشان أشوف النتايج الحقيقية."], ["All connected. I can now see every order, ad and message in one place.", "كله اتربط. دلوقتي شايفة كل طلب وإعلان ورسالة في مكان واحد."]], "promises": [[["A full team, not a tool", "فريق كامل، مش أداة"], ["11 AI specialists from strategy to media buying", "١١ متخصص ذكي من الاستراتيجية لشراء الإعلانات"]], [["You stay in charge", "القرار في إيدك"], ["Approvals for money, posts and deals", "موافقتك على الفلوس والمنشورات والاتفاقات"]], [["Built on your numbers", "مبني على أرقامك"], ["Your margins, customers and calendar", "هوامشك وعملاءك ومواسمك"]]], "finds": [[["Read 38 pages on nileroast.com", "قريت ٣٨ صفحة في nileroast.com"], ["14 products · subscription from EGP 690 a month", "١٤ منتج · اشتراك من ٦٩٠ جنيه في الشهر"]], [["Built your brand kit from the site", "عملت هوية العلامة من الموقع"], ["Nile green, cream and roast brown · 2 fonts · logo files", "أخضر النيل والكريمي والبني · خطين · ملفات اللوجو"]], [["Found your voice", "لقيت أسلوبك"], ["Warm, expert, a little playful · “Roasted in Cairo”, “48 hours from roast”", "دافي وخبير وفيه هزار خفيف · «محمّصة في القاهرة»، «٤٨ ساعة من التحميص»"]], [["Read 212 Instagram and 96 TikTok posts", "قريت ٢١٢ بوست إنستجرام و٩٦ تيك توك"], ["Reels win: 4.6% engagement · faces beat product shots", "الريلز هي الأقوى: تفاعل ٤.٦٪ · الوشوش أحسن من صور المنتج"]], [["Grouped 1,900 comments and reviews", "صنّفت ١٬٩٠٠ تعليق وتقييم"], ["3 customer types: Home-brew Hana, Gift-giving Omar, Student Mai", "٣ أنواع عملاء: هنا اللي بتحضّر في البيت، عمر اللي بيهادي، مي الطالبة"]], [["Mapped 3 competitors", "حللت ٣ منافسين"], ["Brew Brothers (price), Tribe Coffee (creators), Kahwa Lab (cafés)", "برو براذرز (السعر)، ترايب كوفي (الكريتورز)، قهوة لاب (الكافيهات)"]], [["Found your seasons", "حددت مواسمك"], ["Paydays, Ramadan from Feb 8, Eid, Mother’s Day", "أيام القبض، رمضان من ٨ فبراير، العيد، عيد الأم"]], [["Drafted your positioning", "كتبت تموضع العلامة"], ["The coffee subscription that ships within 48 hours of roasting", "اشتراك القهوة اللي بيوصلك خلال ٤٨ ساعة من التحميص"]]], "team": [["str", ["Strategist", "الاستراتيجي"], "/_blob/bb3043a1cae465820421b5167f1e08d4", 7], ["brd", ["Brand designer", "مصمم الهوية"], "/_blob/a9744d0b291d9483060fccf317a0342c", 2], ["cnt", ["Content studio", "استوديو المحتوى"], "/_blob/a77dbd651bae06da44bc7d1deefd7e09", 3], ["tal", ["Talent agent", "وكيل المواهب"], "/_blob/bb86aa013ee9d82a52669221dd3bcd6f", 4], ["ana", ["Analyst", "المحلل"], "/_blob/e05ef1d7be45b20f8416e7d8f06b6a37", 5], ["sch", ["Scheduler", "المُجدوِل"], "/_blob/501ed4a596adadf76c12f8db21f37bd3", 6], ["med", ["Media buyer", "مشتري الإعلانات"], "/_blob/92a0a4427925619316cb3efda1afa5f5", 8], ["com", ["Community", "المجتمع"], "/_blob/fe44eece75564c45250ca8703321a242", 8], ["ops", ["Operations", "العمليات"], "/_blob/5668c5f208e69030d86b06d4975d12df", 8], ["deal", ["Deal desk", "مكتب الصفقات"], "/_blob/b84dfebb12fce01f2eefcc0e48d4a1f4", 8]], "conns": [["shop", "S", ["Shopify store", "متجر Shopify"], ["Orders, products, customers, refunds", "الطلبات والمنتجات والعملاء والمرتجعات"], "#95bf47", 1], ["meta", "M", ["Meta Business", "Meta Business"], ["Facebook and Instagram ads, pages, pixel", "إعلانات فيسبوك وإنستجرام، الصفحات، البكسل"], "#6cc7ff", 0], ["tt", "T", ["TikTok for Business", "TikTok for Business"], ["Ads, Spark codes, account insights", "الإعلانات وأكواد Spark وإحصائيات الحساب"], "#f6f1e9", 0], ["gads", "G", ["Google Ads + Analytics", "Google Ads وAnalytics"], ["Search ads, site traffic, conversions", "إعلانات البحث وزيارات الموقع والتحويلات"], "#ffc857", 0], ["wa", "W", ["WhatsApp Business", "واتساب بيزنس"], ["Customer chats, broadcasts, click-to-chat ads", "محادثات العملاء والرسائل الجماعية وإعلانات المحادثة"], "#7ee8c1", 0], ["pay", "P", ["Paymob", "Paymob"], ["Payments and cash-on-delivery status", "المدفوعات وحالة الدفع عند الاستلام"], "#ff9b6b", 0], ["ship", "B", ["Bosta", "بوسطة"], ["Deliveries, returns, delivery times", "الشحنات والمرتجعات ومواعيد التوصيل"], "#ff7a9c", 0]], "secs": [["id", ["Identity and voice", "الهوية والأسلوب"], ["High confidence", "ثقة عالية"], "chip ok", ["Specialty coffee subscription, roasted in Cairo. Warm, expert, a little playful.", "اشتراك قهوة مختصة محمّصة في القاهرة. أسلوب دافي وخبير وفيه هزار خفيف."], ["From 38 site pages and 308 posts", "من ٣٨ صفحة و٣٠٨ بوست"]], ["kit", ["Brand kit", "هوية العلامة"], ["High confidence", "ثقة عالية"], "chip ok", ["3 colors, 2 fonts, logo rules. Never lead with a discount; never name a competitor.", "٣ ألوان، خطين، قواعد اللوجو. ممنوع نبدأ بخصم أو نذكر منافس."], ["From your site and Brand guide.pdf", "من الموقع وملف دليل العلامة"]], ["aud", ["Customers", "العملاء"], ["Medium: confirm", "متوسطة: أكّد"], "chip warn", ["Hana 46% of revenue, Omar 21%, Mai 14%. Mostly Cairo, Giza and Alexandria.", "هنا ٤٦٪ من الإيرادات، عمر ٢١٪، مي ١٤٪. أغلبهم في القاهرة والجيزة وإسكندرية."], ["From 4,800 Shopify customers and 1,900 comments", "من ٤٬٨٠٠ عميل على Shopify و١٬٩٠٠ تعليق"]], ["mkt", ["Market and competitors", "السوق والمنافسين"], ["High confidence", "ثقة عالية"], "chip ok", ["You win on freshness. Brew Brothers competes on price, Tribe on creators.", "ميزتك الطزاجة. برو براذرز بتنافس بالسعر، وترايب بالكريتورز."], ["From competitor sites, ads and reviews", "من مواقع المنافسين وإعلاناتهم وتقييماتهم"]], ["eco", ["Numbers", "الأرقام"], ["From your store", "من متجرك"], "chip ok", ["First order EGP 760 · lifetime value EGP 1,420 · fees EGP 62 per order · 38% cash on delivery.", "أول طلب ٧٦٠ جنيه · قيمة العميل ١٬٤٢٠ جنيه · مصاريف ٦٢ جنيه للطلب · ٣٨٪ دفع عند الاستلام."], ["From 9 months of Shopify, Paymob and Bosta data", "من ٩ شهور بيانات Shopify وPaymob وبوسطة"]]], "areas": [["cai", ["Cairo", "القاهرة"]], ["giz", ["Giza", "الجيزة"]], ["alx", ["Alexandria", "إسكندرية"]], ["del", ["Delta cities", "مدن الدلتا"]], ["can", ["Canal cities", "مدن القناة"]], ["ksa", ["Saudi Arabia (test)", "السعودية (تجربة)"]]], "goals": [["sub", ["More subscribers", "مشتركين أكتر"], ["Grow monthly subscriptions", "زوّد الاشتراكات الشهرية"]], ["sales", ["More sales", "مبيعات أكتر"], ["One-off orders and gift boxes", "طلبات فردية وعلب هدايا"]], ["launch", ["Launch something", "إطلاق منتج"], ["The Ramadan blend on Feb 1", "خلطة رمضان يوم ١ فبراير"]], ["aware", ["Get known", "انتشار"], ["Reach new people in Egypt and the Gulf", "توصل لناس جديدة في مصر والخليج"]]], "split": {"media": ["Ads", "إعلانات"], "creators": ["Creators", "كريتورز"], "content": ["Content", "محتوى"], "tools": ["mavn plan", "باقة mavn"]}, "modes": [[["Manual", "يدوي"], ["Agents suggest, you do everything", "الفريق يقترح وانت تنفّذ"]], [["Co-pilot (recommended)", "مساعد (مُستحسن)"], ["Small moves on their own, big ones need your OK", "الخطوات الصغيرة لوحدهم، والكبيرة بموافقتك"]], [["Autopilot", "طيار آلي"], ["Runs everything inside hard limits you set", "يدير كل حاجة جوه حدود انت تحددها"]]], "chans": [["wa", ["WhatsApp", "واتساب"]], ["app", ["mavn app", "تطبيق mavn"]], ["mail", ["Email", "إيميل"]], ["slack", ["Slack", "سلاك"]]], "tasks": {"str": ["Drafts your January plan by tomorrow 9 am", "هيكتب خطة يناير قبل بكرة ٩ الصبح"], "brd": ["Checks your kit and makes Ramadan templates", "هيراجع الهوية ويعمل قوالب رمضان"], "cnt": ["Makes your first 6 posts in your voice", "هيعمل أول ٦ بوستات بأسلوبك"], "tal": ["Shortlists creators for the Ramadan brief", "هيختار كريتورز لحملة رمضان"], "ana": ["Sets up your weekly report and baseline", "هيجهّز التقرير الأسبوعي ونقطة البداية"], "sch": ["Builds your posting calendar", "هيعمل جدول النشر"], "med": ["Audits your ad accounts and tracking", "هيراجع حسابات الإعلانات والتتبّع"], "com": ["Starts answering comments and DMs", "هيبدأ يرد على التعليقات والرسايل"], "ops": ["Connects deliveries and stock to marketing", "هيربط الشحن والمخزون بالتسويق"], "deal": ["Prepares contract templates and escrow", "هيجهّز نماذج العقود والضمان"]}, "week": [[["Today", "النهارده"], ["Ad account and tracking audit", "مراجعة حسابات الإعلانات والتتبّع"], ["Automatic", "تلقائي"], "chip"], [["Tomorrow", "بكرة"], ["January plan and budget", "خطة وميزانية يناير"], ["Needs your OK", "محتاج موافقتك"], "chip warn"], [["Day 3", "اليوم ٣"], ["First 6 posts and creator shortlist", "أول ٦ بوستات وقائمة الكريتورز"], ["Needs your OK", "محتاج موافقتك"], "chip warn"], [["Day 5", "اليوم ٥"], ["First campaigns go live", "أول حملات تشتغل"], ["Needs your OK", "محتاج موافقتك"], "chip warn"], [["Day 7", "اليوم ٧"], ["First weekly report", "أول تقرير أسبوعي"], ["Automatic", "تلقائي"], "chip"]], "en": {"sana": "Sana · AI CMO", "back": "Back", "w_h": "Let’s build your marketing team", "w_p": "mavn gives you an AI marketing department that plans, creates, buys media and works with creators, with you approving what matters.", "w_who": "Who are you setting up for?", "w_brand": "A brand or business", "w_brand_d": "Get a full AI marketing team", "w_creator": "A creator", "w_creator_d": "Get Zain, your AI manager, and sell your services", "w_creator_note": "Creators get a different setup with Zain.", "w_creator_go": "Open the creator app →", "w_promise": "What you get", "l_h": "Where can I learn about your brand?", "l_p": "Links are enough. Add files if you have a brand guide or a pitch deck.", "l_site": "Website", "l_comp": "Competitors (optional)", "l_files": "Files (optional)", "l_files_d": "Brand guide, price list, past campaign reports", "l_priv": "I only read public pages and the files you add. Nothing is posted or changed.", "r_h": "Reading your brand", "r_found": "found", "r_team": "Your team is waking up", "c_h": "Connect your accounts", "c_p": "So I see real orders, ads and conversations, not guesses. You can skip any and add it later in Setup.", "c_req": "Most important", "c_go": "Connect", "c_done": "Connected ✓", "c_safe": "You sign in on each company’s own page. mavn never sees your passwords, and you can disconnect any time.", "v_h": "Check what I built", "v_p": "This becomes your Business context. Every agent works from it, and you can edit it any time.", "v_ok": "Looks right", "v_okd": "Approved ✓", "v_okc": "approved", "v_gap": "Only you know this", "v_margin": "Gross margin", "v_margin_d": "What’s left from each EGP 100 of sales after product, roasting and packaging costs. I use it to decide the most you can pay for a new customer.", "v_unsure": "Not sure", "v_m_ok": "Got it: I’ll keep new-customer cost under EGP X.", "v_m_unsure": "No problem: I’ll use 55% and ask your accountant agent to work it out.", "v_deliver": "Where do you deliver within 48 hours? I only advertise there.", "g_h": "Your goals and limits", "g_goal": "Main goal for the next 3 months", "g_budget": "Monthly marketing budget", "g_bnote": "Sana’s split for your stage. Forecast: about N new customers a month.", "g_mode": "How hands-on should the team be?", "g_where": "Where should I ask for approvals?", "m_h": "Meet your team", "m_p": "Each agent already has a first job. You’ll see their work on your island.", "m_week": "Your first week", "m_go": "Go to my island →", "n0": "Start", "n1": "Read my brand", "n2": "Connect accounts", "n3": "Continue", "n4": "Looks good", "n5": "Meet my team", "h1": "Takes about 30 seconds", "h2": "Reading…", "h3": "connected", "h3b": "You can skip and connect later"}, "ar": {"sana": "سنا · مديرة التسويق", "back": "رجوع", "w_h": "يلا نبني فريق التسويق بتاعك", "w_p": "mavn بيديك قسم تسويق ذكي بيخطط ويصمم المحتوى ويشتري الإعلانات ويشتغل مع الكريتورز، وانت توافق على المهم.", "w_who": "بتجهّز الحساب لمين؟", "w_brand": "علامة تجارية أو بيزنس", "w_brand_d": "فريق تسويق ذكي كامل", "w_creator": "كريتور", "w_creator_d": "زين، مديرك الذكي، وبيع خدماتك", "w_creator_note": "الكريتورز ليهم إعداد مختلف مع زين.", "w_creator_go": "افتح تطبيق الكريتورز ←", "w_promise": "هتاخد إيه", "l_h": "أعرف علامتك منين؟", "l_p": "اللينكات كفاية. ضيف ملفات لو عندك دليل للعلامة أو عرض تقديمي.", "l_site": "الموقع", "l_comp": "المنافسين (اختياري)", "l_files": "ملفات (اختياري)", "l_files_d": "دليل العلامة، قايمة الأسعار، تقارير حملات قديمة", "l_priv": "بقرا الصفحات العامة والملفات اللي بتضيفها بس. مفيش حاجة هتتنشر أو تتغيّر.", "r_h": "بقرا علامتك", "r_found": "معلومة", "r_team": "فريقك بيصحى", "c_h": "اربط حساباتك", "c_p": "عشان أشوف طلبات وإعلانات ومحادثات حقيقية، مش تخمين. تقدر تتخطى أي حساب وتضيفه بعدين من الإعدادات.", "c_req": "الأهم", "c_go": "اربط", "c_done": "اتربط ✓", "c_safe": "بتسجّل الدخول من صفحة كل شركة. mavn مش بيشوف كلمات السر، وتقدر تفصل أي حساب في أي وقت.", "v_h": "راجع اللي جهّزته", "v_p": "ده هيبقى سياق علامتك. كل الفريق بيشتغل منه، وتقدر تعدّله في أي وقت.", "v_ok": "تمام", "v_okd": "اتوافق ✓", "v_okc": "متوافق", "v_gap": "انت بس اللي تعرف ده", "v_margin": "هامش الربح الإجمالي", "v_margin_d": "الباقي من كل ١٠٠ جنيه مبيعات بعد تكلفة البن والتحميص والتغليف. بستخدمه عشان أحدد أقصى مبلغ تدفعه في عميل جديد.", "v_unsure": "مش متأكد", "v_m_ok": "تمام: هخلي تكلفة العميل الجديد أقل من X جنيه.", "v_m_unsure": "ولا يهمك: هستخدم ٥٥٪ وهطلب من المحاسب يحسبه.", "v_deliver": "بتوصّل فين خلال ٤٨ ساعة؟ هعلن هناك بس.", "g_h": "أهدافك وحدودك", "g_goal": "الهدف الأساسي للـ ٣ شهور الجايين", "g_budget": "ميزانية التسويق الشهرية", "g_bnote": "تقسيمة سنا لمرحلتك. التوقع: حوالي N عميل جديد في الشهر.", "g_mode": "عايز الفريق يتصرف قد إيه لوحده؟", "g_where": "أطلب موافقتك فين؟", "m_h": "قابل فريقك", "m_p": "كل واحد في الفريق عنده أول مهمة. هتشوف شغلهم على الجزيرة بتاعتك.", "m_week": "أول أسبوع", "m_go": "روح للجزيرة ←", "n0": "ابدأ", "n1": "اقري علامتي", "n2": "اربط الحسابات", "n3": "كمّل", "n4": "تمام كده", "n5": "قابل فريقي", "h1": "حوالي ٣٠ ثانية", "h2": "بقرا…", "h3": "متربوط", "h3b": "تقدر تتخطى وتربط بعدين"}}; }
+  componentDidMount() { if (this.state.step === 2) this.startRead(); }
+  componentWillUnmount() { clearInterval(this.tm); }
+  startRead() { clearInterval(this.tm); this.tm = setInterval(() => { const n = this.state.read + 1; if (n > this.D().finds.length) { clearInterval(this.tm); return; } this.setState({ read: n }); }, 650); }
+  go(s) { this.setState({ step: s }); if (s === 2 && this.state.read < this.D().finds.length) { this.setState({ read: 0 }); setTimeout(() => this.startRead(), 50); } }
+  renderVals() {
+    const S = this.state, D = this.D(), ar = S.lang === 'ar', L = x => (ar ? x[1] : x[0]), t = ar ? D.ar : D.en;
+    const nF = D.finds.length, read = Math.min(S.read, nF), step = S.step;
+    const stepList = D.steps.map((s, i) => ({ n: i < step ? '✓' : String(i + 1), l: L(s), cls: i === step ? 'on' : i < step ? 'done' : '' }));
+    const conns = D.conns.map(([k, ab, n, d, bg, req]) => { const on = !!S.conn[k]; return { n: L(n), d: L(d), ab, bg: 'background:' + bg, req: !!req, cls: 'conn' + (on ? ' on' : ''), btn: on ? t.c_done : t.c_go, btnCls: on ? 'chip ok' : 'btn sm', go: () => this.setState({ conn: { ...S.conn, [k]: on ? 0 : 1 } }) }; });
+    const nConn = Object.values(S.conn).filter(Boolean).length;
+    const margin = S.margin;
+    const secs = D.secs.map(([k, n, conf, confCls, d, src]) => { const ok = !!S.ok[k]; return { n: L(n), conf: L(conf), confCls, d: L(d), src: L(src), btn: ok ? t.v_okd : t.v_ok, btnCls: ok ? 'chip ok' : 'ghost sm', ok: () => this.setState({ ok: { ...S.ok, [k]: !ok } }) }; });
+    const nOk = Object.values(S.ok).filter(Boolean).length;
+    const B = S.budget;
+    const shares = [['media', 0.58, '#ff6b3d'], ['creators', 0.27, '#ffc857'], ['content', 0.1, '#7ee8c1'], ['tools', 0.05, '#ff9b6b']];
+    const split = shares.map(([k, p, c]) => ({ w: 'width:' + p * 100 + '%;background:' + c, dot: 'background:' + c, l: L(D.split[k]), v: 'EGP ' + Math.round(B * p) + 'k' }));
+    const newC = Math.round(B * 1000 * 0.58 / 142 * Math.pow(205 / B, 0.3));
+    const say = step === 2 && read >= nF ? L(D.say[7]) : step === 3 && nConn >= 6 ? L(D.say[8]) : L(D.say[step]);
+    const nexts = [t.n0, t.n1, t.n2, t.n3, t.n4, t.n5];
+    const hints = ['', t.h1, read < nF ? t.h2 : '', nConn ? (nConn + ' ' + t.h3) : t.h3b, nOk + ' / 5', ''];
+    return {
+      rootCls: 'ob' + (ar ? ' ar' : ''), dir: ar ? 'rtl' : 'ltr', t, say, stepList,
+      enCls: ar ? '' : 'on', arCls: ar ? 'on' : '', toEn: () => this.setState({ lang: 'en' }), toAr: () => this.setState({ lang: 'ar' }),
+      s0: step === 0, s1: step === 1, s2: step === 2, s3: step === 3, s4: step === 4, s5: step === 5, s6: step === 6,
+      brandCls: 'pick' + (S.type === 'brand' ? ' on' : ''), creatorCls: 'pick' + (S.type === 'creator' ? ' on' : ''), pickBrand: () => this.setState({ type: 'brand' }), pickCreator: () => this.setState({ type: 'creator' }), isCreator: S.type === 'creator',
+      promises: D.promises.map(([a, b]) => ({ a: L(a), b: L(b) })),
+      url: S.url, onUrl: e => this.setState({ url: e.target.value }),
+      readCount: read + ' / ' + nF + ' ' + t.r_found, readBar: 'width:' + Math.round(read / nF * 100) + '%',
+      finds: D.finds.slice(0, read).map(([a, b]) => ({ a: L(a), b: L(b) })).reverse(),
+      wakers: D.team.map(([k, n, img, at], i) => ({ n: L(n), img, cls: 'wake' + (read >= at ? ' on' : '') })),
+      conns,
+      secs, okCount: nOk + ' / 5 ' + t.v_okc,
+      marginOpts: ['40%', '50%', '55%', '60%', t.v_unsure].map((l, i) => ({ l, cls: margin === i ? 'btn sm' : 'ghost sm', pick: () => this.setState({ margin: i }) })),
+      marginNote: margin === null ? '' : margin === 4 ? t.v_m_unsure : t.v_m_ok.replace('X', String(Math.round(((1420 * [0.4, 0.5, 0.55, 0.6][margin]) - 130) / 3))),
+      areas: D.areas.map(([k, l]) => ({ l: L(l), cls: S.areas[k] ? 'btn sm' : 'ghost sm', pick: () => this.setState({ areas: { ...S.areas, [k]: !S.areas[k] } }) })),
+      goals: D.goals.map(([k, l, d]) => ({ l: L(l), d: L(d), cls: 'pick' + (S.goal === k ? ' on' : ''), pick: () => this.setState({ goal: k }) })),
+      bLabel: 'EGP ' + B + 'k', bUp: () => this.setState({ budget: Math.min(B + 25, 600) }), bDown: () => this.setState({ budget: Math.max(B - 25, 50) }),
+      budgetNote: t.g_bnote.replace('N', newC.toLocaleString('en-US')), split,
+      modes: D.modes.map(([l, d], i) => ({ l: L(l), d: L(d), cls: 'pick' + (S.mode === i ? ' on' : ''), pick: () => this.setState({ mode: i }) })),
+      chans: D.chans.map(([k, l]) => ({ l: L(l), cls: S.ch[k] ? 'btn sm' : 'ghost sm', pick: () => this.setState({ ch: { ...S.ch, [k]: !S.ch[k] } }) })),
+      mates: D.team.map(([k, n, img], i) => ({ n: L(n), img, task: L(D.tasks[k]), delay: 'animation-delay:' + i * 60 + 'ms' })),
+      week: D.week.map(([d, a, b, cls]) => ({ d: L(d), a: L(a), b: L(b), cls })),
+      hasBack: step > 0, back: () => this.go(step - 1), notLast: step < 6, isLast: step === 6,
+      next: () => this.go(step + 1), nextLabel: nexts[step] || '', hint: hints[step] || ''
+    };
+  }
+}
+</script>
+</body>
+</html>

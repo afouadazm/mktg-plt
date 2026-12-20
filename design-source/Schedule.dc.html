@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Schedule and execution</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3"/></svg></span><span style="font-size: 17px; font-weight: 800">Schedule and execution</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">04 · Schedule and execution</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Schedule and execution</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Organic posts, creator deliverables, ads and messages on one calendar. The Scheduler posts at the best time and the Community agent handles replies.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/501ed4a596adadf76c12f8db21f37bd3" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Scheduler + Community agents <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>4 posts go live today · 14 replies drafted</div></div>
+      <span class="chip ai">Autopilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Scheduler + Community</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">18</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">This week</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">2</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Need OK</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">6 min</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Reply time</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask, e.g. “When should we post during Ramadan?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Scheduler + Community agents is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/501ed4a596adadf76c12f8db21f37bd3" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_cal}}" hint-placeholder-val="{{ true }}">
+  <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px">
+    <div style="display: flex; gap: 10px; align-items: center"><h2 class="display" style="margin: 0; font-size: 26px; font-weight: 800">Jan 4 to 10</h2><span class="chip">18 items</span><span class="chip warn">2 need your OK</span></div>
+    <div style="display: flex; gap: 12px; font-size: 12px; color: #d9d1c5; flex-wrap: wrap"><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="background: #ff9b6b"></span>Organic</span><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="background: #ffc857"></span>Creator</span><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="background: #7ee8c1"></span>Ad</span><span style="display: flex; gap: 6px; align-items: center"><span class="dot" style="background: #6cc7ff"></span>Email / WhatsApp</span></div>
+  </div>
+  <div class="scroll-x"><div style="display: grid; grid-template-columns: repeat(7, minmax(150px, 1fr)); gap: 10px; min-width: 1100px">
+    <sc-for list="{{days}}" as="d" hint-placeholder-count="7">
+      <div class="card" style="padding: 12px; border-radius: 22px; min-height: 420px; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline"><b>{{d.name}}</b><span class="sub">{{d.date}}</span></div>
+        <sc-for list="{{d.items}}" as="e" hint-placeholder-count="2">
+          <div style="{{e.box}}">
+            <div style="{{e.thumb}}"></div>
+            <div style="padding: 8px 10px 10px"><div style="font-size: 11px; font-weight: 800; color: #d9d1c5">{{e.time}} · {{e.ch}}</div><div style="font-size: 13px; font-weight: 700; margin-top: 3px; line-height: 1.3">{{e.title}}</div><div style="font-size: 11px; font-weight: 700; margin-top: 6px; color: #b3aa9c">{{e.status}}</div></div>
+          </div>
+        </sc-for>
+      </div>
+    </sc-for>
+  </div></div>
+  <div class="card hl" style="margin-top: 16px; display: flex; gap: 12px; align-items: center; padding: 14px 18px"><span class="mini-orb" style="width: 26px; height: 26px"></span><div style="font-size: 14px">The Scheduler moved 3 posts to higher-engagement times and filled Friday's gap with an AI carousel draft.</div></div>
+</sc-if>
+
+<sc-if value="{{tab_queue}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; flex-direction: column; gap: 16px">
+    <sc-for list="{{queue}}" as="q" hint-placeholder-count="3">
+      <article class="card" style="display: flex; gap: 22px; flex-wrap: wrap; align-items: stretch">
+        <div class="tile" style="{{q.bg}}"><span class="chip" style="position: absolute; left: 10px; top: 10px; background: rgba(0,0,0,.5)">{{q.where}}</span><div class="cap">{{q.hook}}</div></div>
+        <div style="flex: 1; min-width: 280px; display: flex; flex-direction: column">
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><h3 class="h3" style="font-size: 18px">{{q.title}}</h3><span class="chip ai">{{q.by}}</span></div>
+          <p style="font-size: 15px; line-height: 1.55; color: #d9d1c5; margin: 10px 0 0">{{q.caption}}</p>
+          <div class="lbl" style="margin-top: 14px">AI checks</div>
+          <div style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{q.checks}}" as="c" hint-placeholder-count="3"><span class="{{c.cls}}">{{c.t}}</span></sc-for></div>
+          <div style="flex: 1"></div>
+          <sc-if value="{{q.open}}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap"><button class="ghost">Edit with AI</button><button class="ghost" onClick="{{q.reject}}">Send back</button><button class="btn" onClick="{{q.approve}}">Approve and schedule</button></div></sc-if>
+          <sc-if value="{{q.closed}}" hint-placeholder-val="{{ false }}"><div style="margin-top: 16px"><span class="chip ok">{{q.result}}</span></div></sc-if>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_inbox}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px">
+    <div class="card" style="padding: 16px"><div class="num" style="font-size: 26px">142</div><div class="sub">Messages this week</div></div>
+    <div class="card" style="padding: 16px"><div class="num" style="font-size: 26px; color: #9cf0cf">81%</div><div class="sub">Positive sentiment</div></div>
+    <div class="card" style="padding: 16px"><div class="num" style="font-size: 26px">6 min</div><div class="sub">Median reply time</div></div>
+    <div class="card" style="padding: 16px"><div class="num" style="font-size: 26px">4</div><div class="sub">Sales leads found</div></div>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 12px">
+    <sc-for list="{{inbox}}" as="m" hint-placeholder-count="4">
+      <article class="card" style="padding: 18px 20px">
+        <div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap"><div style="display: flex; gap: 10px; align-items: center"><span style="{{m.av}}">{{m.ini}}</span><div><b>{{m.who}}</b><div class="sub">{{m.where}}</div></div></div><span class="{{m.tagCls}}">{{m.tag}}</span></div>
+        <div style="font-size: 15px; margin-top: 12px">{{m.text}}</div>
+        <div style="display: flex; gap: 12px; align-items: center; margin-top: 12px; padding: 12px 14px; border-radius: 16px; background: linear-gradient(135deg,rgba(255,107,61,.18),rgba(126,232,193,.06)); border: 1px solid rgba(255,155,107,.25); flex-wrap: wrap">
+          <div style="flex: 1; min-width: 240px; font-size: 14px; color: #f3dfd3"><b>Draft reply:</b> {{m.reply}}</div><button class="{{m.btnCls}}" onClick="{{m.send}}">{{m.cta}}</button>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_times}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 18px">
+    <section class="card">
+      <h2 class="h2">When your audience is active</h2><div class="sub" style="margin-top: 4px">Instagram, last 30 days. Darker means more engagement.</div>
+      <div style="display: grid; grid-template-columns: 44px repeat(6, minmax(0, 1fr)); gap: 6px; margin-top: 16px; font-size: 11px; color: #b3aa9c; font-weight: 700"><span></span><span>8am</span><span>11am</span><span>2pm</span><span>5pm</span><span>8pm</span><span>11pm</span></div>
+      <sc-for list="{{heat}}" as="r" hint-placeholder-count="7"><div style="display: grid; grid-template-columns: 44px repeat(6, minmax(0, 1fr)); gap: 6px; margin-top: 6px; align-items: center"><span style="font-size: 11px; color: #b3aa9c; font-weight: 700">{{r.d}}</span><sc-for list="{{r.c}}" as="c" hint-placeholder-count="6"><div style="{{c.s}}"></div></sc-for></div></sc-for>
+      <div style="font-size: 13px; color: #ffd2bd; margin-top: 14px">Best slots: Sunday and Thursday 8 pm. Ramadan will shift peaks to after iftar and around suhoor; the Scheduler adapts automatically.</div>
+    </section>
+    <section class="card">
+      <h2 class="h2">Publishing status</h2>
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 16px; font-size: 14px">
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center"><span>Instagram</span><span class="chip ok">Auto-publish on</span></div>
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center"><span>TikTok</span><span class="chip ok">Auto-publish on</span></div>
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center"><span>LinkedIn (Karim)</span><span class="chip warn">Approval each post</span></div>
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center"><span>Email (Klaviyo)</span><span class="chip ok">Auto-send on</span></div>
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center"><span>WhatsApp broadcasts</span><span class="chip warn">Approval each send</span></div>
+      </div>
+    </section>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'cal', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'sch';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['best time|when', 'Your audience peaks at 8 pm on Sunday and Thursday. During Ramadan the peak moves to 10 pm to 1 am; I will shift the calendar automatically from Feb 18.'], ['gap|empty|friday', 'Friday had no organic post, so the Content studio drafted a brew-guide carousel. It needs your OK in the queue.'], ['', 'This week: 18 items across 5 channels. 2 need your OK, and 14 comment replies are drafted in Community.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["cal", "Calendar"], ["queue", "Approval queue"], ["inbox", "Community inbox"], ["times", "Best times and publishing"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Best time to post?', 'Fill the gaps this week', 'What needs my OK?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const ART = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"};
+    const col = { o: '#ff9b6b', c: '#ffc857', a: '#7ee8c1', e: '#6cc7ff' };
+    const ev = (t, k, time, ch, title, status) => ({ time, ch, title, status,
+      box: 'border-radius:16px;overflow:hidden;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-top:3px solid ' + col[t],
+      thumb: k ? 'height:70px;background:' + ART[k] : 'display:none' });
+    const days = [
+      ['Mon', 'Jan 4', [ev('o', 'kitchen', '8:00', 'IG Reel', 'New-year ritual', 'Scheduled'), ev('a', '', 'All day', 'Meta', 'Subscription + grinder offer', 'Live · EGP 2.5k/day')]],
+      ['Tue', 'Jan 5', [ev('c', 'gold', '19:00', 'IG', 'Nour: unboxing UGC', 'Approved'), ev('e', '', '10:00', 'WhatsApp', 'Day-24 reorder nudges', 'Auto · 212 people')]],
+      ['Wed', 'Jan 6', [ev('o', 'violet', '20:00', 'TikTok', 'Fresh vs stale test', 'Needs your OK'), ev('o', '', '9:00', 'LinkedIn', 'Karim: year one lessons', 'Scheduled')]],
+      ['Thu', 'Jan 7', [ev('o', 'latte', '20:00', 'IG carousel', 'Brew guide', 'Moved to 8 pm by AI'), ev('e', '', '11:00', 'Email', 'January newsletter', 'Scheduled')]],
+      ['Fri', 'Jan 8', [ev('c', 'street', '18:00', 'TikTok', 'Youssef review', 'Draft due Jan 6'), ev('o', 'mint', '13:00', 'IG', 'AI carousel draft', 'Draft by AI')]],
+      ['Sat', 'Jan 9', [ev('o', '', '12:00', 'IG Story', 'Weekend brew poll', 'Scheduled'), ev('a', 'gold', 'All day', 'TikTok', 'Spark: Nour UGC', 'After approval')]],
+      ['Sun', 'Jan 10', [ev('c', 'pour', '19:00', 'IG Reel', 'Mariam: Reel 1', 'Needs your OK')]]
+    ].map(([name, date, items]) => ({ name, date, items }));
+    const dec = S.dec || {};
+    const queue = [
+      ['q1', 'pour', 'Suhoor tastes different.', 'Mariam Adel · Ramadan teaser Reel', 'Creator · Mariam Adel', 'IG + paid rights', 'Suhoor tastes different this year. Our Ramadan blend lands Feb 10. #ad', [['98% brief match', 'chip ok'], ['#ad tag present', 'chip ok'], ['Bag on screen 9s', 'chip ok'], ['Logo small at end', 'chip warn']]],
+      ['q2', 'violet', 'Fresh vs stale: we tested it.', '“Stale vs fresh” taste test', 'Studio', 'TikTok · organic', 'We asked 4 friends to taste supermarket coffee vs beans roasted 2 days ago. Watch till the end.', [['Predicted 8.9', 'chip ok'], ['Labeled AI-assisted', 'chip ai'], ['Search-ready caption', 'chip ok']]],
+      ['q3', 'gold', 'Boost Nour’s unboxing', 'Spark Ad · EGP 15k for 10 days', 'Media buyer', 'TikTok Ads', 'Boost to Cairo 22 to 40, coffee and café interests. Expected 380 orders at EGP 39.', [['Above EGP 10k limit', 'chip warn'], ['Rights valid to Jun', 'chip ok']]]
+    ].map(([id, k, hook, title, by, where, caption, checks]) => ({ hook, title, by, where, caption, bg: 'background:' + ART[k] + ';width:170px;flex:none',
+      checks: checks.map(([t, cls]) => ({ t, cls })), open: !dec[id], closed: !!dec[id], result: dec[id] === 'ok' ? 'Approved · scheduled for the best time' : 'Sent back with notes',
+      approve: () => this.setState({ dec: { ...dec, [id]: 'ok' } }), reject: () => this.setState({ dec: { ...dec, [id]: 'no' } }) }));
+    const sent = S.sent || {};
+    const inbox = [
+      ['i1', 'SR', 'Salma R.', 'Instagram comment', 'Question', 'chip', 'Is the Ramadan blend less acidic? My stomach hates strong coffee.', 'Yes, it’s a medium roast with low acidity, made for suhoor. We’ll DM you a sample code.'],
+      ['i2', 'AK', 'Ahmed K.', 'WhatsApp', 'Complaint', 'chip bad', 'My subscription bag came late this month.', 'Sorry Ahmed, that’s on us. Your next bag ships today and this one is refunded.'],
+      ['i3', 'CL', 'cafe_lantern', 'Instagram DM', 'Sales lead', 'chip ai', 'Do you supply cafés? We need 20kg a month.', 'We do! Here is our café price list. Can our team call you tomorrow?'],
+      ['i4', 'MT', 'Mona T.', 'Google review · 5 stars', 'Praise', 'chip ok', 'Best beans I’ve had in Cairo honestly.', 'That made our roaster’s day. Thank you, Mona!']
+    ].map(([id, ini, who, where, tag, tagCls, text, reply]) => ({ ini, who, where, tag, tagCls, text, reply, av: 'width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;background:linear-gradient(135deg,#ff6b3d,#ff7a9c)',
+      cta: sent[id] ? 'Sent' : 'Send', btnCls: sent[id] ? 'btn sm aqua' : 'btn sm', send: () => this.setState({ sent: { ...sent, [id]: 1 } }) }));
+    const H = [[2, 3, 2, 3, 5, 3], [2, 2, 2, 3, 4, 3], [1, 2, 2, 3, 4, 2], [2, 3, 2, 4, 5, 4], [1, 1, 2, 3, 4, 4], [1, 2, 3, 3, 4, 3], [2, 3, 3, 3, 5, 4]];
+    const heat = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map((d, i) => ({ d, c: H[i].map(v => ({ s: 'height:30px;border-radius:8px;background:rgba(255,107,61,' + (0.1 + v * 0.17) + ')' + (v === 5 ? ';box-shadow:0 0 0 1px #7ee8c1' : '') })) }));
+    const out = { days, queue, inbox, heat };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Growth</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg></span><span style="font-size: 17px; font-weight: 800">Growth</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px; align-items: center"><span style="width: 18px; height: 18px; border-radius: 50%; background: linear-gradient(135deg,#ffc857,#ff7a9c); color: #1a0b04; font-size: 8px; font-weight: 800; display: flex; align-items: center; justify-content: center">MA</span>Mariam Adel · Creator</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">07 · Growth</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Growth</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Your audience, your best content and what you are worth, compared with similar creators. Plus the trends and platform changes that matter for you.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_CrAgentProfile}}">Zain, your manager <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>+9.5k followers this month</div></div>
+      <span class="chip ai">Watching</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Zain, your manager</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">127k</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Followers</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">6.3%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Engagement</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">−12%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">vs peer rates</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask Zain, e.g. “Am I charging enough?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Zain, your manager is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_stats}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+    <sc-for list="{{plats}}" as="p" hint-placeholder-count="3"><section class="card"><div style="display: flex; justify-content: space-between; align-items: center"><b>{{p.name}}</b><span class="chip ok">Verified</span></div><div class="num" style="font-size: 28px; margin-top: 10px">{{p.f}}</div><div class="sub">followers · {{p.g}} this month</div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 12px; font-size: 13px"><div class="inset" style="padding: 10px"><span class="lbl">Engagement</span><b>{{p.e}}</b></div><div class="inset" style="padding: 10px"><span class="lbl">Avg views</span><b>{{p.v}}</b></div></div></section></sc-for>
+  </div>
+  <h2 class="h2" style="margin-top: 24px">Your best posts this month</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 12px">
+    <sc-for list="{{best}}" as="b" hint-placeholder-count="4"><div class="card" style="padding: 0; overflow: hidden"><div style="{{b.tile}}"></div><div style="padding: 12px 14px"><div style="font-weight: 800; font-size: 14px">{{b.t}}</div><div class="sub" style="font-size: 12px; margin-top: 2px">{{b.m}}</div></div></div></sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_rates}}" hint-placeholder-val="{{ false }}">
+  <section class="card hl" style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap"><div style="flex: 1 1 320px"><b>You are underpriced on Reels.</b><div class="sub" style="margin-top: 4px">Creators with your audience size, engagement and reliability earn 12% more per Reel on mavn. Zain suggests raising your floor from EGP 4,500 to 5,000.</div></div><button class="btn sm" onClick="{{raise}}">{{raiseLabel}}</button></section>
+  <section class="card scroll-x" style="margin-top: 16px">
+    <table class="t" style="min-width: 640px"><thead><tr><th>Format</th><th>Your floor</th><th>Similar creators</th><th>Your recent deals</th><th>Suggestion</th></tr></thead>
+      <tbody><sc-for list="{{rates}}" as="r" hint-placeholder-count="4"><tr><td><b>{{r.f}}</b></td><td>{{r.you}}</td><td>{{r.peers}}</td><td>{{r.deals}}</td><td><span class="{{r.cls}}">{{r.sug}}</span></td></tr></sc-for></tbody>
+    </table>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_aud}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px">
+    <section class="card"><h2 class="h2">Where they are</h2><div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px"><sc-for list="{{cities}}" as="c" hint-placeholder-count="4"><div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) 44px; gap: 10px; align-items: center; font-size: 14px"><span>{{c.n}}</span><div class="bar" style="height: 8px"><div style="{{c.w}}"></div></div><b style="text-align: right">{{c.p}}</b></div></sc-for></div></section>
+    <section class="card"><h2 class="h2">Who they are</h2><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px"><span class="chip">25 to 34 · 52%</span><span class="chip">18 to 24 · 27%</span><span class="chip">Women · 64%</span><span class="chip">Home brewers</span><span class="chip">Food lovers</span><span class="chip">Remote workers</span></div><div class="inset" style="padding: 14px; margin-top: 14px"><div class="num" style="font-size: 26px">97%</div><div class="sub">real-audience score · checked weekly for bots</div></div></section>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_news}}" hint-placeholder-val="{{ false }}">
+  <div class="stagger" style="display: flex; flex-direction: column; gap: 12px">
+    <sc-for list="{{news}}" as="n" hint-placeholder-count="4"><article class="card"><div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><span class="{{n.cls}}">{{n.kind}}</span><b>{{n.title}}</b><span class="mono" style="color: #8f877b; margin-left: auto">{{n.date}}</span></div><div class="sub" style="margin-top: 8px; font-size: 14px">{{n.body}}</div><div class="inset" style="padding: 10px 12px; margin-top: 10px; font-size: 13px"><b style="color: #ffd88a">For you:</b> {{n.you}}</div></article></sc-for>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'stats', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'mgr';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['rate|price|underpriced', 'Creators with your audience and 98% on-time record earn about EGP 5,050 per Reel. Your last two Reel deals closed at 6,000 and 6,500, so raising your floor to 5,000 is safe.'], ['grow|follow', 'TikTok is growing fastest (+6.4k this month). Your taste tests and suhoor content travel furthest; post one non-sponsored Reel a week as a trial Reel to reach new people.'], ['', 'This month: +9.5k followers, 5.8% engagement on Instagram and 7.2% on TikTok. You are underpriced on Reels by about 12%.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["stats", "Stats"], ["rates", "Your rates"], ["aud", "Audience"], ["news", "Trends and ideas"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Am I charging enough?', 'How do I grow on TikTok?', 'What is trending for me?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const ART = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"};
+    const plats = [['Instagram · @mariam.brews', '86.2k', '+3.1k', '5.8%', '41k'], ['TikTok · @mariambrews', '41.0k', '+6.4k', '7.2%', '64k'], ['YouTube', 'Not connected', '', '—', '—']].map(([name, f, g, e, v]) => ({ name, f, g: g || 'connect to see', e, v }));
+    const best = [['pour', 'Taste test for Nile Roast', '640k views · 815 orders for the brand'], ['suhoor', 'Suhoor setup', '280k views · 9.1% saves'], ['latte', 'V60 in 60 seconds', '210k views'], ['gold', 'Unboxing, gift box', '120k views']].map(([a, t, m]) => ({ t, m, tile: 'height:130px;background:' + ART[a] }));
+    const rates = [['Reel / TikTok', 'EGP 4,500', 'EGP 5,050', 'EGP 6,000 to 6,500', 'Raise to 5,000', 'chip warn'], ['Story set (3)', 'EGP 1,800', 'EGP 1,750', 'EGP 1,800', 'Keep', 'chip ok'], ['UGC video', 'EGP 3,200', 'EGP 3,400', 'EGP 3,600', 'Raise to 3,400', 'chip warn'], ['Photo set (10)', 'EGP 2,000', 'EGP 1,900', 'EGP 2,100', 'Keep', 'chip ok']].map(([f, you, peers, deals, sug, cls]) => ({ f, you, peers, deals, sug, cls }));
+    const cities = [['Cairo', 58], ['Alexandria', 14], ['Riyadh', 9], ['Dubai', 6]].map(([n, p]) => ({ n, p: p + '%', w: 'width:' + (p / 58 * 100) + '%' }));
+    const news = [['Algorithm', 'chip bad', 'TikTok rewards search-matched captions', 'Dec 9', 'Captions that match what people search now beat hashtags.', 'Studio writes your captions with search keywords; reach on your last 3 posts is up 14%.'], ['Trend', 'chip ok', 'Suhoor setups are taking off', 'This week', 'Up 3× in Egypt; brands placed in the scene get 2× saves.', '2 open briefs ask for this. Zain pitched you to both.'], ['Feature', 'chip ai', 'Instagram trial Reels', 'Dec 2', 'Reels can go to non-followers first.', 'Good for growing: try it on your next non-sponsored Reel.'], ['Money', 'chip warn', 'Brands book Ramadan early', 'This month', 'Ramadan creator budgets were 40% committed by mid-January last year.', 'Your calendar has 6 free days in February; Zain is filling them now.']].map(([kind, cls, title, date, body, you]) => ({ kind, cls, title, date, body, you }));
+    const out = { plats, best, rates, cities, news, raise: () => this.setState({ rz: true }), raiseLabel: S.rz ? 'Floor raised to EGP 5,000' : 'Raise my floor' };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

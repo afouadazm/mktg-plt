@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reputation</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.5 5.2 5.6.8-4.1 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4.1-3.9 5.6-.8z"/></svg></span><span style="font-size: 17px; font-weight: 800">Reputation</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">12 · Reputation</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Reputation</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Reviews, mentions and the wider conversation about you and your competitors, with a clear plan when something goes wrong.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/fe44eece75564c45250ca8703321a242" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Community agent <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>1 alert open · 2 replies need you</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Community</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">4.7</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Rating</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">86%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Positive</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">27%</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Share of talk</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask about reputation, e.g. “What’s happening in Alexandria?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Community agent is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/fe44eece75564c45250ca8703321a242" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{alertOpen}}" hint-placeholder-val="{{ true }}">
+  <section class="card" style="border-color: rgba(255,138,138,.5); margin-bottom: 18px">
+    <div style="display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap">
+      <span class="chip bad">Alert · level 2</span>
+      <div style="flex: 1; min-width: 280px"><b style="font-size: 16px">“Late delivery” mentions are up 3× in Alexandria</b><div class="sub" style="margin-top: 4px">14 comments and 5 reviews since Saturday. Cause: Bosta delays (deliveries now 71 hours there, from 38). Not a product issue.</div>
+        <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 10px; font-size: 13px"><div class="inset" style="padding: 8px 12px">Lifecycle: WhatsApp the 46 customers with open Alexandria orders: honest heads-up and a free bag next box</div><div class="inset" style="padding: 8px 12px">Operations: ask Bosta for a fix date; pause Alexandria ads until deliveries are back under 48 hours</div><div class="inset" style="padding: 8px 12px">Community: reply to all 19 publicly with the same honest message</div></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px"><button class="btn" onClick="{{runPlay}}">{{playLabel}}</button><button class="ghost sm" onClick="{{dismiss}}">Dismiss</button></div>
+    </div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_overview}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px"><div class="inset"><div class="num" style="font-size: 26px">4.7</div><div class="sub">Average rating, all sources</div></div><div class="inset"><div class="num" style="font-size: 26px; color: #7ee8c1">86%</div><div class="sub">Positive mentions, 30 days</div></div><div class="inset"><div class="num" style="font-size: 26px">27%</div><div class="sub">Share of conversation in your category</div></div><div class="inset"><div class="num" style="font-size: 26px">42 min</div><div class="sub">Average time to reply</div></div></div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 18px">
+    <section class="card"><h2 class="h2">Ratings by source</h2><div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px; font-size: 13px"><sc-for list="{{srcs}}" as="s" hint-placeholder-count="4"><div style="display: grid; grid-template-columns: 150px 60px minmax(0, 1fr) 90px; gap: 10px; align-items: center"><span>{{s.n}}</span><b>{{s.r}}</b><div class="bar"><div style="{{s.w}}"></div></div><span class="sub" style="text-align: end">{{s.c}}</span></div></sc-for></div></section>
+    <section class="card"><h2 class="h2">What people talk about</h2><div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px; font-size: 13px"><sc-for list="{{topics}}" as="t" hint-placeholder-count="6"><div style="display: flex; justify-content: space-between; gap: 10px; align-items: center"><span>{{t.n}}</span><span class="{{t.cls}}" style="font-size: 11px">{{t.v}}</span></div></sc-for></div></section>
+  </div>
+  <section class="card" style="margin-top: 18px"><h2 class="h2">Share of conversation</h2><div class="sub" style="margin-top: 4px">Posts, comments and reviews naming each brand, last 30 days</div>
+    <div style="display: flex; height: 16px; border-radius: 999px; overflow: hidden; margin-top: 14px"><span style="width: 38%; background: rgba(255,244,230,.3)"></span><span style="width: 27%; background: #ff6b3d"></span><span style="width: 21%; background: rgba(255,244,230,.18)"></span><span style="width: 14%; background: rgba(255,244,230,.1)"></span></div>
+    <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; font-size: 12px"><span>Brew Brothers 38% <span class="sub">· mostly about price</span></span><b>Nile Roast 27% <span class="sub">· mostly about taste</span></b><span>Tribe Coffee 21%</span><span>Kahwa Lab 14%</span></div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_reviews}}" hint-placeholder-val="{{ false }}">
+  <section class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">Reviews waiting</h2><span class="sub">Replies drafted in your voice. Anything with a refund or a complaint waits for you.</span></div>
+    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px"><sc-for list="{{revs}}" as="r" hint-placeholder-count="4"><div class="inset"><div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap"><span><b>{{r.who}}</b> <span class="sub">· {{r.src}} · {{r.when}}</span></span><span style="color: #ffc857">{{r.stars}}</span></div><div style="font-size: 14px; margin-top: 6px" dir="auto">{{r.text}}</div><div style="margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(126,232,193,.07); border: 1px solid rgba(126,232,193,.2); font-size: 13px" dir="auto"><span class="mono" style="font-size: 10px; color: #7ee8c1; text-transform: none">Draft reply</span><div style="margin-top: 4px">{{r.reply}}</div></div><div style="display: flex; gap: 8px; margin-top: 10px; align-items: center"><button class="{{r.cls}}" onClick="{{r.ok}}">{{r.btn}}</button><sc-if value="{{r.money}}" hint-placeholder-val="{{ false }}"><span class="chip warn" style="font-size: 10px">Includes a refund</span></sc-if></div></div></sc-for></div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_listen}}" hint-placeholder-val="{{ false }}">
+  <section class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">Mentions</h2><div class="seg"><sc-for list="{{mf}}" as="f" hint-placeholder-count="4"><button class="{{f.cls}}" onClick="{{f.pick}}">{{f.l}}</button></sc-for></div></div>
+    <div class="sub" style="margin-top: 4px">Public posts, comments, forums and news. Private messages are in Schedule → Inbox.</div>
+    <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><sc-for list="{{ments}}" as="m" hint-placeholder-count="5"><div class="inset" style="display: flex; gap: 12px; align-items: flex-start"><span class="dot" style="{{m.dot}}"></span><div style="flex: 1; min-width: 0"><div style="font-size: 13px" dir="auto">{{m.t}}</div><div class="sub" style="font-size: 11px; margin-top: 3px">{{m.src}} · {{m.reach}}</div></div><span class="chip" style="font-size: 10px">{{m.act}}</span></div></sc-for></div>
+  </section>
+</sc-if>
+
+<sc-if value="{{tab_playbook}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; align-items: start"><sc-for list="{{levels}}" as="l" hint-placeholder-count="3"><section class="card" style="{{l.st}}"><span class="{{l.cls}}">{{l.n}}</span><h3 class="h3" style="margin-top: 10px">{{l.when}}</h3><div style="display: flex; flex-direction: column; gap: 6px; margin-top: 10px; font-size: 13px"><sc-for list="{{l.do}}" as="d" hint-placeholder-count="3"><div class="inset" style="padding: 8px 12px">{{d.t}}</div></sc-for></div><div class="sub" style="font-size: 12px; margin-top: 10px">{{l.who}}</div></section></sc-for></div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'overview', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'com';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['alex|deliver|late|bosta', 'Negative mentions about delivery are up 3× in Alexandria since Saturday. It’s Bosta: 71 hours there instead of 38. The plan: tell the 46 affected customers first, pause Alexandria ads until it’s fixed, and reply publicly with one honest message. It needs your OK.'], ['brew|compet|reddit', 'Brew Brothers has more mentions (38%), but mostly about price. Yours are mostly about taste. On the Reddit thread I drafted a reply from the brand account: roast dates, no attack on them.'], ['', 'Average rating 4.7 across 4 sources, 86% positive. One level-2 alert is open (Alexandria delivery). Two review replies include refunds and wait for you.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["overview", "Overview"], ["reviews", "Reviews"], ["listen", "Mentions"], ["playbook", "If things go wrong"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['What’s happening in Alexandria?', 'How do we compare to Brew Brothers?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const played = !!S.played;
+    const srcs = [['Your store', 4.8, '612 reviews'], ['Google Maps', 4.6, '214 reviews'], ['Facebook', 4.7, '96 reviews'], ['Instagram and TikTok', 4.5, 'from comments']].map(([n, r, c]) => ({ n, r: String(r), c, w: 'width:' + (r / 5 * 100) + '%' }));
+    const topics = [['Taste and freshness', '61% · positive', 'chip ok'], ['Packaging and gifts', '14% · positive', 'chip ok'], ['Price', '9% · mixed', 'chip warn'], ['Delivery speed', '8% · negative this week', 'chip bad'], ['Customer service', '5% · positive', 'chip ok'], ['Grind options', '3% · questions', 'chip']].map(([n, v, cls]) => ({ n, v, cls }));
+    const rd = S.rd || {};
+    const revs = [['Sara M.', 'Google Maps', '2h', '★★☆☆☆', 'Ordered 5 days ago, still not here in Alexandria. Coffee is great but this is frustrating.', 'Sara, you’re right and we’re sorry. Our delivery partner is running late in Alexandria this week. Your order is on its way tomorrow, and we’re adding a free bag to your next box. Message us on WhatsApp if anything else is off.', 1], ['Ahmed K.', 'Your store', '6h', '★★★☆☆', 'Good beans but the grind was too fine for my French press.', 'Thanks Ahmed! You can pick “coarse” for French press in your box settings, and we’ll send a replacement bag ground right, on us.', 1], ['Laila H.', 'Facebook', '1d', '★★★★★', 'أحلى بن جربته في مصر، الريحة لما تفتح الكيس حاجة تانية', 'شكراً يا ليلى! مبسوطين إنه عجبك ☕ استني خلطة رمضان، هتنزل أول فبراير.', 0], ['Omar T.', 'Google Maps', '2d', '★★★★★', 'Gift box arrived on time with a handwritten card. My father loved it.', 'That made our week, Omar. Thank you, and Ramadan gift boxes are back on Feb 1.', 0]]
+      .map(([who, src, when, stars, text, reply, money], i) => ({ who, src, when, stars, text, reply, money: !!money, cls: rd[i] ? 'chip ok' : money ? 'btn sm' : 'ghost sm', btn: rd[i] ? 'Posted ✓' : money ? 'Approve reply and refund' : 'Post reply', ok: () => this.setState({ rd: { ...rd, [i]: 1 } }) }));
+    const mfv = S.mf || 'all';
+    const M = [['neg', 'Anyone else waiting forever for Nile Roast delivery in Alex? 🙄', 'Facebook group · Alexandria Foodies', '12k members', 'Reply drafted', '#ff8a8a'], ['pos', 'Mariam’s taste test convinced me. Ordered Nile Roast, the smell is unreal', 'TikTok comment', '1.2k likes', 'Liked', '#7ee8c1'], ['q', 'Is Nile Roast worth it vs Brew Brothers? Brew Brothers is cheaper now', 'Reddit · r/Egypt', '84 comments', 'Brand reply drafted', '#ffc857'], ['pos', 'أحسن هدية جت لي في رمضان اللي فات كانت علبة نايل روست', 'X (Twitter)', '340 views', 'Saved for ads (asked permission)', '#7ee8c1'], ['news', 'Cairo’s new wave of home coffee roasters', 'Food blog', 'Mentions you and 3 others', 'Sent thanks + samples', '#6cc7ff']];
+    const mf = [['all', 'All'], ['neg', 'Negative'], ['q', 'Questions'], ['pos', 'Positive']].map(([k, l]) => ({ l, cls: mfv === k ? 'on' : '', pick: () => this.setState({ mf: k }) }));
+    const ments = M.filter(m => mfv === 'all' || m[0] === mfv).map(([k, t, src, reach, act, c]) => ({ t, src, reach, act, dot: 'margin-top:6px;background:' + c }));
+    const LV = [['Level 1 · Normal', 'chip ok', 'A single bad review or comment', [['Reply within 1 hour, in your voice'], ['Fix the cause if it’s ours'], ['No approval needed unless money is involved']], 'Community agent handles it', ''], ['Level 2 · Spike', 'chip warn', '3× more negative mentions on one topic', [['Alert you on WhatsApp'], ['Proactive message to affected customers'], ['Pause ads that could make it worse']], 'Community, Lifecycle, Operations · you approve the plan', 'border-color:rgba(255,200,87,.45)'], ['Level 3 · Crisis', 'chip bad', 'Safety, health, legal or viral issue', [['All posting and ads paused automatically'], ['Sana drafts one public statement for you'], ['Nothing is said publicly without your approval']], 'You decide · Sana coordinates', 'border-color:rgba(255,138,138,.45)']]
+      .map(([n, cls, when, d, who, st]) => ({ n, cls, when, do: d.map(([t]) => ({ t })), who, st }));
+    const out = { alertOpen: !S.dis, runPlay: () => this.setState({ played: true }), playLabel: played ? 'Running · you’ll get updates' : 'Approve the plan', dismiss: () => this.setState({ dis: true }), srcs, topics, revs, mf, ments, levels: LV };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

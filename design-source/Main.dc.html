@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>mavn home</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+.bob{animation:bob 3.2s ease-in-out infinite;transform-box:fill-box}
+.flow{animation:flow 2.4s linear infinite}
+.spin-e{transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.float{animation:floatp 9s ease-in-out infinite}
+@keyframes floatp{0%{transform:translateY(0);opacity:0}20%{opacity:.8}100%{transform:translateY(-80px);opacity:0}}
+.isle{animation:isle 9s ease-in-out infinite}
+@keyframes isle{50%{transform:translateY(-8px)}}
+
+.hs{position:absolute;width:13%;aspect-ratio:1;transform:translate(-50%,-50%) translateZ(60px);z-index:5}
+.isle-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 82%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 82%,transparent 100%);pointer-events:none;user-select:none}
+.fig{position:absolute;height:8.7%;transform:translate(-50%,-100%) translateZ(24px);pointer-events:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45));animation:figb 3.4s ease-in-out infinite;z-index:3;transition:filter .2s}
+@keyframes figb{0%,100%{transform:translate(-50%,-100%) translateZ(24px)}50%{transform:translate(-50%,calc(-100% - 5px)) translateZ(24px)}}
+.nm{position:absolute;transform:translateX(-50%) translateZ(24px);display:flex;align-items:center;gap:5px;white-space:nowrap;font:800 10px Manrope,sans-serif;color:#f6f1e9;padding:2px 8px;border-radius:999px;background:rgba(14,11,9,.78);border:1px solid rgba(255,236,214,.14);z-index:4;pointer-events:none}
+.sana-orb{position:absolute;left:50%;top:42.93%;width:15%;aspect-ratio:1;transform:translate(-50%,-50%) translateZ(50px);border:0;padding:0;cursor:pointer;background:transparent;z-index:4;border-radius:50%}
+.sana-orb img{width:100%;height:100%;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(circle,#000 52%,transparent 71%);mask-image:radial-gradient(circle,#000 52%,transparent 71%);animation:sanaf 5s ease-in-out infinite;display:block}
+@keyframes sanaf{50%{transform:translateY(-8px) scale(1.03)}}
+.sana-orb:hover img{filter:brightness(1.15)}
+.isle:has(.hs-str:hover) .fig-str{filter:drop-shadow(0 0 14px #ff9b6b) brightness(1.08)}.isle:has(.hs-str:hover) .nm-str{border-color:#ff9b6b}.isle:has(.hs-ops:hover) .fig-ops{filter:drop-shadow(0 0 14px #c9c2b5) brightness(1.08)}.isle:has(.hs-ops:hover) .nm-ops{border-color:#c9c2b5}.isle:has(.hs-tal:hover) .fig-tal{filter:drop-shadow(0 0 14px #ffc857) brightness(1.08)}.isle:has(.hs-tal:hover) .nm-tal{border-color:#ffc857}.isle:has(.hs-cnt:hover) .fig-cnt{filter:drop-shadow(0 0 14px #ff7a9c) brightness(1.08)}.isle:has(.hs-cnt:hover) .nm-cnt{border-color:#ff7a9c}.isle:has(.hs-sch:hover) .fig-sch{filter:drop-shadow(0 0 14px #6cc7ff) brightness(1.08)}.isle:has(.hs-sch:hover) .nm-sch{border-color:#6cc7ff}.isle:has(.hs-com:hover) .fig-com{filter:drop-shadow(0 0 14px #b9a6ff) brightness(1.08)}.isle:has(.hs-com:hover) .nm-com{border-color:#b9a6ff}.isle:has(.hs-med:hover) .fig-med{filter:drop-shadow(0 0 14px #7ee8c1) brightness(1.08)}.isle:has(.hs-med:hover) .nm-med{border-color:#7ee8c1}.isle:has(.hs-ana:hover) .fig-ana{filter:drop-shadow(0 0 14px #d7f06a) brightness(1.08)}.isle:has(.hs-ana:hover) .nm-ana{border-color:#d7f06a}.isle:has(.hs-deal:hover) .fig-deal{filter:drop-shadow(0 0 14px #ffd9a0) brightness(1.08)}.isle:has(.hs-deal:hover) .nm-deal{border-color:#ffd9a0}
+.hs-btn{position:absolute;inset:0;border:0;background:transparent;cursor:pointer;border-radius:50%}
+.hs-btn:hover{background:radial-gradient(circle,rgba(255,107,61,.14),rgba(255,107,61,0) 65%)}
+.hs .tip{position:absolute;left:50%;width:300px;padding:16px;border-radius:18px;transform:translateX(-50%) translateY(6px);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;background:rgba(22,18,15,.97);border:1px solid rgba(255,236,214,.16);box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:20}
+.hs:hover{z-index:30;transform:translate(-50%,-50%) translateZ(90px)}.hs:hover .tip{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.wsb{position:relative;width:44px;height:44px;border-radius:12px;border:0;background:transparent;color:#d9d1c5;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.wsb:hover{background:rgba(255,244,230,.08);color:#fff}
+.wsb i{position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:#ff6b3d;box-shadow:0 0 0 2px #14100d}
+.wst{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;font-weight:700;padding:5px 10px;border-radius:8px;background:#f6f1e9;color:#140b06;opacity:0;pointer-events:none;transition:opacity .15s}
+.wsb:hover .wst{opacity:1}
+.nsep{width:1px;align-self:stretch;margin:8px 4px;background:rgba(255,236,214,.14)}
+@media (min-width: 761px){.wsb{width:38px}.nsep{margin:8px 2px}.mkt-t b{white-space:nowrap}}
+@media (min-width: 761px) and (max-width: 1640px){.mkt small,.mkt-av{display:none!important}.mkt{padding:6px 12px!important}}
+.tok{display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:999px;border:1px solid rgba(255,236,214,.14);background:rgba(255,244,230,.04);color:#f6f1e9;cursor:pointer;font:800 12px Manrope,sans-serif;white-space:nowrap}
+.tok .rg{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.tok .rg span{width:20px;height:20px;border-radius:50%;background:#17120f}
+.tok small{display:block;font-size:10px;color:#b3aa9c;font-weight:700}
+.core{position:absolute;left:50%;top:44.5%;width:13%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;border-radius:50%;cursor:pointer;background:transparent;z-index:4}
+.core span{position:absolute;inset:0;border-radius:50%}
+.c1{background:radial-gradient(circle at 34% 28%,#fff6ec 0%,#ffc7a6 14%,#ff6b3d 44%,#9a3412 76%,#2a0e04 100%);box-shadow:0 0 80px rgba(255,107,61,.55),0 0 30px rgba(255,200,87,.25);animation:breathe 5s ease-in-out infinite}
+.c2{background:conic-gradient(from 0deg,rgba(255,200,87,0),rgba(255,200,87,.5),rgba(108,199,255,.35),rgba(255,107,61,0));mix-blend-mode:screen;filter:blur(10px);animation:spin 8s linear infinite}
+.c3{border:1px solid rgba(255,200,87,.5);animation:ping 2.6s ease-out infinite}
+@keyframes breathe{50%{transform:scale(1.04)}}
+.cam{perspective:1600px;overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;border-radius:24px}
+.cam.grabbing{cursor:grabbing}
+.stage{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:50% 55%;will-change:transform}
+.isle{position:absolute;inset:0;transform-style:preserve-3d}
+.isle-fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:visible}
+.sana-lbl{position:absolute;left:50%;top:50.33%;transform:translateX(-50%) translateZ(30px);text-align:center;z-index:4;pointer-events:none}
+.bub{position:absolute;white-space:nowrap;font:800 10px Manrope,sans-serif;color:#1a0b04;background:#f6f1e9;padding:4px 9px;border-radius:10px 10px 10px 3px;border:2px solid;opacity:0;pointer-events:none;z-index:6;animation:bub 30s infinite;transform:translate(-50%,-100%) translateZ(40px)}
+@keyframes bub{0%{opacity:0;transform:translate(-50%,-70%) translateZ(40px) scale(.85)}1.5%{opacity:1;transform:translate(-50%,-100%) translateZ(40px) scale(1)}9%{opacity:1;transform:translate(-50%,-100%) translateZ(40px) scale(1)}11%{opacity:0;transform:translate(-50%,-115%) translateZ(40px) scale(.95)}100%{opacity:0}}
+.cam-ctl{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px;z-index:10}
+.cam-ctl button{width:38px;height:38px;border-radius:11px;border:1px solid rgba(255,236,214,.14);background:rgba(20,16,13,.82);color:#f6f1e9;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .15s}
+.cam-ctl button:hover{background:rgba(255,107,61,.25)}
+.team-strip{gap:8px;overflow-x:auto;width:100%;padding:6px 2px 10px;scrollbar-width:none}
+.team-strip::-webkit-scrollbar{display:none}
+.tchip{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px;width:68px;padding:8px 4px;border-radius:14px;border:1px solid rgba(255,236,214,.1);background:rgba(255,244,230,.04);color:#f6f1e9;font:700 11px Manrope,sans-serif;cursor:pointer}
+.tchip img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+@media (max-width: 760px){
+  .hdr{grid-template-columns:1fr auto!important;padding:12px 14px!important;row-gap:10px!important}
+  .hcenter{grid-column:1 / -1;grid-row:2;flex-direction:column;align-items:stretch!important;gap:8px!important}
+  .hnav{overflow-x:auto;justify-content:space-between;scrollbar-width:none}
+  .mkt{width:100%}
+  .nsep{margin:8px 2px}
+  .tok small{display:none}
+  .mkt-ic{margin-left:auto}
+  .hnav::-webkit-scrollbar{display:none}
+  .wst{display:none}
+  .brandbtn .bt{display:none}
+  .pop{right:12px!important;left:12px!important;width:auto!important}
+  .main-row{padding:0 12px!important;gap:14px!important}
+  .feed{order:2;flex:1 1 100%!important}
+  .isle-sec{order:1;flex:1 1 100%!important}
+  .cam{border-radius:18px}
+  .nm,.bub{display:none}
+  .hs .tip{display:none}
+  .cam-ctl{right:8px;bottom:8px;gap:4px;flex-direction:row}
+  .ct-turn{display:none!important}
+  .cam-ctl button{width:32px;height:32px}
+  .stats{flex-wrap:nowrap!important;overflow-x:auto;margin:14px 12px 16px!important}
+  .stats>div{flex:0 0 auto!important;min-width:140px}
+  .chat-top{flex-wrap:wrap;padding:12px 14px!important}
+  .chat-switch{order:3;flex:1 1 100%;flex-wrap:nowrap!important;overflow-x:auto;justify-content:flex-start!important;scrollbar-width:none}
+  .chat-switch::-webkit-scrollbar{display:none}
+  .chat-body{padding:6px 14px 16px!important}
+  .chat-foot{padding:10px 12px 14px!important}
+  .chat-av{display:none!important}
+  .umsg{max-width:88%!important}
+}
+
+.mkt-wrap{border-radius:16px;background:conic-gradient(from var(--ang),rgba(255,200,87,.25) 0deg,rgba(255,200,87,.25) 200deg,#ffc857 270deg,#ff7a9c 310deg,#6cc7ff 340deg,rgba(255,200,87,.25) 360deg)}
+.mkt{display:flex;align-items:center;gap:10px;padding:6px 12px 6px 8px;border:0;cursor:pointer;color:#f6f1e9;text-align:left;border-radius:14.5px!important;background:linear-gradient(135deg,#2a1f0f,#17120f 70%)!important;font-family:Manrope,sans-serif;transition:filter .2s}
+.mkt:hover{filter:brightness(1.2)}
+.mkt-av{display:flex}
+.mkt-av i{width:28px;height:28px;border-radius:50%;margin-left:-9px;border:2px solid #17120f;display:flex;align-items:center;justify-content:center;font:800 9px Manrope,sans-serif;font-style:normal;color:#1a0b04}
+.mkt-av i:first-child{margin-left:0}
+.mkt-t b{display:block;font-size:13px;font-weight:800;color:#ffd88a}
+.mkt-t small{display:flex;align-items:center;gap:5px;font-size:11px;color:#b3aa9c;margin-top:1px}
+.mkt-ic{color:#ffc857;display:flex}
+@media (max-width: 1320px){.brandbtn .bt{display:none}.brandbtn{padding:6px!important}.tok small{display:none}}
+
+.ctl{display:flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;border:1px solid rgba(255,236,214,.14);background:rgba(255,244,230,.04);color:#f6f1e9;font:700 12px Manrope,sans-serif;cursor:pointer;white-space:nowrap}
+.ctl:hover{background:rgba(255,244,230,.08)}
+.ctl.on{border-color:rgba(255,107,61,.5);background:rgba(255,107,61,.1)}
+.pop2{position:absolute;bottom:calc(100% + 8px);left:0;z-index:20;width:min(420px,88vw);border-radius:18px;background:#1b1511;border:1px solid rgba(255,236,214,.16);box-shadow:0 24px 60px rgba(0,0,0,.55);padding:14px;animation:rise .25s both;text-align:left}
+.opt{display:flex;gap:10px;align-items:center;width:100%;padding:9px 11px;border-radius:12px;cursor:pointer;color:#f6f1e9;font-family:Manrope,sans-serif;border:1px solid rgba(255,236,214,.08);background:rgba(255,244,230,.02);text-align:left}
+.opt.on{border-color:rgba(255,107,61,.5);background:rgba(255,107,61,.1)}
+.stbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.stbar .seg button{font-size:12px;padding:6px 10px}
+.tlx{position:relative;border-radius:12px;overflow:hidden}
+.tlx .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.tlx .play span{width:38px;height:38px;border-radius:50%;background:rgba(14,11,9,.6);display:flex;align-items:center;justify-content:center}
+@media (max-width:760px){.stbar .est{display:none}.pop2{position:fixed;left:12px;right:12px;bottom:150px;width:auto}}
+
+.outc{border-radius:16px;border:1px solid rgba(255,236,214,.14);background:#16110e;overflow:hidden;max-width:640px}
+.outc-h{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;background:transparent;color:#f6f1e9;cursor:pointer;text-align:left;font-family:Manrope,sans-serif}
+.outc-h:hover{background:rgba(255,244,230,.03)}
+.outc-h::after{content:"";width:8px;height:8px;border-right:2px solid #b3aa9c;border-bottom:2px solid #b3aa9c;transform:rotate(45deg);margin:0 4px 4px 0;flex:none}
+.outc-ic{flex:none;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(255,107,61,.12);color:#ff9b6b;font-weight:800}
+.outc-b{border-top:1px solid rgba(255,236,214,.08);padding:12px 14px;animation:rise .35s cubic-bezier(.2,.8,.2,1) both}
+.fi{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.msg{animation:rise .45s cubic-bezier(.2,.8,.2,1) both}
+</style>
+</helmet>
+<div style="position: relative; min-height: 100vh; overflow: hidden; display: flex; flex-direction: column">
+<div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div>
+
+<header class="hdr" style="position: relative; z-index: 8; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 18px 28px">
+  <div style="display: flex; align-items: center; gap: 10px"><span class="mini-orb" style="width: 26px; height: 26px"></span><span class="display" style="font-size: 26px; font-weight: 800">mavn</span></div>
+  <div class="hcenter" style="display: flex; align-items: center; gap: 12px">
+  <nav aria-label="Workspaces" class="glass hnav" style="display: flex; gap: 2px; padding: 5px; border-radius: 16px"><button class="wsb" onClick="{{ws_Context}}" aria-label="Business context"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><i></i><span class="wst">Plan · Business context</span></button><button class="wsb" onClick="{{ws_Intel}}" aria-label="Market intelligence"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l6-4"/><path d="M12 3v2M21 12h-2M12 21v-2M3 12h2"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg><i></i><span class="wst">Plan · Market intelligence</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_Schedule}}" aria-label="Schedule"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3"/></svg><i></i><span class="wst">Run · Schedule</span></button><button class="wsb" onClick="{{ws_Media}}" aria-label="Media buying"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4a1 1 0 0 0 1 1h3l7 4V5L8 9H5a1 1 0 0 0-1 1z"/><path d="M18.5 9a4 4 0 0 1 0 6"/></svg><i></i><span class="wst">Run · Media buying</span></button><button class="wsb" onClick="{{ws_Lifecycle}}" aria-label="Customers and retention"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3v4.2h-4.2M5.5 21v-4.2h4.2"/></svg><i></i><span class="wst">Run · Customers and retention</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_Pages}}" aria-label="Landing pages"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18M6 6.3h.01M8.5 6.3h.01M7 12h6M7 15.5h10"/></svg><span class="wst">Web · Landing pages</span></button><button class="wsb" onClick="{{ws_Search}}" aria-label="Search and AI visibility"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M8.5 11h5M11 8.5v5"/></svg><span class="wst">Web · Search and AI visibility</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_Performance}}" aria-label="Performance"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg><span class="wst">Measure · Performance</span></button><button class="wsb" onClick="{{ws_Reputation}}" aria-label="Reputation"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.5 5.2 5.6.8-4.1 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4.1-3.9 5.6-.8z"/></svg><i></i><span class="wst">Measure · Reputation</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_Pipeline}}" aria-label="Pipeline and payments"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="13" rx="1.5"/></svg><i></i><span class="wst">Money · Pipeline and payments</span></button><button class="wsb" onClick="{{ws_Finance}}" aria-label="Marketing P&L"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 15l3-3 2.5 2L17 9.5"/><path d="M14.5 9.5H17V12"/></svg><i></i><span class="wst">Money · Marketing P&L</span></button><span class="nsep"></span><button class="wsb" onClick="{{ws_Setup}}" aria-label="Setup"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span class="wst">Settings · Setup</span></button></nav>
+  <div class="gl mkt-wrap"><button class="gl-in mkt" onClick="{{ws_Creators}}" aria-label="Open the creator marketplace">
+    <span class="mkt-av" aria-hidden="true"><i style="background: linear-gradient(135deg,#ffc857,#ff7a9c)">MA</i><i style="background: linear-gradient(135deg,#6cc7ff,#7ee8c1)">NS</i><i style="background: linear-gradient(135deg,#ff9b6b,#b9a6ff)">LH</i></span>
+    <span class="mkt-t"><b>Creator marketplace</b><small><span class="dot pulse" style="background: #7ee8c1; width: 6px; height: 6px"></span>Find creators · 23 pitches in</small></span>
+    <span class="mkt-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.5 7.5 16.8l.9-5L4.8 8.3l5-.7z"/><path d="M5 21h14"/></svg></span>
+  </button></div>
+  </div>
+  <div style="display: flex; align-items: center; justify-content: flex-end; gap: 10px">
+    <button class="glass brandbtn" onClick="{{openTeam}}" style="display: flex; gap: 10px; align-items: center; padding: 6px 14px 6px 6px; border-radius: 14px; cursor: pointer; color: #f6f1e9; text-align: left"><span style="width: 32px; height: 32px; border-radius: 10px; background: linear-gradient(135deg,#6b3a1c,#c98a4b); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 12px">NR</span><span class="bt"><span style="display: block; font-weight: 800; font-size: 13px">Nile Roast Coffee</span><span style="display: block; font-size: 11px; color: #b3aa9c">11 agents · Growth plan</span></span></button>
+    <button class="tok" onClick="{{openUsage}}" aria-label="Plan and usage: 62% of tokens used"><span class="rg" style="background: conic-gradient(#7ee8c1 223deg, rgba(255,244,230,.1) 0)"><span></span></span><span>62%<small>tokens</small></span></button>
+    <button class="icb" onClick="{{toggleNotif}}" aria-label="Notifications" style="position: relative"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg><span style="position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: #ff6b3d; color: #1a0b04; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center">{{needCount}}</span></button>
+    <button onClick="{{toggleProf}}" aria-label="Profile and settings" style="width: 42px; height: 42px; border-radius: 12px; border: 0; cursor: pointer; color: #1a0b04; font-weight: 800; font-size: 14px; background: #f6f1e9">KA</button>
+  </div>
+  <sc-if value="{{profOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="glass fi pop" style="position: absolute; right: 28px; top: 70px; width: 270px; border-radius: 18px; padding: 12px; background: rgba(22,18,15,.97)">
+      <div style="padding: 6px 8px 12px; border-bottom: 1px solid rgba(255,236,214,.08)"><div style="font-weight: 800">Karim Adel</div><div class="sub">Owner · Growth plan</div></div>
+      <div style="display: flex; flex-direction: column; padding-top: 6px; font-size: 14px; font-weight: 700">
+        <button class="lnk" onClick="{{ws_Context}}" style="padding: 10px 8px">Brand profile</button>
+        <button class="lnk" onClick="{{openTeam}}" style="padding: 10px 8px">Agents and routines</button>
+        <button class="lnk" onClick="{{openUsage}}" style="padding: 10px 8px">Plan and usage</button>
+        <button class="lnk" onClick="{{ws_Setup}}" style="padding: 10px 8px">Settings and team</button>
+        <a href="Onboarding.dc.html" style="padding: 10px 8px">Redo setup with Sana</a>
+        <a href="MainAr.dc.html" style="padding: 10px 8px">العربية · Arabic</a>
+        <a href="Agency.dc.html" style="padding: 10px 8px; color: #b3aa9c">Switch to agency view</a>
+        <a href="CreatorHome.dc.html" style="padding: 10px 8px; color: #b3aa9c">Switch to creator view</a>
+        <a href="Admin.dc.html" style="padding: 10px 8px; margin-top: 6px; border-top: 1px solid rgba(255,236,214,.08); color: #ffd88a">Control system (admin)</a>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{notifOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="glass fi pop" style="position: absolute; right: 80px; top: 70px; width: 380px; border-radius: 18px; padding: 16px; background: rgba(22,18,15,.97)">
+      <div style="display: flex; justify-content: space-between; align-items: center"><b>Needs your OK</b><span class="chip ai">Sorted by Sana</span></div>
+      <div class="stagger" style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px">
+        <sc-for list="{{approvals}}" as="ap" hint-placeholder-count="3">
+          <div class="inset" style="display: flex; gap: 12px; align-items: center"><div style="flex: 1; min-width: 0"><div style="font-size: 13px; font-weight: 800">{{ap.title}}</div><div class="sub" style="font-size: 12px">{{ap.sub}}</div></div>
+            <sc-if value="{{ap.open}}" hint-placeholder-val="{{ true }}"><button class="btn sm" onClick="{{ap.approve}}">Approve</button></sc-if><sc-if value="{{ap.done}}" hint-placeholder-val="{{ false }}"><span class="chip ok">Done</span></sc-if></div>
+        </sc-for>
+      </div>
+    </div>
+  </sc-if>
+</header>
+
+<main class="main-row" style="position: relative; z-index: 2; flex: 1; display: flex; gap: 20px; padding: 0 28px; align-items: flex-start; flex-wrap: wrap">
+
+<aside aria-label="Activity feed" class="feed" style="flex: 0 0 340px; max-width: 100%; position: relative; z-index: 6">
+  <button onClick="{{toggleFeed}}" class="glass" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 16px; cursor: pointer; color: #f6f1e9; font: 800 15px Manrope,sans-serif">
+    <span class="dot pulse" style="background: #7ee8c1"></span>Activity feed<span class="chip warn" style="margin-left: auto; padding: 3px 10px">{{needCount}} need you</span><span style="color: #b3aa9c; font-size: 13px">{{feedArrow}}</span>
+  </button>
+  <sc-if value="{{feedOpen}}" hint-placeholder-val="{{ true }}">
+    <div class="glass fi" style="margin-top: 8px; border-radius: 18px; padding: 16px; max-height: calc(100vh - 240px); overflow-y: auto">
+      <div style="display: flex; justify-content: space-between; align-items: center"><span class="mono" style="color: #b3aa9c">Team at work</span><span class="mono" style="color: #7ee8c1">● Live</span></div>
+      <div class="stagger" style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px">
+        <sc-for list="{{team}}" as="a" hint-placeholder-count="5">
+          <button onClick="{{a.open}}" class="lnk" style="display: flex; gap: 10px; align-items: center; width: 100%">
+            <span style="{{a.av}}"><img src="{{a.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover"></span>
+            <span style="flex: 1; min-width: 0"><span style="display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis"><b>{{a.name}}</b> <span style="color: #b3aa9c">· {{a.task}}</span></span><span style="display: block; font-size: 11px; color: #8f877b; margin-top: 2px">{{a.sub}}</span><span class="bar" style="display: block; height: 3px; margin-top: 6px"><span style="{{a.bar}}"></span></span></span>
+            <span class="dot" style="{{a.dot}}"></span>
+          </button>
+        </sc-for>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 18px"><span class="mono" style="color: #b3aa9c">Feed</span><div class="seg"><sc-for list="{{filters}}" as="f" hint-placeholder-count="3"><button class="{{f.cls}}" onClick="{{f.pick}}" style="padding: 5px 10px; font-size: 12px">{{f.label}}</button></sc-for></div></div>
+      <div class="stagger" style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px">
+        <sc-for list="{{feed}}" as="x" hint-placeholder-count="4">
+          <div style="{{x.box}}">
+            <div style="font-size: 14px; font-weight: 800; line-height: 1.35">{{x.title}}</div>
+            <div style="font-size: 12px; color: #d4ccc0; line-height: 1.5; margin-top: 4px">{{x.body}}</div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 8px"><span class="mono" style="color: #8f877b; font-size: 10px">{{x.meta}}</span><sc-if value="{{x.hasAct}}" hint-placeholder-val="{{ true }}"><button class="lnk" onClick="{{x.go}}" style="font-size: 12px; font-weight: 800; color: #ff9b6b">{{x.act}} →</button></sc-if></div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </sc-if>
+</aside>
+  <section aria-label="Your agent team" class="isle-sec" style="flex: 1 1 640px; min-width: 0; display: flex; flex-direction: column; align-items: center">
+    <div class="cam" ref="{{camRef}}" style="position: relative; width: 100%; max-width: min(1100px, 74vh * 1.285); aspect-ratio: 2200 / 1711">
+      <div class="stage" ref="{{stageRef}}">
+        <div class="isle">
+          <img class="isle-img" src="/_blob/4158d07a786042c78b8ac10287a5baa7" alt="Your agents' island: ten agents in nine districts around Sana" draggable="false">
+<svg class="isle-fx" viewBox="0 0 100 77.77" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="gw" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation=".45"/></filter></defs><ellipse cx="50" cy="37.80" rx="4" ry="2.2" fill="none" stroke="#ff9b6b" stroke-width=".25"><animate attributeName="rx" values="4;15" dur="3s" begin="0s" repeatCount="indefinite"/><animate attributeName="ry" values="2.2;8.2" dur="3s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="0s" repeatCount="indefinite"/></ellipse><ellipse cx="50" cy="37.80" rx="4" ry="2.2" fill="none" stroke="#ff9b6b" stroke-width=".25"><animate attributeName="rx" values="4;15" dur="3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="ry" values="2.2;8.2" dur="3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="1.5s" repeatCount="indefinite"/></ellipse><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L55.15,25.02" dur="2.4s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/></circle><circle r=".5" fill="#ff9b6b" filter="url(#gw)"><animateMotion path="M55.15,25.02 L50,37.80" dur="2.8s" begin="1.30s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="1.30s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L44.85,25.02" dur="2.4s" begin="0.53s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="0.53s" repeatCount="indefinite"/></circle><circle r=".5" fill="#5b8cff" filter="url(#gw)"><animateMotion path="M44.85,25.02 L50,37.80" dur="2.8s" begin="1.83s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="1.83s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L63.79,28.14" dur="2.4s" begin="1.06s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="1.06s" repeatCount="indefinite"/></circle><circle r=".5" fill="#c9c2b5" filter="url(#gw)"><animateMotion path="M63.79,28.14 L50,37.80" dur="2.8s" begin="2.36s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="2.36s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L75.15,37.36" dur="2.4s" begin="1.59s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="1.59s" repeatCount="indefinite"/></circle><circle r=".5" fill="#ffc857" filter="url(#gw)"><animateMotion path="M75.15,37.36 L50,37.80" dur="2.8s" begin="2.89s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="2.89s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L77.42,49.62" dur="2.4s" begin="2.12s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="2.12s" repeatCount="indefinite"/></circle><circle r=".5" fill="#ff7a9c" filter="url(#gw)"><animateMotion path="M77.42,49.62 L50,37.80" dur="2.8s" begin="3.42s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="3.42s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L68.94,54.35" dur="2.4s" begin="2.65s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="2.65s" repeatCount="indefinite"/></circle><circle r=".5" fill="#6cc7ff" filter="url(#gw)"><animateMotion path="M68.94,54.35 L50,37.80" dur="2.8s" begin="3.95s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="3.95s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L46.21,52.66" dur="2.4s" begin="3.18s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="3.18s" repeatCount="indefinite"/></circle><circle r=".5" fill="#b9a6ff" filter="url(#gw)"><animateMotion path="M46.21,52.66 L50,37.80" dur="2.8s" begin="4.48s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="4.48s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L31.52,47.25" dur="2.4s" begin="3.71s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="3.71s" repeatCount="indefinite"/></circle><circle r=".5" fill="#7ee8c1" filter="url(#gw)"><animateMotion path="M31.52,47.25 L50,37.80" dur="2.8s" begin="5.01s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="5.01s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L24.85,35.00" dur="2.4s" begin="0.24s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="0.24s" repeatCount="indefinite"/></circle><circle r=".5" fill="#d7f06a" filter="url(#gw)"><animateMotion path="M24.85,35.00 L50,37.80" dur="2.8s" begin="1.54s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="1.54s" repeatCount="indefinite"/></circle><circle r=".55" fill="#ffb894" filter="url(#gw)"><animateMotion path="M50,37.80 L35.76,28.32" dur="2.4s" begin="0.77s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.4s" begin="0.77s" repeatCount="indefinite"/></circle><circle r=".5" fill="#ffd9a0" filter="url(#gw)"><animateMotion path="M35.76,28.32 L50,37.80" dur="2.8s" begin="2.07s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="2.8s" begin="2.07s" repeatCount="indefinite"/></circle><circle cx="50" cy="1.01" r="1.1" fill="#ffb27a" filter="url(#gw)"><animate attributeName="opacity" values=".15;1;.15" dur="1.6s" repeatCount="indefinite"/><animate attributeName="r" values=".7;1.5;.7" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="63.7" cy="36.32" r="1" fill="none" stroke="#6cc7ff" stroke-width=".22"><animate attributeName="r" values="1;5.5" dur="2.4s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" begin="0s" repeatCount="indefinite"/></circle><circle cx="63.7" cy="36.32" r="1" fill="none" stroke="#6cc7ff" stroke-width=".22"><animate attributeName="r" values="1;5.5" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="63.7" cy="36.32" r="1" fill="none" stroke="#6cc7ff" stroke-width=".22"><animate attributeName="r" values="1;5.5" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="40.62" cy="51.33" r=".28" fill="#d6c9ff"><animate attributeName="cy" values="51.33;47.93" dur="1.8s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="40.98" cy="51.33" r=".28" fill="#d6c9ff"><animate attributeName="cy" values="51.33;47.93" dur="1.8s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="41.33" cy="51.33" r=".28" fill="#d6c9ff"><animate attributeName="cy" values="51.33;47.93" dur="1.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="41.67" cy="51.33" r=".28" fill="#d6c9ff"><animate attributeName="cy" values="51.33;47.93" dur="1.8s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="42.02" cy="51.33" r=".28" fill="#d6c9ff"><animate attributeName="cy" values="51.33;47.93" dur="1.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="42.38" cy="51.33" r=".28" fill="#d6c9ff"><animate attributeName="cy" values="51.33;47.93" dur="1.8s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="1.5s" repeatCount="indefinite"/></circle><g transform="translate(82.2,28.77)"><path d="M0,-1.8 L.4,-.4 1.8,0 .4,.4 0,1.8 -.4,.4 -1.8,0 -.4,-.4Z" fill="#ffe29a" filter="url(#gw)"><animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values=".4;1.2;.4" dur="2.2s" repeatCount="indefinite"/></path></g><circle cx="34.0" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="4.0s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="4.0s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="37.4" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="4.8s" begin="0.55s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="4.8s" begin="0.55s" repeatCount="indefinite"/></circle><circle cx="40.8" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="5.6s" begin="1.10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="5.6s" begin="1.10s" repeatCount="indefinite"/></circle><circle cx="44.2" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="6.4s" begin="1.65s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="6.4s" begin="1.65s" repeatCount="indefinite"/></circle><circle cx="47.6" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="4.0s" begin="2.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="4.0s" begin="2.20s" repeatCount="indefinite"/></circle><circle cx="51.0" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="4.8s" begin="2.75s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="4.8s" begin="2.75s" repeatCount="indefinite"/></circle><circle cx="54.4" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="5.6s" begin="3.30s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="5.6s" begin="3.30s" repeatCount="indefinite"/></circle><circle cx="57.8" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="6.4s" begin="3.85s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="6.4s" begin="3.85s" repeatCount="indefinite"/></circle><circle cx="61.2" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="4.0s" begin="4.40s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="4.0s" begin="4.40s" repeatCount="indefinite"/></circle><circle cx="64.6" cy="68.44" r=".3" fill="#ff8a4c"><animate attributeName="cy" values="68.44;56.44" dur="4.8s" begin="4.95s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0" dur="4.8s" begin="4.95s" repeatCount="indefinite"/></circle></svg>
+          <button class="sana-orb" onClick="{{openSana}}" aria-label="Talk to Sana, your AI CMO"><img src="/_blob/f2d0c413db1c75eac316d2496d40aa97" alt="" draggable="false"></button>
+          <div class="sana-lbl"><div class="display" style="font-size: 18px; font-weight: 800; text-shadow: 0 2px 10px #000">Sana</div><div class="mono" style="color: #ffb894; font-size: 10px; text-shadow: 0 2px 8px #000">AI CMO · tap to talk</div></div>
+<img class="fig fig-str" src="/_blob/ee56e992f428299028d67ed5f430680a" alt="" style="left: 55.15%; top: 33.37%; animation-delay: -0.00s">
+<div class="nm nm-str" style="left: 55.15%; top: 33.769999999999996%; transform: translateX(-12%) translateZ(24px)"><span class="dot" style="background: #ff9b6b; width: 6px; height: 6px"></span>Strategist</div>
+<div class="bub bub-str" style="left: 55.15%; top: 21.87%; animation-delay: 18s; border-color: #ff9b6b">Drafting February plan</div>
+<div class="hs hs-str" style="left: 55.38%; top: 28.68%; width: 8%">
+  <button class="hs-btn" onClick="{{agent_str}}" aria-label="Open Strategist"></button>
+  <div class="tip" style="top: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/bb3043a1cae465820421b5167f1e08d4" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #ff9b6b"><b style="font-size: 16px">Strategist</b></div><span class="chip ok" style="padding: 3px 9px">Ready</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Strategy HQ</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Positioning, audience, market and the monthly plan.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Waiting: approve the January plan</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_str}}">Talk</button><button class="ghost sm" onClick="{{open_str}}">Open workspace</button><button class="ghost sm" onClick="{{agent_str}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-brd" src="/_blob/a61b0bdcbceb7b03ff1dbd5666fdc5d5" alt="" style="left: 44.85%; top: 33.37%; animation-delay: -3.33s">
+<div class="nm nm-brd" style="left: 44.85%; top: 33.769999999999996%; transform: translateX(-88%) translateZ(24px)"><span class="dot" style="background: #5b8cff; width: 6px; height: 6px"></span>Brand designer</div>
+<div class="bub bub-brd" style="left: 44.85%; top: 21.87%; animation-delay: 6s; border-color: #5b8cff">Brand check: 98% fit</div>
+<div class="hs hs-brd" style="left: 44.85%; top: 28.68%; width: 8%">
+  <button class="hs-btn" onClick="{{agent_brd}}" aria-label="Open Brand designer"></button>
+  <div class="tip" style="top: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/a9744d0b291d9483060fccf317a0342c" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #5b8cff"><b style="font-size: 16px">Brand designer</b></div><span class="chip ok" style="padding: 3px 9px">Kit v3 · 86%</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Strategy HQ</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Brand kit, templates, assets and brand checks on every draft.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Ramadan kit variation in progress</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_brd}}">Talk</button><button class="ghost sm" onClick="{{open_brd}}">Open workspace</button><button class="ghost sm" onClick="{{agent_brd}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-ops" src="/_blob/8e5e0a4c80c9b425060f147cd306ee4b" alt="" style="left: 63.79%; top: 37.39%; animation-delay: -0.74s">
+<div class="nm nm-ops" style="left: 63.79%; top: 37.79%"><span class="dot" style="background: #c9c2b5; width: 6px; height: 6px"></span>Operations</div>
+<div class="bub bub-ops" style="left: 63.79%; top: 25.89%; animation-delay: 27s; border-color: #c9c2b5">All 11 tools healthy</div>
+<div class="hs hs-ops" style="left: 66.82%; top: 31.59%">
+  <button class="hs-btn" onClick="{{agent_ops}}" aria-label="Open Operations"></button>
+  <div class="tip" style="top: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/5668c5f208e69030d86b06d4975d12df" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #c9c2b5"><b style="font-size: 16px">Operations</b></div><span class="chip ok" style="padding: 3px 9px">Healthy</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Control room</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Channels, tools, guardrails and workflows.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Suggestion: send COD results to ad platforms</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_ops}}">Talk</button><button class="ghost sm" onClick="{{open_ops}}">Open workspace</button><button class="ghost sm" onClick="{{agent_ops}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-tal" src="/_blob/cd7ebbcde16fadfa68628cd9938f97ca" alt="" style="left: 75.15%; top: 49.24%; animation-delay: -1.11s">
+<div class="nm nm-tal" style="left: 75.15%; top: 49.64%"><span class="dot" style="background: #ffc857; width: 6px; height: 6px"></span>Talent agent</div>
+<div class="bub bub-tal" style="left: 75.15%; top: 37.74%; animation-delay: 0s; border-color: #ffc857">Negotiating with 5 agents</div>
+<div class="hs hs-tal" style="left: 78.48%; top: 43.60%">
+  <button class="hs-btn" onClick="{{agent_tal}}" aria-label="Open Talent agent"></button>
+  <div class="tip" style="top: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/bb86aa013ee9d82a52669221dd3bcd6f" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #ffc857"><b style="font-size: 16px">Talent agent</b></div><span class="chip ok" style="padding: 3px 9px">Negotiating</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Creator district</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Finds and books creators through agent-to-agent deals.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Waiting: confirm Mariam Adel, EGP 6,500</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_tal}}">Talk</button><button class="ghost sm" onClick="{{open_tal}}">Open workspace</button><button class="ghost sm" onClick="{{agent_tal}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-cnt" src="/_blob/c17875713b2e664bd375fec838179332" alt="" style="left: 77.42%; top: 65.0%; animation-delay: -1.48s">
+<div class="nm nm-cnt" style="left: 77.42%; top: 65.4%"><span class="dot" style="background: #ff7a9c; width: 6px; height: 6px"></span>Content studio</div>
+<div class="bub bub-cnt" style="left: 77.42%; top: 53.50%; animation-delay: 24s; border-color: #ff7a9c">3 teasers generated</div>
+<div class="hs hs-cnt" style="left: 77.42%; top: 58.76%">
+  <button class="hs-btn" onClick="{{agent_cnt}}" aria-label="Open Content studio"></button>
+  <div class="tip" style="bottom: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/a77dbd651bae06da44bc7d1deefd7e09" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #ff7a9c"><b style="font-size: 16px">Content studio</b></div><span class="chip ok" style="padding: 3px 9px">Generating</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Content studio</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">AI posts, ads, scripts and presenter videos.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">3 Ramadan teasers ready to review</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_cnt}}">Talk</button><button class="ghost sm" onClick="{{open_cnt}}">Open workspace</button><button class="ghost sm" onClick="{{agent_cnt}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-sch" src="/_blob/559b1e4eb93834c42e80065234100012" alt="" style="left: 68.94%; top: 71.09%; animation-delay: -1.85s">
+<div class="nm nm-sch" style="left: 68.94%; top: 71.49000000000001%"><span class="dot" style="background: #6cc7ff; width: 6px; height: 6px"></span>Scheduler</div>
+<div class="bub bub-sch" style="left: 68.94%; top: 59.59%; animation-delay: 15s; border-color: #6cc7ff">Posting at 8 pm</div>
+<div class="hs hs-sch" style="left: 66.10%; top: 63.66%">
+  <button class="hs-btn" onClick="{{agent_sch}}" aria-label="Open Scheduler"></button>
+  <div class="tip" style="bottom: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/501ed4a596adadf76c12f8db21f37bd3" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #6cc7ff"><b style="font-size: 16px">Scheduler</b></div><span class="chip ok" style="padding: 3px 9px">Publishing</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Broadcast tower</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">One calendar for posts, creator content and ads.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Waiting: 2 posts to approve</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_sch}}">Talk</button><button class="ghost sm" onClick="{{open_sch}}">Open workspace</button><button class="ghost sm" onClick="{{agent_sch}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-com" src="/_blob/163a5e9dba2621d261e1c07efc9b284b" alt="" style="left: 46.21%; top: 68.91%; animation-delay: -2.22s">
+<div class="nm nm-com" style="left: 46.21%; top: 69.31%"><span class="dot" style="background: #b9a6ff; width: 6px; height: 6px"></span>Community</div>
+<div class="bub bub-com" style="left: 46.21%; top: 57.41%; animation-delay: 9s; border-color: #b9a6ff">14 replies drafted</div>
+<div class="hs hs-com" style="left: 43.87%; top: 66.47%">
+  <button class="hs-btn" onClick="{{agent_com}}" aria-label="Open Community"></button>
+  <div class="tip" style="bottom: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/fe44eece75564c45250ca8703321a242" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #b9a6ff"><b style="font-size: 16px">Community</b></div><span class="chip ok" style="padding: 3px 9px">Replying</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Community plaza</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Comments, DMs and reviews in your voice.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">14 replies drafted · 1 sales lead</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_com}}">Talk</button><button class="ghost sm" onClick="{{open_com}}">Open workspace</button><button class="ghost sm" onClick="{{agent_com}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-med" src="/_blob/c42656b7b5760c003b574a503c092111" alt="" style="left: 31.52%; top: 61.96%; animation-delay: -2.59s">
+<div class="nm nm-med" style="left: 31.52%; top: 62.36%"><span class="dot" style="background: #7ee8c1; width: 6px; height: 6px"></span>Media buyer</div>
+<div class="bub bub-med" style="left: 31.52%; top: 50.46%; animation-delay: 3s; border-color: #7ee8c1">Scaled Spark Ad +20%</div>
+<div class="hs hs-med" style="left: 28.19%; top: 56.64%">
+  <button class="hs-btn" onClick="{{agent_med}}" aria-label="Open Media buyer"></button>
+  <div class="tip" style="bottom: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/92a0a4427925619316cb3efda1afa5f5" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #7ee8c1"><b style="font-size: 16px">Media buyer</b></div><span class="chip ok" style="padding: 3px 9px">Co-pilot</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Ad exchange</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Plans, launches and optimizes paid media.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Waiting: EGP 15k budget shift</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_med}}">Talk</button><button class="ghost sm" onClick="{{open_med}}">Open workspace</button><button class="ghost sm" onClick="{{agent_med}}">Profile</button></div>
+  </div>
+</div>
+<img class="fig fig-ana" src="/_blob/794bf0bef48aba0714f11475d898de84" alt="" style="left: 24.85%; top: 46.2%; animation-delay: -2.96s">
+<div class="nm nm-ana" style="left: 24.85%; top: 46.6%"><span class="dot" style="background: #d7f06a; width: 6px; height: 6px"></span>Analyst</div>
+<div class="bub bub-ana" style="left: 24.85%; top: 34.70%; animation-delay: 12s; border-color: #d7f06a">Spotted a new trend</div>
+<div class="hs hs-ana" style="left: 21.82%; top: 42.08%">
+  <button class="hs-btn" onClick="{{agent_ana}}" aria-label="Open Analyst"></button>
+  <div class="tip" style="top: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/e05ef1d7be45b20f8416e7d8f06b6a37" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #d7f06a"><b style="font-size: 16px">Analyst</b></div><span class="chip ok" style="padding: 3px 9px">Watching</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Observatory</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Your results, plus market intel: trends, competitors and algorithm changes.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">New: Brew Brothers cut prices 20%</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_ana}}">Talk</button><button class="ghost sm" onClick="{{open_ana}}">Open workspace</button><button class="ghost sm" onClick="{{agent_ana}}">Profile</button></div><button class="lnk" onClick="{{ws_Intel}}" style="margin-top: 10px; font-size: 12px; font-weight: 800; color: #d7f06a">Open Market intelligence →</button>
+  </div>
+</div>
+<img class="fig fig-deal" src="/_blob/7d5012ed138faa6585bcc6ffca1ab9b2" alt="" style="left: 35.76%; top: 37.61%; animation-delay: -0.37s">
+<div class="nm nm-deal" style="left: 35.76%; top: 38.01%"><span class="dot" style="background: #ffd9a0; width: 6px; height: 6px"></span>Deal desk</div>
+<div class="bub bub-deal" style="left: 35.76%; top: 26.11%; animation-delay: 21s; border-color: #ffd9a0">EGP 18.6k in escrow</div>
+<div class="hs hs-deal" style="left: 33.19%; top: 31.70%">
+  <button class="hs-btn" onClick="{{agent_deal}}" aria-label="Open Deal desk"></button>
+  <div class="tip" style="top: calc(100% + 4px)">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: flex; align-items: center; gap: 10px"><img src="/_blob/b84dfebb12fce01f2eefcc0e48d4a1f4" alt="" style="width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1px solid #ffd9a0"><b style="font-size: 16px">Deal desk</b></div><span class="chip ok" style="padding: 3px 9px">Holding EGP 18.6k</span></div>
+    <div class="mono" style="color: #8f877b; margin-top: 8px">Deal vault</div>
+    <div style="font-size: 13px; line-height: 1.5; color: #d9d1c5; margin-top: 8px">Contracts, escrow, invoices and licenses.</div>
+    <div style="font-size: 12px; font-weight: 700; color: #ffd88a; margin-top: 8px">Waiting: release EGP 6,500 to Mariam</div>
+    <div style="display: flex; gap: 8px; margin-top: 12px"><button class="btn sm" onClick="{{talk_deal}}">Talk</button><button class="ghost sm" onClick="{{open_deal}}">Open workspace</button><button class="ghost sm" onClick="{{agent_deal}}">Profile</button></div>
+  </div>
+</div>
+
+        </div>
+      </div>
+      <div class="cam-ctl" role="group" aria-label="Island view controls">
+        <button onClick="{{zoomIn}}" aria-label="Zoom in"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button onClick="{{zoomOut}}" aria-label="Zoom out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button class="ct-turn" onClick="{{turnL}}" aria-label="Turn left"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7"/><path d="M4 4v4h4"/></svg></button>
+        <button class="ct-turn" onClick="{{turnR}}" aria-label="Turn right"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></svg></button>
+        <button onClick="{{resetCam}}" aria-label="Reset view"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+    </div>
+    <div class="glass d-only" style="display: inline-flex; gap: 16px; align-items: center; padding: 8px 16px; border-radius: 999px; font-size: 12px; color: #b3aa9c; margin-top: 4px; flex-wrap: wrap; justify-content: center"><span><b style="color: #f6f1e9">Drag</b> to look around</span><span><b style="color: #f6f1e9">Scroll</b> to zoom</span><span><b style="color: #f6f1e9">Hover</b> an agent for details</span><span><b style="color: #f6f1e9">Tap Sana</b> to talk</span></div>
+    <div class="m-only team-strip" aria-label="Your agents">
+      <sc-for list="{{strip}}" as="t" hint-placeholder-count="6"><button class="tchip" onClick="{{t.open}}"><img src="{{t.img}}" alt=""><span>{{t.name}}</span></button></sc-for>
+    </div>
+  </section>
+</main>
+
+<footer class="glass stats" style="position: relative; z-index: 5; margin: 16px 28px 20px; border-radius: 18px; display: flex; flex-wrap: wrap">
+  <div style="flex: 1 1 200px; padding: 14px 20px; border-right: 1px solid rgba(255,236,214,.08)"><div class="mono" style="color: #8f877b">North-star</div><div style="display: flex; align-items: baseline; gap: 8px; margin-top: 4px"><span class="num" style="font-size: 22px">1,120</span><span class="sub">/ 2,400 orders</span></div><div class="bar" style="height: 4px; margin-top: 6px"><div style="width: 47%"></div></div></div>
+  <div style="flex: 1 1 150px; padding: 14px 20px; border-right: 1px solid rgba(255,236,214,.08)"><div class="mono" style="color: #8f877b">Revenue 7d</div><div style="margin-top: 4px"><span class="num" style="font-size: 22px">EGP 412k</span> <span style="font-size: 12px; font-weight: 800; color: #9cf0cf">+18%</span></div></div>
+  <div style="flex: 1 1 120px; padding: 14px 20px; border-right: 1px solid rgba(255,236,214,.08)"><div class="mono" style="color: #8f877b">ROAS</div><div class="num" style="font-size: 22px; margin-top: 4px">3.4</div></div>
+  <div style="flex: 1 1 150px; padding: 14px 20px; border-right: 1px solid rgba(255,236,214,.08)"><div class="mono" style="color: #8f877b">Creator deals</div><div style="margin-top: 4px"><span class="num" style="font-size: 22px">9</span> <span style="font-size: 12px; font-weight: 800; color: #ffd88a">1 needs you</span></div></div>
+  <div style="flex: 1 1 150px; padding: 14px 20px; border-right: 1px solid rgba(255,236,214,.08)"><div class="mono" style="color: #8f877b">Hours saved</div><div style="margin-top: 4px"><span class="num" style="font-size: 22px">31h</span> <span class="sub">this week</span></div></div>
+  <div style="flex: 1 1 130px; padding: 14px 20px"><div class="mono" style="color: #8f877b">Team capacity</div><div class="num" style="font-size: 22px; margin-top: 4px">64%</div></div>
+</footer>
+
+<sc-if value="{{modOpen}}" hint-placeholder-val="{{ false }}">
+  <div class="overlay" style="position: fixed; inset: 0; z-index: 50; background: rgba(8,6,5,.62); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); overflow-y: auto"><sc-if value="{{is_Context}}" hint-placeholder-val="{{ false }}"><dc-import name="Context" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Setup}}" hint-placeholder-val="{{ false }}"><dc-import name="Setup" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Creators}}" hint-placeholder-val="{{ false }}"><dc-import name="Creators" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_CreatorProfile}}" hint-placeholder-val="{{ false }}"><dc-import name="CreatorProfile" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Schedule}}" hint-placeholder-val="{{ false }}"><dc-import name="Schedule" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Media}}" hint-placeholder-val="{{ false }}"><dc-import name="Media" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Performance}}" hint-placeholder-val="{{ false }}"><dc-import name="Performance" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Intel}}" hint-placeholder-val="{{ false }}"><dc-import name="Intel" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Pipeline}}" hint-placeholder-val="{{ false }}"><dc-import name="Pipeline" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Agent}}" hint-placeholder-val="{{ false }}"><dc-import name="Agent" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_A2A}}" hint-placeholder-val="{{ false }}"><dc-import name="A2A" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Usage}}" hint-placeholder-val="{{ false }}"><dc-import name="Usage" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Lifecycle}}" hint-placeholder-val="{{ false }}"><dc-import name="Lifecycle" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Pages}}" hint-placeholder-val="{{ false }}"><dc-import name="Pages" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Search}}" hint-placeholder-val="{{ false }}"><dc-import name="Search" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Reputation}}" hint-placeholder-val="{{ false }}"><dc-import name="Reputation" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if><sc-if value="{{is_Finance}}" hint-placeholder-val="{{ false }}"><dc-import name="Finance" on-close="{{closeAll}}" on-open="{{openMod}}" on-chat="{{openChat}}" tab="{{modTab}}" agent="{{agentKey}}" side="brand" hint-size="100%,1400px"></dc-import></sc-if></div>
+</sc-if>
+
+<sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+  <section aria-label="Chat" class="overlay" style="position: fixed; inset: 0; z-index: 60; background: #0b0a09; display: flex; flex-direction: column">
+    <div class="aurora"><i></i><i></i><i></i></div>
+    <div class="chat-top" style="position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 24px">
+      <div style="display: flex; align-items: center; gap: 12px"><span style="{{ca.av}}"><img src="{{ca.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover"></span><div><div style="font-weight: 800">{{ca.name}}</div><div class="sub" style="font-size: 12px">{{ca.role}}</div></div></div>
+      <div class="chat-switch" style="display: flex; gap: 6px; flex-wrap: wrap; justify-content: center"><sc-for list="{{switcher}}" as="s" hint-placeholder-count="10"><button onClick="{{s.pick}}" style="{{s.box}}" aria-label="Talk to {{s.name}}"><img src="{{s.img}}" alt="" style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover">{{s.short}}</button></sc-for></div>
+      <button class="icb" onClick="{{closeChat}}" aria-label="Close chat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="chat-body" ref="{{chatBodyRef}}" style="position: relative; z-index: 2; flex: 1; overflow-y: auto; padding: 10px 24px 20px">
+      <div style="max-width: 820px; margin: 0 auto">
+        <div class="fi" style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: 16px 0 26px">
+          <sc-if value="{{ca.isSana}}" hint-placeholder-val="{{ true }}"><img src="/_blob/f2d0c413db1c75eac316d2496d40aa97" alt="" class="bob" style="width: 150px; height: 150px; mix-blend-mode: screen; -webkit-mask-image: radial-gradient(circle,#000 52%,transparent 71%); mask-image: radial-gradient(circle,#000 52%,transparent 71%)"></sc-if>
+          <sc-if value="{{ca.notSana}}" hint-placeholder-val="{{ false }}"><img src="{{ca.port}}" alt="" class="bob" style="width: 170px; height: 170px; object-fit: cover; -webkit-mask-image: radial-gradient(circle,#000 50%,transparent 70%); mask-image: radial-gradient(circle,#000 50%,transparent 70%)"></sc-if>
+          <h2 class="display" style="margin: 14px 0 0; font-size: 28px; font-weight: 700">{{ca.name}}</h2>
+          <p class="sub" style="max-width: 480px; margin: 6px 0 0; font-size: 14px">{{ca.desc}}</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 22px">
+          <sc-for list="{{msgs}}" as="m" hint-placeholder-count="2">
+            <sc-if value="{{m.isAgent}}" hint-placeholder-val="{{ true }}">
+              <div class="msg" style="display: flex; gap: 12px; align-items: flex-start">
+                <span style="{{ca.avSm}}"><img src="{{ca.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover"></span>
+                <div style="flex: 1; min-width: 0">
+                  <div class="mono" style="{{ca.labelStyle}}">{{ca.name}}</div>
+                  <sc-if value="{{m.hasSteps}}" hint-placeholder-val="{{ false }}"><div class="mono" style="color: #8f877b; font-size: 10px; margin-top: 6px; text-transform: none; letter-spacing: .02em"><span style="color: #7ee8c1">●</span> {{m.stepsLabel}}</div></sc-if>
+                  <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px"><sc-for list="{{m.paras}}" as="p" hint-placeholder-count="1"><p style="margin: 0; font-size: 15px; line-height: 1.65; color: #f2ebe1">{{p.t}}</p></sc-for></div>
+                  <sc-if value="{{m.hasOut}}" hint-placeholder-val="{{ false }}"><div class="outc" style="margin-top: 12px">
+                    <button class="outc-h" onClick="{{m.outToggle}}"><span class="outc-ic">{{m.outIcon}}</span><span style="flex: 1; min-width: 0"><span style="display: block; font-weight: 800; font-size: 14px">{{m.outTitle}}</span><span style="display: block; font-size: 12px; color: #b3aa9c; margin-top: 2px">{{m.outMeta}}</span></span><span class="mono" style="color: #8f877b; font-size: 10px">{{m.outHint}}</span></button>
+                    <sc-if value="{{m.outOpen}}" hint-placeholder-val="{{ false }}"><div class="outc-b">
+                      <sc-if value="{{m.hasRows}}" hint-placeholder-val="{{ true }}"><div style="display: flex; flex-direction: column; gap: 6px"><sc-for list="{{m.outRows}}" as="r" hint-placeholder-count="4"><div style="display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 12px; padding: 8px 10px; border-radius: 10px; background: rgba(255,244,230,.03); font-size: 13px"><b>{{r.a}}</b><span style="color: #d9d1c5">{{r.b}}</span></div></sc-for></div></sc-if>
+                      <sc-if value="{{m.hasTiles}}" hint-placeholder-val="{{ false }}"><div style="{{m.outGrid}}"><sc-for list="{{m.outTiles}}" as="t" hint-placeholder-count="3"><div class="tlx" style="{{t.bg}}"><sc-if value="{{t.isGen}}" hint-placeholder-val="{{ false }}"><span class="chip ai" style="position: absolute; left: 8px; top: 8px; background: rgba(14,11,9,.7); font-size: 10px; padding: 2px 8px">{{t.tag}}</span></sc-if><sc-if value="{{t.video}}" hint-placeholder-val="{{ false }}"><span class="play"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f6f1e9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></span></sc-if><div style="position: absolute; left: 8px; right: 8px; bottom: 8px; font: 800 12px/1.25 'Plus Jakarta Sans',sans-serif; text-shadow: 0 2px 8px rgba(0,0,0,.6)">{{t.cap}}</div></div></sc-for></div></sc-if>
+                      <sc-if value="{{m.isGen}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><button class="ghost sm" onClick="{{m.more}}">More like these</button><button class="ghost sm">Upscale</button><button class="ghost sm">Edit with a prompt</button><button class="ghost sm">Save to library</button><button class="btn sm" onClick="{{m.use}}">{{m.useLabel}}</button></div><div class="sub" style="font-size: 11px; margin-top: 8px">Brand fit checked · labeled as AI when published</div></sc-if>
+                      <sc-if value="{{m.notGen}}" hint-placeholder-val="{{ true }}"><div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px"><button class="ghost sm">Copy</button><button class="ghost sm">Open full screen</button><button class="ghost sm">Share</button></div></sc-if>
+                    </div></sc-if>
+                  </div></sc-if>
+                  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px"><sc-for list="{{m.actions}}" as="a" hint-placeholder-count="0"><button class="ghost sm" onClick="{{a.go}}">{{a.label}}</button></sc-for></div>
+                  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px"><sc-for list="{{m.chips}}" as="c" hint-placeholder-count="0"><button class="chip" onClick="{{c.pick}}" style="cursor: pointer; padding: 8px 13px; font-size: 13px">{{c.label}}</button></sc-for></div>
+                </div>
+              </div>
+            </sc-if>
+            <sc-if value="{{m.isUser}}" hint-placeholder-val="{{ false }}"><div class="msg umsg" style="align-self: flex-end; max-width: 70%; padding: 11px 16px; border-radius: 16px 16px 4px 16px; font-size: 15px; font-weight: 600; background: rgba(255,244,230,.08); border: 1px solid rgba(255,236,214,.1)">{{m.text}}</div></sc-if>
+          </sc-for>
+          <sc-if value="{{typing}}" hint-placeholder-val="{{ false }}"><div class="msg" style="display: flex; gap: 12px; align-items: center"><span style="{{ca.avSm}}"><img src="{{ca.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover"></span><span class="typing" style="font-size: 14px; font-weight: 700">{{typingLabel}}</span></div></sc-if>
+        </div>
+      </div>
+    </div>
+    <div class="chat-foot" style="position: relative; z-index: 2; padding: 12px 24px 18px">
+      <div style="max-width: 900px; margin: 0 auto; display: flex; gap: 14px; align-items: flex-end">
+        <span class="bob chat-av" style="{{ca.avLg}}"><img src="{{ca.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover"></span>
+        <div style="flex: 1">
+          <sc-if value="{{stOn}}" hint-placeholder-val="{{ false }}">
+            <div class="stbar">
+              <div class="seg" role="tablist" aria-label="What to make"><sc-for list="{{stTypes}}" as="t" hint-placeholder-count="5"><button class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for></div>
+              <div style="position: relative"><button class="{{stMBtn}}" onClick="{{stToggleM}}" aria-label="Choose AI model"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg> {{stModelName}} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+                <sc-if value="{{stMOpen}}" hint-placeholder-val="{{ false }}"><div class="pop2"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px"><b>Model</b><span class="sub" style="font-size: 11px">{{stTypeLabel}} models on your plan</span></div><div style="display: flex; flex-direction: column; gap: 6px; margin-top: 10px"><sc-for list="{{stMopts}}" as="o" hint-placeholder-count="3"><button class="{{o.cls}}" onClick="{{o.pick}}"><span style="flex: 1; min-width: 0"><span style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap"><b style="font-size: 13px">{{o.name}}</b><span class="sub" style="font-size: 11px">{{o.provider}}</span><span class="{{o.tagCls}}" style="padding: 1px 7px; font-size: 10px">{{o.tag}}</span></span><span style="display: block; font-size: 11px; color: #b3aa9c; margin-top: 2px">{{o.best}}</span></span><span style="text-align: right; font-size: 11px; white-space: nowrap">{{o.cost}}<span style="display: block; color: #8f877b">{{o.speed}}</span></span></button></sc-for></div><sc-if value="{{stHasLocked}}" hint-placeholder-val="{{ false }}"><button class="lnk" onClick="{{stToPlans}}" style="font-size: 12px; font-weight: 800; color: #ffd88a; margin-top: 10px">{{stLockedNote}}</button></sc-if></div></sc-if>
+              </div>
+              <div style="position: relative"><button class="{{stSBtn}}" onClick="{{stToggleS}}" aria-label="Output settings"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg> {{stSummary}}</button>
+                <sc-if value="{{stSOpen}}" hint-placeholder-val="{{ false }}"><div class="pop2" style="width: min(460px,88vw)"><b>Output settings</b>
+                  <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 12px"><sc-for list="{{stSettings}}" as="g" hint-placeholder-count="3"><div><span class="lbl">{{g.n}}</span><div class="seg" style="flex-wrap: wrap"><sc-for list="{{g.opts}}" as="o" hint-placeholder-count="3"><button class="{{o.cls}}" onClick="{{o.pick}}" style="font-size: 12px; padding: 5px 10px">{{o.label}}</button></sc-for></div></div></sc-for>
+                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div><div style="font-weight: 700; font-size: 13px">Use brand kit</div><div class="sub" style="font-size: 11px">Colors, fonts, logo rules and banned words go into every prompt</div></div><button class="tg {{stKitCls}}" onClick="{{stToggleKit}}" aria-label="Use brand kit"><span></span></button></div>
+                  </div></div></sc-if>
+              </div>
+              <span class="sub est" style="font-size: 12px; margin-left: auto">{{stEstimate}}</span>
+            </div>
+          </sc-if>
+          <div class="gl"><div class="gl-in" style="display: flex; gap: 10px; align-items: center; padding: 8px 8px 8px 14px">
+            <button class="lnk" aria-label="Attach files" style="color: #b3aa9c; display: flex"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7"/></svg></button>
+            <label class="sr" for="cin">Message</label>
+            <input id="cin" value="{{draft}}" onChange="{{onDraft}}" onKeyDown="{{onKey}}" placeholder="{{placeholder}}" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #f6f1e9; font: 600 15px Manrope,sans-serif; padding: 8px 0">
+            <button class="lnk" aria-label="Voice input" style="color: #b3aa9c; display: flex"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+            <button class="btn" onClick="{{send}}" aria-label="Send" style="width: 42px; height: 42px; padding: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1a0b04" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div></div>
+          <div style="font-size: 11px; color: #8f877b; margin-top: 8px; text-align: center">{{ca.name}} asks before anything spends money or goes public. Replies here are a scripted demo.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { open: null, modTab: '', agentKey: '', chatOpen: false, chatAgent: 'sana', threads: {}, draft: '', typing: false, typingLabel: '', feedOpen: true, ff: 'All', notifOpen: false, profOpen: false, approved: {}, outOpen: {} };
+    this.cam = { z: 1, x: 0, y: 0, rx: 0, ry: 0 };
+    this.camRef = el => this.attachCam(el);
+    this.stageRef = el => { this.stageEl = el; if (el) this.applyCam(false); };
+  }
+  componentWillUnmount() { if (this.detachCam) this.detachCam(); }
+  applyCam(anim) {
+    const el = this.stageEl; if (!el) return;
+    const c = this.cam;
+    el.style.transition = anim ? 'transform .5s cubic-bezier(.2,.8,.2,1)' : 'none';
+    el.style.transform = 'translate(' + c.x + 'px,' + c.y + 'px) scale(' + c.z + ') rotateX(' + c.rx + 'deg) rotateY(' + c.ry + 'deg)';
+    if (this.camEl) this.camEl.style.touchAction = c.z > 1.02 ? 'none' : 'pan-y';
+  }
+  clampCam() {
+    const c = this.cam, el = this.camEl;
+    c.z = Math.min(2.8, Math.max(1, c.z));
+    c.rx = Math.min(16, Math.max(-6, c.rx)); c.ry = Math.min(22, Math.max(-22, c.ry));
+    if (el) { const w = el.clientWidth, h = el.clientHeight, mx = (c.z - 1) * w / 2, my = (c.z - 1) * h / 2; c.x = Math.min(mx, Math.max(-mx, c.x)); c.y = Math.min(my, Math.max(-my, c.y)); }
+    if (c.z <= 1.001) { c.x = 0; c.y = 0; }
+  }
+  zoomAt(px, py, f, anim) {
+    const el = this.camEl; if (!el) return;
+    const r = el.getBoundingClientRect(), c = this.cam;
+    const ox = (px == null ? r.left + r.width / 2 : px) - r.left - r.width / 2, oy = (py == null ? r.top + r.height / 2 : py) - r.top - r.height / 2;
+    const nz = Math.min(2.8, Math.max(1, c.z * f)), k = nz / c.z;
+    c.x = ox - (ox - c.x) * k; c.y = oy - (oy - c.y) * k; c.z = nz;
+    this.clampCam(); this.applyCam(anim);
+  }
+  attachCam(el) {
+    if (el === this.camEl) return;
+    if (this.detachCam) this.detachCam();
+    this.camEl = el; if (!el) return;
+    const pts = new Map(); let st = null, moved = false, pinch = null;
+    const onWheel = e => { e.preventDefault(); this.zoomAt(e.clientX, e.clientY, Math.exp(-e.deltaY * 0.0016), false); };
+    const onDown = e => {
+      if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+      if (e.target.closest && e.target.closest('.cam-ctl')) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const c = this.cam;
+      if (pts.size === 1) { st = { x: e.clientX, y: e.clientY, cx: c.x, cy: c.y, rx: c.rx, ry: c.ry }; moved = false; }
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), z: c.z, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2 }; }
+    };
+    const onMove = e => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const c = this.cam;
+      if (pts.size >= 2 && pinch) {
+        const [a, b] = [...pts.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y);
+        this.zoomAt(pinch.mx, pinch.my, (pinch.z * d / pinch.d) / c.z, false); moved = true; return;
+      }
+      if (!st) return;
+      const dx = e.clientX - st.x, dy = e.clientY - st.y;
+      if (!moved && Math.hypot(dx, dy) < 6) return;
+      if (!moved && e.pointerType !== 'mouse' && c.z <= 1.02 && Math.abs(dy) > Math.abs(dx)) { st = null; return; }
+      moved = true; el.classList.add('grabbing');
+      if (c.z > 1.02) { c.x = st.cx + dx; c.y = st.cy + dy; }
+      else { c.ry = st.ry + dx * 0.09; c.rx = st.rx - dy * 0.07; }
+      this.clampCam(); this.applyCam(false);
+    };
+    const onUp = e => {
+      pts.delete(e.pointerId);
+      if (pts.size < 2) pinch = null;
+      if (pts.size === 0) { st = null; el.classList.remove('grabbing'); if (moved) { this.justDragged = true; setTimeout(() => { this.justDragged = false; }, 60); } }
+    };
+    const onClick = e => { if (this.justDragged) { e.stopPropagation(); e.preventDefault(); this.justDragged = false; } };
+    const onDbl = e => { if (e.target.closest && e.target.closest('.cam-ctl')) return; this.zoomAt(e.clientX, e.clientY, this.cam.z > 2.2 ? 1 / this.cam.z : 1.6, true); };
+    el.addEventListener('wheel', onWheel, { passive: false });
+    el.addEventListener('pointerdown', onDown);
+    window.addEventListener('pointermove', onMove);
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointercancel', onUp);
+    el.addEventListener('click', onClick, true);
+    el.addEventListener('dblclick', onDbl);
+    this.detachCam = () => {
+      el.removeEventListener('wheel', onWheel); el.removeEventListener('pointerdown', onDown);
+      window.removeEventListener('pointermove', onMove); window.removeEventListener('pointerup', onUp); window.removeEventListener('pointercancel', onUp);
+      el.removeEventListener('click', onClick, true); el.removeEventListener('dblclick', onDbl);
+      this.detachCam = null;
+    };
+    this.applyCam(false);
+  }
+  agents() { return [{"k": "sana", "name": "Sana", "role": "AI CMO · leads the team", "c": "#ff6b3d", "desc": "Turns your goals into a plan, briefs the specialists, and brings you only the decisions that need you.", "greet": "Good evening, Karim. Four things need you today. Ask me anything, or tell me what you want done and I will route it.", "chips": ["What needs me today?", "Brief me on the Ramadan launch", "Who is working on what?", "Where should my budget go?"], "replies": [["need|today", ["Checking with 4 agents"], ["Four decisions are waiting:", "1. Confirm Mariam Adel’s deal: EGP 6,500 for 2 Reels + 3 Stories (Talent agent).", "2. Approve a EGP 15k shift to creator boosts: EGP 92 to 118 per new customer vs 165 for brand statics (Media buyer).", "3. Approve the January plan (Strategist).", "4. Release EGP 6,500 once you approve Mariam’s draft (Deal desk)."], [["Review creator deal", "A2A", "approve"], ["Review budget shift", "Media", "opt"]]], ["ramadan|launch", ["Asking Talent agent for deals", "Asking Media buyer for the plan"], ["The Ramadan blend launches Feb 10. Fourteen creators matched; five are in negotiation and Nour Samir is agreed.", "The media plan ramps spend 60% from week 8 and leads with creator suhoor content. Forecast: about 2,000 Ramadan-blend orders at EGP 46 each.", "Nothing needs you yet except confirming Mariam."], [["Open Creators", "Creators", "deals"], ["Open media plan", "Media", "plan"]]], ["who|working", ["Reading the team board"], ["Talent agent is negotiating with 5 creator agents. Media buyer is pacing EGP 98k of 205k, on track. Content studio generated 3 Ramadan teasers. Community drafted 14 replies. Analyst is writing Thursday’s memo."], [["See the team", "Agent", ""]]], ["budget|spend|money", ["Asking Media buyer", "Asking Analyst for attribution"], ["Creator content is your cheapest source of new customers: EGP 92 to 118 each vs 138 for Meta Advantage+ and 410 for the discount statics I paused. Your target is EGP 217.", "I recommend moving EGP 15k this week to boosting creator posts. It is inside your monthly cap; it needs your OK only because it is above the EGP 10k single-move limit."], [["Approve in Media buying", "Media", "opt"]], {"icon": "doc", "title": "Today’s brief", "meta": "5 items · prepared by Sana", "rows": [["Needs you", "Approve Mariam’s deal (EGP 6,500) and the January plan"], ["Done overnight", "6 captions rewritten for TikTok search; 2 posts published"], ["Money", "EGP 98k spent of 205k this month · new customers at EGP 142 (target 217)"], ["Watch", "Brew Brothers cut prices 20%; we hold price"], ["Next", "Ramadan gift box launch moved to Feb 1"]]}]]}, {"k": "str", "name": "Strategist", "role": "Brand, strategy and plans", "c": "#ff9b6b", "desc": "Builds your positioning, goals and monthly plan, then runs a retro every month.", "greet": "Hi Karim. The January plan is drafted and the December retro is done. Want the short version?", "chips": ["Summarize the January plan", "Who is our best customer?", "What did December teach us?"], "replies": [["plan|january", ["Reading the plan"], ["January has 3 themes: New-year routines, Payday bundles and the Ramadan pre-launch.", "That is 18 posts, 6 creator deals and EGP 250k of media (the Media buyer’s recommendation), aimed at about 1,660 new subscribers in January."], [["Open the plan", "Context", "plan"]], {"icon": "doc", "title": "January plan", "meta": "4 weeks · 18 posts · 6 creator deals · EGP 250k media", "rows": [["Week 1", "New-year routines · 5 posts · 1 UGC creator · EGP 52k media"], ["Week 2", "New-year routines · 4 posts · 1 UGC creator · EGP 58k media"], ["Week 3", "Payday bundles · 4 posts · 1 influencer · EGP 66k media"], ["Week 4", "Ramadan pre-launch · 5 posts · 3 creators · EGP 74k media"], ["Goal", "About 1,660 new subscribers · new-customer cost under EGP 217"]]}], ["customer|persona|audience", ["Reading 4,800 customers"], ["Home-brew Hana drives 46% of revenue: 29, Heliopolis, brews before work. She responds to taste proof, not discounts."], [["See personas", "Context", "audience"]]], ["", ["Reading the retro"], ["Keep creator taste tests (EGP 41 per order). Stop static discount banners. Try WhatsApp reorder reminders on day 24."], [["Open the journey", "Context", "journey"]]]]}, {"k": "brd", "name": "Brand designer", "role": "Brand kit, templates and brand checks", "c": "#5b8cff", "desc": "Keeps your brand kit, makes on-brand templates and checks every post, ad and creator draft before you see it.", "greet": "Your brand kit is 86% complete. I am making the Ramadan variation now. Want to see what creators receive with each brief?", "chips": ["What is in the brand kit?", "What do creators receive?", "Make Ramadan templates"], "replies": [["kit|logo|color|font|brand", ["Reading kit v3"], ["Kit v3 has your primary mark, wordmark and one-color mark; 4 colors (Nile green leads, gold only for accents); Plus Jakarta Sans and Manrope; photo rules; 26 templates and 214 assets with usage rights.", "Missing: an Arabic logo lockup and approved Ramadan colors. I drafted both for your OK."], [["Open brand kit", "Context", "brand"]]], ["creator|brief|receive|pack", ["Reading the creator pack"], ["Each brief carries 6 of 7 kit sections: logos and colors, voice and approved claims, photo style, mandatory elements (logo end card, roast date, #ad), templates, and 3 winning posts as reference.", "I score every draft for brand fit before you see it. Mariam’s Reel scored 98%."], [["See the Ramadan brief", "Creators", "deals"]]], ["", ["Building templates"], ["I made 4 Ramadan story templates and 2 post layouts in your colors, with a crescent detail in gold. They are in the kit as drafts; nothing is used until you approve."], [["Open templates", "Context", "brand"]]]]}, {"k": "ops", "name": "Operations", "role": "Setup, tools and guardrails", "c": "#c9c2b5", "desc": "Keeps every channel and tool connected and sets safe limits for the other agents.", "greet": "All 9 data sources are connected and joined into one record. One fix would help: send cash-on-delivery results back to Meta and TikTok so they stop counting orders that never get paid.", "chips": ["Is anything broken?", "What are my spending limits?", "Fix the COD data"], "replies": [["broken|health", ["Checking 9 sources"], ["Nothing is broken. Bosta syncs hourly instead of live. I refreshed the TikTok login this morning and fixed a duplicate Pixel event two days ago."], [["Open Setup", "Setup", ""]]], ["limit|guardrail|spend", ["Reading guardrails"], ["Monthly cap EGP 400k across all agents. Any single move above EGP 10k needs your OK. Creator deals are capped at EGP 25k each."], [["See guardrails", "Setup", "rules"]]], ["", ["Checking Bosta and Paymob"], ["I can send each order’s final status (delivered, returned, unpaid) back to Meta and TikTok every hour. Their algorithms then learn from real buyers, which usually lowers cost per new customer."], [["Open Data and sources", "Setup", "data"]]]]}, {"k": "tal", "name": "Talent agent", "role": "Creators and A2A deals", "c": "#ffc857", "desc": "Finds creators, writes briefs, negotiates with each creator’s agent and checks their drafts.", "greet": "Mariam Adel’s agent accepted our offer for the Ramadan launch. I need one tap from you to confirm.", "chips": ["Tell me about Mariam", "Best creator mix for EGP 40k?", "Find more creators"], "replies": [["mariam", ["Reading her profile and past results"], ["Mariam Adel: 94% match, 97% real audience, 98% on time. Her taste-test Reel drove 975 orders at EGP 38 each.", "Agreed terms: 2 Reels + 3 Stories, EGP 6,500, 3-month paid rights on Meta and TikTok."], [["Open her profile", "CreatorProfile", ""], ["Watch and approve", "A2A", "approve"]]], ["mix|40k|budget", ["Ranking 142 creators"], ["Best mix for EGP 40k: Mariam and Laila for trust, Nour for ad-ready UGC, and Studio Kemet for cheap AI retargeting. Predicted cost per order EGP 36, about 1,100 orders before boosting."], [["Open marketplace", "Creators", "discover"]]], ["", ["Searching the network"], ["I found 23 new creators this week who match your brief. The top 3 are added to Discover with fit notes."], [["Open Discover", "Creators", "discover"]], {"icon": "list", "title": "Shortlist for the Ramadan brief", "meta": "5 of 142 creators · ranked by predicted cost per order", "rows": [["Mariam Adel", "94% fit · EGP 38 per order · agreed EGP 6,500"], ["Nour Samir", "91% fit · EGP 31 per order · negotiating"], ["Laila Hassan", "86% fit · EGP 41 per order · pitched"], ["Omar Lens", "88% fit · ad creative · EGP 5,200 ask"], ["Youssef Saad", "71% fit · weaker audience match"]]}]]}, {"k": "cnt", "name": "Content studio", "role": "AI content and creative", "c": "#ff7a9c", "desc": "Generates posts, ads, scripts and presenter videos in your brand voice.", "greet": "I generated 3 Ramadan teaser variants. The first scores 8.6 on predicted performance.", "chips": ["Show me the teasers", "Write 5 hooks for TikTok", "Make an ad from Nour’s video"], "replies": [["teaser|show", ["Loading variants"], ["1. “Suhoor tastes different this year.” (8.6)", "2. “Your grandmother’s coffee, roasted last Tuesday.” (8.1)", "3. “3 ways to brew it before suhoor.” (7.7)"], [], {"icon": "media", "title": "3 teaser variants", "meta": "Kling 2.1 · 9:16 · 8s · predicted scores", "tiles": [["suhoor", "Suhoor tastes different this year."], ["gold", "Your grandmother’s coffee, roasted last Tuesday."], ["latte", "3 ways to brew it before suhoor."]]}], ["hook", ["Reading your top posts"], ["“Stop drinking stale coffee.” · “We tasted 5 supermarket coffees so you don’t have to.” · “48 hours from roaster to your cup.” · “The 30-second morning upgrade.” · “What fresh coffee actually smells like.”"], []], ["", ["Cutting variants"], ["I will cut Nour’s unboxing into 3 lengths with 3 hooks each and send them to the Media buyer for testing. Nothing goes live without your OK."], []]]}, {"k": "sch", "name": "Scheduler", "role": "Calendar and publishing", "c": "#6cc7ff", "desc": "Keeps one calendar, posts at the best time and fills gaps before they happen.", "greet": "Four posts go live today. Two need your OK first.", "chips": ["What goes live today?", "Best time to post in Ramadan?"], "replies": [["today|live", ["Reading the calendar"], ["8:00 New-year ritual Reel (scheduled) · 19:00 Nour’s unboxing (approved) · 20:00 Fresh vs stale test (needs OK) · Spark Ad on Nour’s video (needs OK)."], [["Open approvals", "Schedule", "queue"]]], ["", ["Reading last year’s Ramadan data"], ["During Ramadan your audience peaks after iftar (9 to 11 pm) and around suhoor (1 to 3 am). I will shift the calendar automatically from Feb 18."], [["Open best times", "Schedule", "times"]]]]}, {"k": "com", "name": "Community", "role": "Comments, DMs and reviews", "c": "#b9a6ff", "desc": "Replies to your community in your voice and finds leads and complaints early.", "greet": "I drafted 14 replies and found a café that wants 20kg a month.", "chips": ["Show the sales lead", "Any complaints?"], "replies": [["lead|sales|caf", ["Reading DMs"], ["cafe_lantern asked if you supply cafés: 20kg a month. I drafted a reply with your café price list and a call request."], [["Open inbox", "Schedule", "inbox"]]], ["", ["Reading 142 messages"], ["One complaint: Ahmed K.’s subscription arrived late. I drafted an apology with a refund; it waits for your OK because it involves money."], [["Open inbox", "Schedule", "inbox"]]]]}, {"k": "med", "name": "Media buyer", "role": "Paid media", "c": "#7ee8c1", "desc": "Plans, launches and optimizes paid media across Meta, TikTok, Google and Snap.", "greet": "December is on pace: EGP 98k of 205k by the 15th. New customers cost EGP 142 against your EGP 217 target, so there is room to grow. One move needs your OK.", "chips": ["How much should I spend in January?", "How are we pacing?", "Plan Ramadan media"], "replies": [["why|drop|cpa|cac|cost", ["Reading 6 campaigns", "Asking Analyst for attribution"], ["New-customer CAC fell from EGP 158 in October to 142: creator ads took 20% of budget, I paused the off-brand discount statics, and morning bids now follow when Hana buys.", "Next lever: move EGP 15k more into creator boosts."], [["Open Optimize", "Media", "opt"]], {"icon": "list", "title": "What moved CAC", "meta": "October → December · new customers only", "rows": [["Creator ads", "20% of budget · EGP 92 to 118 per new customer"], ["Paused", "Static 15% off ads · EGP 410, off-brand"], ["Dayparting", "Hana 7 to 10 am · +15% bids, +6% orders"], ["Net", "EGP 158 → 142 (−10%)"]]}], ["january|budget|spend|how much", ["Reading your margins and LTV", "Running the spend curve"], ["Go to EGP 250k in January. At that level the last new customer costs about EGP 215, just under your EGP 217 target (lifetime profit ÷ 3).", "Past EGP 280k each extra customer still pays back on the first order, but growth gets expensive."], [["See the spend curve", "Media", "plan"]], {"icon": "doc", "title": "January budget", "meta": "Based on your Business context and 9 months of data", "rows": [["Recommended", "EGP 250k (December: 205k)"], ["New customers", "about 1,660"], ["Average CAC", "EGP 151"], ["Last customer", "EGP 215 vs target 217"], ["Assumes", "55% gross margin: add yours in Business context"]]}], ["pac", ["Reading spend"], ["Meta EGP 36k of 70k (on pace) · TikTok EGP 25k of 45k (slightly fast, cap trimmed 8%) · Creator boosts EGP 20k of 41k · Google EGP 13k of 29k · Snapchat KSA slow until the Saudi videos arrive."], [["Open budget and pacing", "Media", "budget"]]], ["", ["Building the plan"], ["Ramadan: ramp spend 60% from Feb 8, suhoor creator content for Hana, “arrives before iftar” gift-box ads for Omar capped at 1,100 boxes, and Google on “ramadan coffee gift”. Forecast: about 2,300 new customers at EGP 155."], [["Open the plan", "Media", "plan"]]]]}, {"k": "lcy", "name": "Lifecycle agent", "role": "Email, WhatsApp and SMS to your customers", "c": "#ff7a9c", "desc": "Welcomes new subscribers, reminds them to reorder, wins back the ones who leave, and runs referrals. Only messages people who opted in.", "greet": "Churn is 9.5% a month, and most people leave between box 1 and box 2. I drafted a day-24 WhatsApp reorder reminder that should keep about 3 more in every 100. Want to see it?", "chips": ["Why do people cancel?", "Plan the Ramadan broadcast", "How would referrals work?"], "replies": [["cancel|churn|leave|retention", ["Reading 112 cancellations", "Asking Analyst for cohorts"], ["Most cancellations come between box 1 and box 2: people run out around day 24, buy supermarket coffee and forget to reorder.", "The day-24 reminder offers one-tap “add a bag to Thursday’s box”. Forecast: +3 points month-2 retention, about EGP 22k a month. It needs your OK because it’s a new message to all subscribers."], [["Review the flow", "Lifecycle", "flows"]]], ["ramadan|broadcast|whatsapp", ["Checking consent and the calendar"], ["Feb 1 at 9:30 pm, after iftar, to Hana-type subscribers on WhatsApp: about 520 people who opted in. The rest are skipped by consent or the 2-a-week cap.", "Expected about EGP 39k. It won’t clash with the Media buyer’s launch ads: same calendar."], [["Open broadcasts", "Lifecycle", "broadcasts"]]], ["", ["Running the numbers"], ["A gift, not a discount: their first box comes with a free 250g bag, and your next bag is free. Forecast 90 to 130 new subscribers a month at about EGP 160 each, under your EGP 217 target."], [["Open referrals", "Lifecycle", "loyalty"]]]]}, {"k": "ana", "name": "Analyst", "role": "Results and market intelligence", "c": "#d7f06a", "desc": "Explains what changed in your results and why, and watches the market: trends, competitors and algorithm changes.", "greet": "Revenue is up 18% this week. Market news: Brew Brothers cut prices 20% on TikTok, and gift-box searches started 3 weeks early.", "chips": ["What are competitors doing?", "Which trends should we use?", "Why did TikTok reach drop?"], "replies": [["tiktok|reach", ["Comparing with 40 similar accounts"], ["The drop started Dec 9, the day of the feed update, and hit every account in your category. Search-style captions went live Dec 12; reach is already +9% vs last week."], [["Open platform updates", "Intel", "platforms"]]], ["compet|brew|tribe|price", ["Reading 4 competitors’ ads and prices"], ["Brew Brothers launched a 20% promo with 6 TikTok ads (est. EGP 60k a week). Don’t match it: their buyers are price-first, yours respond to freshness.", "The real threat is Tribe signing Ramadan creators; the Talent agent already locked Mariam and Nour."], [["Open competitors", "Intel", "comp"]]], ["trend", ["Ranking 38 trends by brand fit"], ["Top fit: suhoor table setups (94%), up 3× on TikTok in Egypt. Next: “rate my coffee” duets (88%) and price-per-cup math (81%). Content studio drafted 2 scripts for the first."], [["Open trends", "Intel", "trends"]]], ["", ["Running attribution"], ["Creator content returned EGP 3.9 for every EGP 1 this month vs 2.6 for studio ads. Nour Samir has the best cost per order at EGP 31."], [["Open creator ROI", "Performance", "creators"]], {"icon": "doc", "title": "Weekly growth memo", "meta": "Dec 8 to 14 · written by the Analyst", "rows": [["Revenue", "+18% week on week, mostly creator Reels"], ["CAC", "EGP 88 (target 90)"], ["Watch", "Month-2 retention −2 pts; day-24 WhatsApp reminder proposed"], ["Market", "Brew Brothers −20% promo; gift-box searches up early"], ["Next week", "Ramadan creator content goes live Feb 10"]]}]]}, {"k": "deal", "name": "Deal desk", "role": "Contracts, escrow and licensing", "c": "#ffd9a0", "desc": "Turns agreed deals into contracts, holds money in escrow and tracks usage rights.", "greet": "EGP 18,600 is in escrow across 4 deals. Mariam’s Reel passed review and is waiting for your release.", "chips": ["What is in escrow?", "Which licenses expire soon?"], "replies": [["escrow|money", ["Reading the ledger"], ["Mariam Adel EGP 6,500 (funded) · Omar Lens EGP 1,800 (funded) · Hana Studio EGP 3,100 (funded) · Nour Samir 3 hooks EGP 4,200 (signing)."], [["Open payments", "Pipeline", "pay"]]], ["", ["Checking 64 assets"], ["Mariam’s taste-test Reel rights expire in 12 days. I can renew for EGP 1,950 or pause the 2 ads that use it."], [["Open content library", "Pipeline", "lib"]]]]}]; }
+  openMod(name, tab) { if (name === 'Studio') { this.openChat(this.sd().key); return; } if (name === 'Main') { this.setState({ open: null }); return; } this.setState({ open: name, modTab: tab || '', chatOpen: false, notifOpen: false, profOpen: false }); }
+  openAgent(k) { this.setState({ open: 'Agent', agentKey: k, chatOpen: false, notifOpen: false, profOpen: false }); }
+  openChat(k) { this.setState({ chatOpen: true, chatAgent: k || 'sana', open: null, notifOpen: false, profOpen: false, draft: '' }); }
+  thread(k) { if (!this.state.threads[k] && this.isStudio(k)) return this.stSeed();
+    const t = this.state.threads[k];
+    if (t) return t;
+    const a = this.agents().find(x => x.k === k);
+    return [{ from: 'agent', paras: [a.greet], steps: [], actions: [], chips: a.chips }];
+  }
+  ask(q) { if (this.isStudio(this.state.chatAgent) && (q || '').trim()) { this.stGen(q.trim()); return; }
+    q = (q || '').trim();
+    if (!q) return;
+    const k = this.state.chatAgent;
+    const a = this.agents().find(x => x.k === k);
+    const t = q.toLowerCase();
+    const r = a.replies.find(x => x[0] && new RegExp(x[0]).test(t)) || a.replies[a.replies.length - 1];
+    const base = this.thread(k).map(m => ({ ...m, chips: [] }));
+    const withUser = [...base, { from: 'user', text: q }];
+    this.setState({ threads: { ...this.state.threads, [k]: withUser }, draft: '', typing: true, typingLabel: r[1][0] + '…' });
+    setTimeout(() => this.setState({ typing: false, threads: { ...this.state.threads, [k]: [...withUser, { from: 'agent', paras: r[2], steps: r[1], actions: r[3], out: r[4] || null, chips: [] }] } }), 1400);
+  }
+  componentDidUpdate(pp, ps) { if (this.chatEl && (ps.threads !== this.state.threads || ps.typing !== this.state.typing || ps.chatAgent !== this.state.chatAgent)) this.chatEl.scrollTop = this.chatEl.scrollHeight; }
+
+  sd() { return {"key": "cnt", "short": "Content studio", "models": [["nbp", "Nano Banana Pro", "Google", "image", 6000, "image", "Fast", "Photoreal product shots, keeps your product exact", "Starter", "Creator Pro", 1], ["img4", "Imagen 4", "Google", "image", 5000, "image", "Fast", "Lifestyle scenes and text on images", "Starter", "Creator Pro", 0], ["flux", "FLUX 1.1 Pro", "Black Forest Labs", "image", 4000, "image", "Fastest", "Stylized looks and quick drafts", "Starter", "Creator Pro", 0], ["kling", "Kling 2.1", "Kuaishou", "video", 28000, "5s clip", "Medium", "Product motion and food close-ups", "Growth", "Creator Pro", 1], ["veo3", "Veo 3", "Google", "video", 60000, "8s clip", "Slow", "Cinematic shots with native sound", "Pro", "Creator Studio", 0], ["runway", "Runway Gen-4", "Runway", "video", 35000, "5s clip", "Medium", "Consistent characters across shots", "Growth", "Creator Studio", 0], ["heygen", "HeyGen Avatar IV", "HeyGen", "avatar", 40000, "30s video", "Medium", "Talking presenter in Egyptian Arabic", "Growth", "Creator Studio", 1], ["eleven", "ElevenLabs v3", "ElevenLabs", "voice", 3000, "minute", "Fast", "Arabic and English voice-overs", "Starter", "Creator Pro", 1], ["sonnet", "Claude Sonnet 5.5", "Anthropic", "copy", 1500, "draft", "Fast", "Captions, hooks, scripts in your voice", "Starter", "Free", 1], ["haiku", "Claude Haiku 5.5", "Anthropic", "copy", 400, "draft", "Fastest", "Quick caption variations", "Starter", "Free", 0]], "plans": ["Starter", "Growth", "Pro"], "planCol": 8, "typeList": [["image", "Image"], ["video", "Video"], ["avatar", "Avatar"], ["voice", "Voice-over"], ["copy", "Copy"]], "labels": {"image": "image", "video": "video", "avatar": "avatar video", "voice": "voice-over", "copy": "caption set"}, "labelsCap": {"image": "Image", "video": "Video", "avatar": "Avatar", "voice": "Voice", "copy": "Writing"}, "arts": ["pour", "suhoor", "gold", "latte"], "types": ["image", "video", "avatar", "voice", "copy"], "greet": "Tell me what you need and I’ll make it in your brand. Pick a model and output settings below, or leave it on Auto and I’ll choose.", "starters": ["Ramadan blend product shots", "8-second teaser for TikTok", "Arabic voice-over for the ad"], "caps": {"image": ["Bag on the suhoor table", "Close-up with steam", "Pour shot, golden hour", "Flat lay with dates"], "video": ["Steam rises, bag turns", "Pour in slow motion"], "avatar": ["Presenter: “Roasted 48 hours ago”"], "voice": ["“قهوة رمضان… محمصة من يومين”"], "copy": ["Suhoor tastes different this year. Roasted 48 hours ago. #ad"]}, "done": {"image": "Done. All images passed the brand check; want variations of the one you like most?", "video": "Here are the clips. I kept the bag on screen for the first 3 seconds, like your best Reels.", "avatar": "Your presenter is ready in Egyptian Arabic. The script follows the brand voice.", "voice": "Voice-over ready. I matched the pace to a 15-second Reel.", "copy": "Here are caption options, written in your voice with the search keywords for TikTok."}, "next": {"image": ["Make a 9:16 version", "Turn the best one into a video", "Write captions for these"], "video": ["Add an Arabic voice-over", "Make a 15s cut", "Make a 1:1 version"], "avatar": ["Try an English version", "Make it 15 seconds"], "voice": ["Try a female voice", "Make it slower"], "copy": ["Shorter", "More playful", "Add Gulf Arabic"]}, "more": "More like these", "useTo": ["Schedule", ""], "useLabel": "Use in a post", "placeholders": {"image": "Describe the image, e.g. “Ramadan bag on a marble counter, morning light”", "video": "Describe the clip, e.g. “Slow pour into a glass cup, steam, 8 seconds”", "avatar": "What should the presenter say?", "voice": "Paste the script for the voice-over", "copy": "What are the captions for?"}, "ex": {"q": "Product shots of the Ramadan blend bag on a suhoor table, warm lantern light", "a": "Here are 4 shots. The bag label stays exact in all of them; the third one scored highest on your past posts’ style.", "tiles": [["suhoor", "Lantern light, bag front"], ["gold", "Close-up, steam"], ["pour", "Pour over dates"], ["latte", "Flat lay, family table"]], "model": "Nano Banana Pro", "cfg": "4:5 · High · 4 images · Brand kit", "title": "4 product shots"}}; }
+  isStudio(k) { return k === this.sd().key; }
+  stS() { return this.state.st || { type: 'image', mdl: {}, cfg: { aspect: '4:5', quality: 'High', count: 4, length: '8s', style: 'Brand kit', lang: 'Egyptian Arabic' }, kit: true, mOpen: false, sOpen: false }; }
+  stSet(o) { this.setState({ st: { ...this.stS(), ...o } }); }
+  stModel() {
+    const S = this.stS(), D = this.sd(), pool = D.models.filter(m => m[3] === S.type);
+    const sel = S.mdl[S.type] || 'auto', def = pool.find(m => m[10]) || pool[0];
+    return sel === 'auto' ? def : (pool.find(m => m[0] === sel) || def);
+  }
+  stCfgText() {
+    const S = this.stS(), c = S.cfg, t = S.type;
+    if (t === 'image') return c.aspect + ' · ' + c.quality + ' · ' + c.count + ' images · ' + c.style;
+    if (t === 'video') return c.aspect + ' · ' + c.length + ' · ' + c.quality + ' · ' + c.style;
+    if (t === 'avatar') return c.aspect + ' · ' + c.length + ' · ' + c.lang;
+    if (t === 'voice') return c.lang + ' · ' + c.length;
+    return c.lang + ' · ' + c.count + ' options';
+  }
+  stOut(type, n, title, model, cfg, tiles, tokens) {
+    const ratio = cfg.startsWith('9:16') ? '9/16' : cfg.startsWith('16:9') ? '16/9' : cfg.startsWith('1:1') ? '1/1' : (type === 'voice' || type === 'copy') ? '4/1' : '4/5';
+    const cols = type === 'image' ? Math.min(n, 4) : type === 'video' ? Math.min(n, 2) : 1;
+    return { gen: true, icon: 'media', title, meta: model + ' · ' + cfg + ' · ' + (tokens >= 1000 ? Math.round(tokens / 1000) + 'k' : tokens) + ' tokens', tiles, ratio, cols, video: type === 'video' || type === 'avatar' };
+  }
+  stSeed() {
+    const D = this.sd(), ex = D.ex;
+    return [{ from: 'agent', paras: [D.greet], steps: [], actions: [], chips: D.starters },
+      { from: 'user', text: ex.q },
+      { from: 'agent', paras: [ex.a], steps: ['Read brief and brand kit', 'Wrote 4 prompts', 'Generated with ' + ex.model, 'Brand check passed'], actions: [], out: this.stOut('image', 4, ex.title, ex.model, ex.cfg, ex.tiles, 24000), chips: D.next.image }];
+  }
+  stGen(q) {
+    const D = this.sd(), S = this.stS(), k = this.state.chatAgent, m = this.stModel(), type = S.type, c = S.cfg;
+    const n = type === 'image' ? c.count : type === 'video' ? Math.min(c.count, 2) : 1;
+    const base = this.thread(k).map(x => ({ ...x, chips: [] }));
+    const caps = D.caps[type];
+    const tiles = Array.from({ length: n }, (_, i) => [D.arts[(i + base.length) % D.arts.length], caps[i % caps.length]]);
+    const title = n + ' ' + D.labels[type] + (n > 1 && type !== 'copy' ? 's' : '');
+    const out = this.stOut(type, n, title, m[1], this.stCfgText(), tiles, Math.round(m[4] * n * (c.quality === 'Draft' ? 0.5 : c.quality === 'High' ? 1.3 : 1)));
+    const withUser = [...base, { from: 'user', text: q }];
+    this.setState({ threads: { ...this.state.threads, [k]: withUser }, draft: '', typing: true, typingLabel: 'Creating with ' + m[1] + '…', st: { ...S, mOpen: false, sOpen: false } });
+    setTimeout(() => this.setState({ typing: false, threads: { ...this.state.threads, [k]: [...withUser, { from: 'agent', paras: [D.done[type]], steps: ['Read brief and brand kit', 'Wrote ' + n + ' prompt' + (n > 1 ? 's' : ''), 'Generated with ' + m[1], 'Brand check passed'], actions: [], out, chips: D.next[type] }] } }), 1600);
+  }
+  stVals() {
+    const D = this.sd(), S = this.stS(), T = S.type, c = S.cfg, PL = D.plans, myPlan = 1, pc = D.planCol;
+    const fmtT = n => n >= 1000 ? Math.round(n / 1000) + 'k' : String(n);
+    const pool = D.models.filter(m => m[3] === T), allowed = pool.filter(m => PL.indexOf(m[pc]) <= myPlan), locked = pool.filter(m => PL.indexOf(m[pc]) > myPlan);
+    const sel = S.mdl[T] || 'auto', cur = this.stModel();
+    const setCfg = (k, v) => this.stSet({ cfg: { ...c, [k]: v } });
+    const opt = (k, list) => list.map(v => ({ label: String(v), cls: c[k] === v ? 'on' : '', pick: () => setCfg(k, v) }));
+    const G = T === 'image' ? [['Aspect ratio', 'aspect', ['1:1', '4:5', '9:16', '16:9']], ['Quality', 'quality', ['Draft', 'Standard', 'High']], ['How many', 'count', [1, 2, 3, 4]], ['Style', 'style', ['Brand kit', 'Photoreal', 'Illustrated', 'Cinematic']]]
+      : T === 'video' ? [['Aspect ratio', 'aspect', ['9:16', '1:1', '16:9']], ['Length', 'length', ['5s', '8s', '15s']], ['Quality', 'quality', ['Draft', 'Standard', 'High']], ['Style', 'style', ['Brand kit', 'Cinematic', 'Handheld UGC']]]
+      : T === 'avatar' ? [['Aspect ratio', 'aspect', ['9:16', '1:1', '16:9']], ['Length', 'length', ['15s', '30s', '60s']], ['Language', 'lang', ['Egyptian Arabic', 'Gulf Arabic', 'English']]]
+      : T === 'voice' ? [['Language', 'lang', ['Egyptian Arabic', 'Gulf Arabic', 'English']], ['Length', 'length', ['15s', '30s', '60s']]]
+      : [['Language', 'lang', ['Egyptian Arabic', 'English', 'Both']], ['How many', 'count', [1, 3, 5]]];
+    const mult = (T === 'image' ? c.count : T === 'video' ? Math.min(c.count, 2) * (c.length === '15s' ? 2 : 1) : 1) * (c.quality === 'Draft' ? 0.5 : c.quality === 'High' ? 1.3 : 1);
+    const def = pool.find(m => m[10]) || pool[0];
+    return {
+      stOn: true, placeholder: D.placeholders[T],
+      stTypes: D.typeList.filter(t => D.types.includes(t[0])).map(([k, label]) => ({ label, cls: T === k ? 'on' : '', pick: () => this.stSet({ type: k, mOpen: false, sOpen: false }) })),
+      stTypeLabel: D.labelsCap[T], stModelName: sel === 'auto' ? 'Auto · ' + cur[1] : cur[1],
+      stMBtn: 'ctl' + (S.mOpen ? ' on' : ''), stToggleM: () => this.stSet({ mOpen: !S.mOpen, sOpen: false }), stMOpen: S.mOpen,
+      stMopts: [{ id: 'auto', name: 'Auto', provider: D.short + ' picks', tag: 'Recommended', tagCls: 'chip ai', best: 'Best model for the idea and format; now ' + def[1], cost: '', speed: '' }]
+        .concat(allowed.map(m => ({ id: m[0], name: m[1], provider: m[2], tag: m[10] ? 'Default' : '', tagCls: m[10] ? 'chip' : '', best: m[7], cost: '~' + fmtT(m[4]) + ' / ' + m[5], speed: m[6] })))
+        .map(o => ({ ...o, cls: 'opt' + (sel === o.id ? ' on' : ''), pick: () => this.stSet({ mdl: { ...S.mdl, [T]: o.id }, mOpen: false }) })),
+      stHasLocked: locked.length > 0, stLockedNote: locked.length ? locked.map(m => m[1]).join(', ') + ' available on ' + locked[0][pc] + ' →' : '', stToPlans: () => this.openMod('Usage', 'plans'),
+      stSBtn: 'ctl' + (S.sOpen ? ' on' : ''), stToggleS: () => this.stSet({ sOpen: !S.sOpen, mOpen: false }), stSOpen: S.sOpen, stSummary: this.stCfgText(),
+      stSettings: G.map(([n, k, list]) => ({ n, opts: opt(k, list) })),
+      stKitCls: S.kit ? 'on' : 'off', stToggleKit: () => this.stSet({ kit: !S.kit }),
+      stEstimate: '≈ ' + fmtT(Math.round(cur[4] * mult)) + ' tokens'
+    };
+  }
+  renderVals() {
+    const S = this.state;
+    const A = this.agents();
+    const HEAD = {"str": "/_blob/bb3043a1cae465820421b5167f1e08d4", "ops": "/_blob/5668c5f208e69030d86b06d4975d12df", "tal": "/_blob/bb86aa013ee9d82a52669221dd3bcd6f", "cnt": "/_blob/a77dbd651bae06da44bc7d1deefd7e09", "sch": "/_blob/501ed4a596adadf76c12f8db21f37bd3", "com": "/_blob/fe44eece75564c45250ca8703321a242", "med": "/_blob/92a0a4427925619316cb3efda1afa5f5", "ana": "/_blob/e05ef1d7be45b20f8416e7d8f06b6a37", "deal": "/_blob/b84dfebb12fce01f2eefcc0e48d4a1f4", "sana": "/_blob/42c561cd1db7a6e79ec960de8acf3ccc", "brd": "/_blob/a9744d0b291d9483060fccf317a0342c", "mgr": "/_blob/a37a1e7d9a79be8da233ed397847fa2a", "cr_scout": "/_blob/c580e37094d9b6a49d7bbbd7869babc8", "cr_prod": "/_blob/4fc4fc497f92d4dd002f3b2a0a80644c", "cr_pub": "/_blob/3cc9d477cec7b7d19349f41d4be4f2c2", "cr_fan": "/_blob/9f180abc5e07a2f5881fc53894b98cbb", "cr_acct": "/_blob/9c97a2948b982a975b8e670e4d9201bd", "cr_coach": "/_blob/28eb1421bc9ba9bca85461455eab24bb", "lcy": "/_blob/9f180abc5e07a2f5881fc53894b98cbb"}, PORT = {"str": "/_blob/69ee14c56f053f1b6ba22e2088f0802c", "ops": "/_blob/89315c054494f7c968ad9740d2164088", "tal": "/_blob/a8e3b079dec3883060a97f0cda14def4", "cnt": "/_blob/0bb1ba7778a7dc4f1cd39674af1121b5", "sch": "/_blob/a4f9f871049b111ec245fbfdf391bd79", "com": "/_blob/4fe68e5fc5844bca9d5d79ca87851bb2", "med": "/_blob/c569a03b1a26de51b80bf819370ff990", "ana": "/_blob/412299c1c0505b376968325b4c0e6e48", "deal": "/_blob/502207e877b9031eaa22d78798704726", "sana": "/_blob/f2d0c413db1c75eac316d2496d40aa97", "brd": "/_blob/bbc453cb2ff400e717f01b054cbfedd6", "mgr": "/_blob/a8d26e52fcec97d3f88924b1d6fe00ad", "lcy": "/_blob/ac903549729555a15d5b4f3e3eb18530"};
+    const ca0 = A.find(x => x.k === S.chatAgent) || A[0];
+    const av = (c, n) => 'flex:none;width:' + n + 'px;height:' + n + 'px;border-radius:50%;overflow:hidden;display:block;background:#110d0b;border:1.5px solid ' + c + '88';
+    const ca = { img: HEAD[ca0.k], port: PORT[ca0.k], name: ca0.name, role: ca0.role, desc: ca0.desc, c: ca0.c, isSana: ca0.k === 'sana', notSana: ca0.k !== 'sana',
+      av: av(ca0.c, 40), avSm: av(ca0.c, 32), avLg: av(ca0.c, 58) + ';align-self:flex-start', labelStyle: 'color:' + ca0.c };
+    const TH = this.thread(S.chatAgent), ARTS = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"}; let lastAgentIdx = -1; TH.forEach((x, i) => { if (x.from === 'agent' && x.out) lastAgentIdx = i; });
+    if (!this.chatBodyRef) this.chatBodyRef = el => { this.chatEl = el; if (el) el.scrollTop = el.scrollHeight; };
+    const msgs = TH.map((m, mi) => ({ isAgent: m.from === 'agent', isUser: m.from === 'user', text: m.text,
+      paras: (m.paras || []).map(t => ({ t })), hasSteps: !!(m.steps && m.steps.length), stepsLabel: (m.steps || []).length + ' step' + ((m.steps || []).length > 1 ? 's' : '') + ' · ' + (m.steps || []).join(' · '),
+      hasOut: !!m.out, outTitle: m.out ? m.out.title : '', outMeta: m.out ? m.out.meta : '', outIcon: m.out ? (m.out.icon === 'media' ? '▶' : m.out.icon === 'list' ? '☰' : '≡') : '',
+      outOpen: m.out ? (S.outOpen[S.chatAgent + ':' + mi] !== undefined ? S.outOpen[S.chatAgent + ':' + mi] : mi === lastAgentIdx) : false,
+      outRows: m.out && m.out.rows ? m.out.rows.map(([a, b]) => ({ a, b })) : [], outTiles: m.out && m.out.tiles ? m.out.tiles.map(([art, cap]) => ({ cap, isGen: !!m.out.gen, video: !!m.out.video, tag: 'AI · ' + ((m.out.meta || '').split(' · ')[0]), bg: 'aspect-ratio:' + (m.out.ratio || '9/16') + ';background:' + (ARTS[art] || '#333') })) : [], hasTiles: !!(m.out && m.out.tiles), hasRows: !!(m.out && m.out.rows),
+      outHint: '',
+      isGen: !!(m.out && m.out.gen), notGen: !(m.out && m.out.gen),
+      more: () => this.stGen(this.sd().more), use: () => this.openMod(this.sd().useTo[0], this.sd().useTo[1]), useLabel: this.sd().useLabel,
+      outGrid: 'display:grid;gap:8px;grid-template-columns:repeat(' + (m.out && m.out.cols ? m.out.cols : 3) + ',minmax(0,1fr))',
+      outToggle: () => { const key = S.chatAgent + ':' + mi, cur = this.state.outOpen[key] !== undefined ? this.state.outOpen[key] : mi === lastAgentIdx; this.setState({ outOpen: { ...this.state.outOpen, [key]: !cur } }); },
+      actions: (m.actions || []).map(([label, mod, tab]) => ({ label, go: () => mod === 'Agent' ? this.openAgent('sana') : this.openMod(mod, tab) })),
+      chips: (m.chips || []).map(l => ({ label: l, pick: () => this.ask(l) })) }));
+    const switcher = A.map(x => ({ img: HEAD[x.k], name: x.name, short: x.name.split(' ')[0], pick: () => this.setState({ chatAgent: x.k }), dot: 'background:' + x.c,
+      box: 'display:flex;align-items:center;gap:6px;cursor:pointer;font:700 12px Manrope,sans-serif;padding:4px 11px 4px 4px;border-radius:999px;color:' + (S.chatAgent === x.k ? '#140b06' : '#d9d1c5') + ';background:' + (S.chatAgent === x.k ? '#f6f1e9' : 'rgba(255,244,230,.05)') + ';border:1px solid rgba(255,236,214,.1)' }));
+    const T = [['str', 'Strategist', 'January plan', 'Drafted · waiting for your OK', 100, '#ffc857'], ['tal', 'Talent agent', 'Ramadan creator deals', '5 negotiating · 1 agreed', 62, '#7ee8c1'], ['lcy', 'Lifecycle agent', 'Day-24 reminder', 'Drafted · waiting for your OK', 100, '#ffc857'], ['med', 'Media buyer', 'Budget optimization', 'Scaled 1 ad · 1 shift needs OK', 74, '#ffc857'], ['cnt', 'Content studio', 'Ramadan teasers', '3 variants generated', 45, '#7ee8c1'], ['sch', 'Scheduler', 'This week', '4 posts today · 2 to approve', 80, '#ffc857'], ['com', 'Community', 'Inbox', '14 replies drafted', 90, '#7ee8c1'], ['brd', 'Brand designer', 'Ramadan kit', '6 drafts brand-checked', 66, '#7ee8c1'], ['ana', 'Analyst', 'Market watch', '5 new items this week', 55, '#7ee8c1'], ['deal', 'Deal desk', 'Escrow', 'EGP 18.6k held · 1 release', 70, '#ffc857']];
+    const team = T.map(([k, name, task, sub, p, dc]) => { const c = (A.find(x => x.k === k) || {}).c; return { name, task, sub, c, img: HEAD[k], av: av(c, 34), bar: 'width:' + p + '%;background:' + c, dot: 'background:' + dc, open: () => this.openAgent(k) }; });
+    const F = [['need', 'Mariam Adel’s agent accepted your offer', 'EGP 6,500 for 2 Reels + 3 Stories with 3-month ad rights. One tap to confirm.', 'Talent agent · 8m', 'Watch and approve', ['A2A', 'approve']], ['need', 'EGP 15k budget shift needs your OK', 'Creator boosts bring new customers at EGP 92 to 118 vs 165 for brand statics.', 'Media buyer · 20m', 'Review shift', ['Media', 'opt']], ['need', 'Mariam’s Reel draft passed AI QA', '98% brief match. One note: the logo is small at the end.', 'Deal desk · 1h', 'Review draft', ['Pipeline', 'deals']], ['need', 'Delivery complaints up 3× in Alexandria', 'Bosta delays, not the coffee. A 3-step plan is ready: tell affected customers, pause Alexandria ads, reply publicly.', 'Community · 25m', 'See the plan', ['Reputation', '']], ['need', 'January plan is ready', '3 themes, 18 posts, 6 creator deals, EGP 250k media.', 'Strategist · 3h', 'Review plan', ['Context', 'plan']], ['done', 'Paused 2 fatigued ads', 'Static banners hit frequency 6.2. Saved EGP 3.2k this week.', 'Media buyer · 9h', '', null], ['need', 'Brew Brothers cut prices 20% on TikTok', 'Don’t match it: your buyers respond to freshness. Plan inside.', 'Analyst · market intel · 1d', 'Read briefing', ['Intel', 'brief']], ['done', 'Brand check passed: Mariam’s Reel 98%', 'Logo end card, roast date and #ad all present.', 'Brand designer · 1h', '', null], ['need', 'TikTok reach down 22%', 'Feed update on Dec 9, not your content.', 'Analyst · 1d', 'Ask Analyst', ['chat', 'ana']], ['done', '14 comment replies sent', 'All inside your voice rules. 1 sales lead found.', 'Community · 1d', '', null]];
+    const feed = F.filter(f => S.ff === 'All' || (S.ff === 'Needs you' ? f[0] === 'need' : f[0] === 'done')).map(([k, title, body, meta, act, to]) => ({ title, body, meta, act, hasAct: !!act,
+      go: () => { if (!to) return; if (to[0] === 'chat') this.openChat(to[1]); else this.openMod(to[0], to[1]); },
+      box: 'padding:12px 14px;border-radius:14px;background:rgba(255,244,230,.03);border:1px solid rgba(255,236,214,.07);border-left:3px solid ' + (k === 'need' ? '#ffc857' : '#7ee8c1') }));
+    const items = [['a', 'Confirm Mariam Adel', 'EGP 6,500 · escrow on confirm'], ['b', 'Budget shift EGP 15k', 'To creator boosts'], ['c', 'January plan', '18 posts · EGP 250k media']];
+    const approvals = items.map(([id, title, sub]) => ({ title, sub, done: !!S.approved[id], open: !S.approved[id], approve: () => this.setState({ approved: { ...S.approved, [id]: true } }) }));
+    const out = {
+      chatBodyRef: this.chatBodyRef,
+      modOpen: !!S.open, modTab: S.modTab, agentKey: S.agentKey,
+      closeAll: () => this.setState({ open: null }), openMod: (n, t) => this.openMod(n, t), openChat: k => this.openChat(k),
+      chatOpen: S.chatOpen, closeChat: () => this.setState({ chatOpen: false }), openSana: () => this.openChat('sana'), openTeam: () => this.openAgent('sana'),
+      ca, msgs, switcher, typing: S.typing, typingLabel: S.typingLabel, draft: S.draft, placeholder: 'Message ' + ca0.name + '…',
+      onDraft: e => this.setState({ draft: e.target.value }), onKey: e => { if (e.key === 'Enter') this.ask(this.state.draft); }, send: () => this.ask(this.state.draft),
+      team, feed, filters: ['All', 'Needs you', 'Done'].map(l => ({ label: l, cls: S.ff === l ? 'on' : '', pick: () => this.setState({ ff: l }) })),
+      feedOpen: S.feedOpen, feedArrow: S.feedOpen ? 'Hide' : 'Show', toggleFeed: () => this.setState({ feedOpen: !S.feedOpen }), needCount: F.filter(f => f[0] === 'need').length,
+      camRef: this.camRef, stageRef: this.stageRef, openUsage: () => this.openMod('Usage', 'usage'),
+      zoomIn: () => this.zoomAt(null, null, 1.35, true), zoomOut: () => this.zoomAt(null, null, 1 / 1.35, true),
+      turnL: () => { this.cam.ry -= 9; this.clampCam(); this.applyCam(true); }, turnR: () => { this.cam.ry += 9; this.clampCam(); this.applyCam(true); },
+      resetCam: () => { this.cam = { z: 1, x: 0, y: 0, rx: 0, ry: 0 }; this.applyCam(true); },
+      strip: A.map(x => ({ img: HEAD[x.k], name: x.name.split(' ')[0], open: () => x.k === 'sana' ? this.openChat('sana') : this.openAgent(x.k) })),
+      notifOpen: S.notifOpen, profOpen: S.profOpen, toggleNotif: () => this.setState({ notifOpen: !S.notifOpen, profOpen: false }), toggleProf: () => this.setState({ profOpen: !S.profOpen, notifOpen: false }), approvals
+    };
+    ["Context", "Setup", "Creators", "CreatorProfile", "Schedule", "Media", "Performance", "Intel", "Pipeline", "Agent", "A2A", "Usage", "Lifecycle", "Pages", "Search", "Reputation", "Finance"].forEach(m => { out['is_' + m] = S.open === m; out['ws_' + m] = () => this.openMod(m); });
+    [["str", "Context", ""], ["brd", "Context", "brand"], ["ops", "Setup", ""], ["tal", "Creators", ""], ["cnt", "Studio", ""], ["sch", "Schedule", ""], ["com", "Schedule", "inbox"], ["med", "Media", ""], ["ana", "Performance", ""], ["deal", "Pipeline", ""]].forEach(([k, mod, tab]) => { out['agent_' + k] = () => this.openAgent(k); out['talk_' + k] = () => this.openChat(k); out['open_' + k] = () => this.openMod(mod, tab); });
+    out.stOn = false; if (S.chatOpen && this.isStudio(S.chatAgent)) Object.assign(out, this.stVals());
+    return out;
+  }
+}
+</script>
+</body>
+</html>

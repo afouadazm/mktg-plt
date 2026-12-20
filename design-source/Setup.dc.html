@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setup</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><span style="font-size: 17px; font-weight: 800">Setup</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px"><span class="mini-orb" style="width: 14px; height: 14px"></span>Nile Roast Coffee</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">02 · Setup</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Setup</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Your agents, channels, tools and the rules they work inside. Anything that spends money or speaks for you follows these settings.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/5668c5f208e69030d86b06d4975d12df" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_Agent}}">Operations agent <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>Everything configured · 1 suggestion</div></div>
+      <span class="chip ai">Hands-off</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Operations</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">7</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Agents</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">11</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Connected</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">6</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Workflows</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask, e.g. “Which agents should run on autopilot?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Operations agent is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/5668c5f208e69030d86b06d4975d12df" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<section class="card hl" style="margin-bottom: 20px">
+  <img src="/_blob/af2977b1dd79eb4b39c60930bfda163f" alt="Your agent crew: nine specialists and Sana" style="display: block; width: 100%; height: 230px; object-fit: cover; object-position: 50% 52%; border-radius: 16px; margin-bottom: 18px">
+  <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap">
+    <div style="flex: 1; min-width: 300px"><div class="eyebrow">Already done for you</div><h2 class="h2" style="margin-top: 8px; font-size: 24px">Sana set up everything from your website and accounts</h2><p class="sub" style="font-size: 15px; margin: 8px 0 0">Channels, tools, guardrails, workflows and agent routines are configured. You only approve money moves and anything public. Change one setting below if you want more or less control.</p></div>
+    <div class="ring" style="width: 76px; height: 76px; background: conic-gradient(#7ee8c1 335deg, rgba(255,244,230,.1) 0)"><b style="width: 64px; height: 64px; font-size: 18px">93%</b></div>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 18px">
+    <sc-for list="{{levels}}" as="l" hint-placeholder-count="3"><button onClick="{{l.pick}}" style="{{l.box}}"><div style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 16px">{{l.name}}</b><span class="{{l.tagCls}}">{{l.tag}}</span></div><div class="sub" style="margin-top: 6px; text-align: left">{{l.desc}}</div></button></sc-for>
+  </div>
+  <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px"><span class="chip ok">11 tools connected</span><span class="chip ok">6 workflows on</span><span class="chip ok">22 routines on</span><span class="chip warn">1 thing left: add your gross margin</span></div>
+</section>
+<sc-if value="{{tab_agents}}" hint-placeholder-val="{{ true }}">
+  <div class="sub" style="margin-bottom: 14px">Sana leads these specialists. Set how much each one can do on its own.</div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px">
+    <sc-for list="{{agents}}" as="a" hint-placeholder-count="7">
+      <article class="card">
+        <div style="display: flex; align-items: center; gap: 12px"><span style="{{a.orb}}"></span><div style="flex: 1; min-width: 0"><div style="font-weight: 800; font-size: 16px">{{a.name}}</div><div class="sub">{{a.job}}</div></div></div>
+        <div class="seg" style="margin-top: 16px; display: flex"><sc-for list="{{a.levels}}" as="l" hint-placeholder-count="3"><button class="{{l.cls}}" onClick="{{l.pick}}" style="flex: 1">{{l.label}}</button></sc-for></div>
+        <div style="font-size: 12px; color: #ffd2bd; margin-top: 10px; min-height: 34px">{{a.note}}</div>
+        <div class="inset" style="padding: 10px 12px; font-size: 12px; display: flex; gap: 8px; align-items: center"><span class="dot pulse" style="background: #7ee8c1"></span><span style="flex: 1">{{a.last}}</span><button type="button" class="lnk" style="font-weight: 800; color: #ff9b6b" onClick="{{nav_Agent}}">Profile →</button></div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{showCards}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px">
+    <sc-for list="{{cards}}" as="c" hint-placeholder-count="8">
+      <article class="card" style="display: flex; flex-direction: column; gap: 14px; padding: 18px">
+        <div style="display: flex; align-items: center; gap: 12px"><div style="{{c.logo}}">{{c.mono}}</div><div style="min-width: 0"><div style="font-weight: 800">{{c.name}}</div><div class="sub">{{c.kind}}</div></div></div>
+        <div class="sub" style="min-height: 38px">{{c.note}}</div>
+        <div style="display: flex; justify-content: space-between; align-items: center"><span class="{{c.stCls}}">{{c.st}}</span><button class="{{c.btnCls}}" onClick="{{c.toggle}}">{{c.cta}}</button></div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+
+<sc-if value="{{tab_data}}" hint-placeholder-val="{{ false }}">
+  <section class="card hl" style="display: flex; gap: 18px; align-items: center; flex-wrap: wrap">
+    <div style="flex: 1; min-width: 300px"><span class="chip ai">One source of truth</span><h2 class="h2" style="margin-top: 10px">Every agent and every number reads from the same data</h2><p class="sub" style="margin: 6px 0 0; font-size: 14px; line-height: 1.6">Your store, ads, payments, deliveries and chats are joined into one customer and order record. When Sana, the Media buyer and your weekly report quote a number, it's the same number.</p></div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 10px"><div class="inset"><div class="num" style="font-size: 22px">9</div><div class="sub" style="font-size: 12px">sources synced</div></div><div class="inset"><div class="num" style="font-size: 22px">4,800</div><div class="sub" style="font-size: 12px">customers joined up</div></div><div class="inset"><div class="num" style="font-size: 22px; color: #7ee8c1">2 min</div><div class="sub" style="font-size: 12px">since last sync</div></div><div class="inset"><div class="num" style="font-size: 22px; color: #ffc857">{{issueCount}}</div><div class="sub" style="font-size: 12px">issues to fix</div></div></div>
+  </section>
+  <section class="card scroll-x" style="margin-top: 18px">
+    <h2 class="h2">Sources</h2>
+    <table class="t" style="margin-top: 12px; min-width: 900px"><thead><tr><th scope="col" style="width: 22%">Source</th><th scope="col" style="width: 28%">What flows in</th><th scope="col" style="width: 12%">Last sync</th><th scope="col" style="width: 14%">Health</th><th scope="col" style="width: 24%">Used by</th></tr></thead><tbody><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #95bf47; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">S</span>Shopify</span></th><td class="sub">Orders, products, customers, refunds</td><td class="sub">2 min ago</td><td><span class="chip ok">Healthy</span></td><td class="sub">All agents</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #6cc7ff; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">M</span>Meta Business</span></th><td class="sub">Ad spend, results, audiences, pixel</td><td class="sub">5 min ago</td><td><span class="chip ok">Healthy</span></td><td class="sub">Media buyer, Analyst</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #f6f1e9; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">T</span>TikTok for Business</span></th><td class="sub">Ad spend, Spark codes, organic stats</td><td class="sub">5 min ago</td><td><span class="chip ok">Healthy</span></td><td class="sub">Media buyer, Content</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #ffc857; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">G</span>Google Ads + GA4</span></th><td class="sub">Search ads, site visits, conversions</td><td class="sub">12 min ago</td><td><span class="chip ok">Healthy</span></td><td class="sub">Media buyer, Analyst</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #7ee8c1; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">W</span>WhatsApp Business</span></th><td class="sub">Chats, opt-ins, broadcasts</td><td class="sub">Live</td><td><span class="chip ok">Healthy</span></td><td class="sub">Community, Operations</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #ff9b6b; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">P</span>Paymob</span></th><td class="sub">Payments, cash-on-delivery status</td><td class="sub">8 min ago</td><td><span class="chip ok">Healthy</span></td><td class="sub">Analyst, Media buyer</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #ff7a9c; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">B</span>Bosta</span></th><td class="sub">Deliveries, returns, delivery times</td><td class="sub">1 h ago</td><td><span class="chip warn">Slow: 1 h delay</span></td><td class="sub">Operations, Media buyer</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #ff6b3d; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">I</span>Instagram + TikTok accounts</span></th><td class="sub">Posts, comments, DMs, followers</td><td class="sub">Live</td><td><span class="chip ok">Healthy</span></td><td class="sub">Community, Scheduler</td></tr><tr><th scope="row"><span style="display: flex; gap: 10px; align-items: center"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #ff9b6b; color: #0b0a09; font-weight: 800; font-size: 12px; display: flex; align-items: center; justify-content: center">C</span>Creator agents (mavn)</span></th><td class="sub">Deals, deliverables, promo codes</td><td class="sub">Live</td><td><span class="chip ok">Healthy</span></td><td class="sub">Talent, Deal desk</td></tr></tbody></table>
+  </section>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 18px; align-items: start">
+    <section class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><h2 class="h2">One customer, joined up</h2><span class="chip">Example</span></div>
+      <div class="sub" style="margin-top: 4px">Matched across 5 sources by phone, email and card.</div>
+      <div class="inset" style="margin-top: 14px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap"><b style="font-size: 16px">Hana A. · Heliopolis</b><span class="chip ai">Persona: Home-brew Hana</span></div>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 12px; font-size: 12px"><div><div class="sub">Orders</div><b>7 · EGP 4,830</b></div><div><div class="sub">Subscriber</div><b>Since May</b></div><div><div class="sub">First came from</div><b>Mariam’s Reel</b></div></div>
+        <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 12px; font-size: 12px">
+          <div style="display: flex; justify-content: space-between"><span>Shopify: 7 orders, 1 refund</span><span class="sub">orders</span></div>
+          <div style="display: flex; justify-content: space-between"><span>Paymob: card, 6 paid online · 1 COD</span><span class="sub">payments</span></div>
+          <div style="display: flex; justify-content: space-between"><span>Bosta: average delivery 31 hours</span><span class="sub">deliveries</span></div>
+          <div style="display: flex; justify-content: space-between"><span>WhatsApp: opted in · asked about grinders</span><span class="sub">chats</span></div>
+          <div style="display: flex; justify-content: space-between"><span>Meta: clicked Mariam’s partnership ad</span><span class="sub">ads</span></div>
+        </div>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px"><span class="chip ok">WhatsApp OK</span><span class="chip ok">Email OK</span><span class="chip">SMS: no consent</span></div>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="h2">How we count</h2><div class="sub" style="margin-top: 4px">One definition per number. Agents, reports and the control system all use these.</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 14px"><b style="font-size: 13px">Order</b><div class="sub" style="font-size: 12px; margin-top: 3px">Paid and delivered. Cash-on-delivery orders count only once delivered; returns are removed.</div></div><div class="inset" style="padding: 10px 14px"><b style="font-size: 13px">New customer</b><div class="sub" style="font-size: 12px; margin-top: 3px">First paid and delivered order from someone with no earlier order, matched across phone, email and card.</div></div><div class="inset" style="padding: 10px 14px"><b style="font-size: 13px">Revenue</b><div class="sub" style="font-size: 12px; margin-top: 3px">After discounts, refunds and returned cash-on-delivery orders. Before shipping fees.</div></div><div class="inset" style="padding: 10px 14px"><b style="font-size: 13px">New-customer CAC</b><div class="sub" style="font-size: 12px; margin-top: 3px">All acquisition ad spend + creator fees ÷ new customers.</div></div><div class="inset" style="padding: 10px 14px"><b style="font-size: 13px">MER</b><div class="sub" style="font-size: 12px; margin-top: 3px">All revenue ÷ all ad spend, every channel.</div></div><div class="inset" style="padding: 10px 14px"><b style="font-size: 13px">Lifetime value</b><div class="sub" style="font-size: 12px; margin-top: 3px">Revenue per customer over 12 months, from cohorts.</div></div></div>
+    </section>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 18px; margin-top: 18px; align-items: start">
+    <section class="card">
+      <h2 class="h2">Data issues</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><sc-for list="{{dIssues}}" as="d" hint-placeholder-count="4"><div class="inset" style="display: flex; gap: 12px; align-items: center"><div style="flex: 1; min-width: 0"><b style="font-size: 13px">{{d.n}}</b><div class="sub" style="font-size: 12px; margin-top: 2px">{{d.why}}</div></div><button class="{{d.cls}}" onClick="{{d.fix}}">{{d.btn}}</button></div></sc-for></div>
+    </section>
+    <section class="card">
+      <h2 class="h2">Privacy and consent</h2>
+      <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 14px; font-size: 13px">
+        <div><div style="display: flex; justify-content: space-between; margin-bottom: 5px"><span>WhatsApp marketing opt-in</span><span class="sub">3,100 of 4,800</span></div><div class="bar"><div style="width: 65%"></div></div></div>
+        <div><div style="display: flex; justify-content: space-between; margin-bottom: 5px"><span>Email marketing opt-in</span><span class="sub">2,650 of 4,800</span></div><div class="bar"><div style="width: 55%"></div></div></div>
+        <div class="inset" style="padding: 9px 12px">Agents only message people who opted in to that channel.</div>
+        <div class="inset" style="padding: 9px 12px">Customer data is kept while they're a customer plus 24 months, then deleted. Any customer can be exported or deleted on request.</div>
+        <div class="inset" style="padding: 9px 12px">Ad platforms receive hashed emails and phones only, never names or addresses.</div>
+      </div>
+    </section>
+  </div>
+</sc-if>
+<sc-if value="{{tab_flows}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 12px 12px 12px 18px; margin-bottom: 16px">
+    <span style="color: #7ee8c1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+    <label class="sr" for="wf">Describe a workflow</label>
+    <input id="wf" style="flex: 1; min-width: 260px; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px Manrope,sans-serif" placeholder="Describe it in words, e.g. “When a creator post beats 2× average, boost it with EGP 2k”">
+    <button class="btn sm">Build workflow</button>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 12px">
+    <sc-for list="{{flows}}" as="f" hint-placeholder-count="6">
+      <article class="card" style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding: 18px 20px">
+        <div style="flex: 1; min-width: 280px"><div style="font-weight: 800; font-size: 16px">{{f.name}}</div>
+          <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 10px"><span class="chip">When {{f.when}}</span><span style="color: #b3aa9c"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="chip ai">{{f.agent}}</span><span style="color: #b3aa9c"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="chip">{{f.then}}</span></div></div>
+        <span class="sub" style="width: 150px">{{f.last}}</span>
+        <button class="tg {{f.cls}}" onClick="{{f.toggle}}" aria-label="Toggle workflow"><span></span></button>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_rules}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 18px">
+    <section class="card">
+      <h2 class="h2">Money limits</h2>
+      <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 16px">
+        <div><label class="lbl" for="g1">Monthly marketing cap, all agents</label><input id="g1" class="in" value="EGP 400,000" readonly></div>
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"><div><label class="lbl" for="g2">One move without asking</label><input id="g2" class="in" value="EGP 10,000" readonly></div><div><label class="lbl" for="g3">Max per creator deal</label><input id="g3" class="in" value="EGP 25,000" readonly></div></div>
+        <div><span class="lbl">Used this month</span><div class="bar" style="height: 12px"><div style="width: 58%"></div></div><div class="sub" style="margin-top: 8px">EGP 231k of 400k · on pace</div></div>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="h2">Approval rules</h2>
+      <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 16px">
+        <sc-for list="{{rules}}" as="r" hint-placeholder-count="5"><div style="display: flex; justify-content: space-between; align-items: center; gap: 14px; font-size: 14px"><span>{{r.text}}</span><button class="tg {{r.cls}}" onClick="{{r.toggle}}" aria-label="Toggle rule"><span></span></button></div></sc-for>
+      </div>
+      <div class="lbl" style="margin-top: 18px">Brand-safety red lines</div>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip bad">No politics</span><span class="chip bad">No health claims</span><span class="chip bad">No competitor bashing</span><span class="chip bad">No alcohol pairings</span></div>
+    </section>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_team}}" hint-placeholder-val="{{ false }}">
+  <section class="card scroll-x">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap"><h2 class="h2">People</h2><button class="btn sm" onClick="{{invite}}">{{inviteLabel}}</button></div>
+    <table class="t" style="margin-top: 12px; min-width: 820px"><thead><tr><th scope="col" style="width: 26%">Person</th><th scope="col" style="width: 14%">Role</th><th scope="col" style="width: 26%">Approves</th><th scope="col" style="width: 14%">Waiting on them</th><th scope="col" style="width: 20%">Reached on</th></tr></thead>
+      <tbody><sc-for list="{{people}}" as="p" hint-placeholder-count="5"><tr><th scope="row">{{p.n}}<div class="sub">{{p.d}}</div></th><td><span class="{{p.rcls}}">{{p.r}}</span></td><td class="sub">{{p.ap}}</td><td>{{p.wait}}</td><td class="sub">{{p.ch}}</td></tr></sc-for></tbody></table>
+  </section>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 18px; margin-top: 18px; align-items: start">
+    <section class="card">
+      <h2 class="h2">Who approves what</h2><div class="sub" style="margin-top: 4px">Each request goes to the right person, with a backup if they don’t answer in time.</div>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px"><sc-for list="{{routes}}" as="r" hint-placeholder-count="7"><div class="inset" style="display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 13px"><span><b>{{r.what}}</b><span class="sub" style="display: block; font-size: 11px">{{r.ex}}</span></span><span>{{r.who}}<span class="sub" style="display: block; font-size: 11px">Backup: {{r.backup}}</span></span><span class="chip" style="font-size: 10px">{{r.sla}}</span></div></sc-for></div>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 14px; font-size: 13px"><span><b>Two approvals over EGP 50k</b><span class="sub" style="display: block; font-size: 11px">Karim and Sherif both sign off on big money moves</span></span><button class="tg {{twoCls}}" onClick="{{twoToggle}}" aria-label="Two approvals over EGP 50k"><span></span></button></div>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 10px; font-size: 13px"><span><b>Ramadan fast lane</b><span class="sub" style="display: block; font-size: 11px">Feb 8 to Mar 10: content approvals due in 4 hours, not 24</span></span><button class="tg {{fastCls}}" onClick="{{fastToggle}}" aria-label="Ramadan fast lane"><span></span></button></div>
+    </section>
+    <section class="card scroll-x">
+      <h2 class="h2">What each role can do</h2>
+      <table class="t" style="margin-top: 12px; min-width: 460px"><thead><tr><th scope="col" style="width: 36%"></th><th scope="col" style="text-align: center">Owner</th><th scope="col" style="text-align: center">Approver</th><th scope="col" style="text-align: center">Finance</th><th scope="col" style="text-align: center">Agency</th><th scope="col" style="text-align: center">Support</th></tr></thead>
+        <tbody><sc-for list="{{perms}}" as="r" hint-placeholder-count="8"><tr><th scope="row" style="font-weight: 600">{{r.n}}</th><sc-for list="{{r.c}}" as="c" hint-placeholder-count="5"><td style="{{c.st}}">{{c.v}}</td></sc-for></tr></sc-for></tbody></table>
+      <div class="sub" style="font-size: 12px; margin-top: 10px">Agencies see only the workspaces you share. Everyone’s actions are in the activity log.</div>
+    </section>
+  </div>
+  <section class="card scroll-x" style="margin-top: 18px">
+    <h2 class="h2">Recent approvals</h2>
+    <table class="t" style="margin-top: 12px; min-width: 780px"><thead><tr><th scope="col" style="width: 34%">Request</th><th scope="col" style="width: 18%">From</th><th scope="col" style="width: 18%">Approved by</th><th scope="col" style="width: 15%">Took</th><th scope="col" style="width: 15%">Result</th></tr></thead>
+      <tbody><sc-for list="{{alog}}" as="l" hint-placeholder-count="5"><tr><th scope="row">{{l.r}}</th><td class="sub">{{l.f}}</td><td>{{l.by}}</td><td class="sub">{{l.t}}</td><td><span class="{{l.cls}}">{{l.res}}</span></td></tr></sc-for></tbody></table>
+  </section>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'agents', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'ops';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['agent|autopilot|autonomy', 'Two agents run on autopilot today: the Scheduler and the Analyst. Both are low-risk. I would keep the Media buyer on co-pilot until it has 30 days of results inside your guardrails.'], ['connect|google|tool|data|source', 'All 9 sources are connected and joined into one customer and order record. Two things would make it better: send cash-on-delivery results back to Meta and TikTok, and add your gross margin. Both are in Data and sources.'], ['', 'Setup is 90% complete. Missing: Google Ads, YouTube and a second approver for creator deals.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["agents", "Agents (advanced)"], ["channels", "Channels"], ["connectors", "Connectors"], ["data", "Data and sources"], ["flows", "Workflows"], ["rules", "Guardrails"], ["team", "Team"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Which agents can run on autopilot?', 'What should I connect next?', 'Is setup complete?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage', 'Lifecycle', 'Pages', 'Search', 'Reputation', 'Finance'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const lv = S.lv || { s: 2, c: 2, t: 1, sc: 2, m: 1, a: 2, cm: 2 };
+    const A = [['s', 'Strategist', 'Strategy, monthly plans, retros', '#ff9b6b', 'Drafted the January plan · 3h ago'], ['b', 'Brand designer', 'Brand kit, templates, brand checks', '#5b8cff', 'Scored 6 creator drafts for brand fit · 1h ago'], ['c', 'Content studio', 'AI posts, ads, scripts, avatars', '#ff7a9c', 'Generated 6 ad variants · 1h ago'], ['t', 'Talent agent', 'Creator matching and A2A deals', '#ffc857', 'Negotiating with 5 creator agents'], ['sc', 'Scheduler', 'Calendar, publishing, best times', '#6cc7ff', 'Published 2 posts · 20 min ago'], ['m', 'Media buyer', 'Paid media across 4 networks', '#7ee8c1', 'Scaled a Spark Ad +20% · 2h ago'], ['a', 'Analyst', 'Results, attribution and market intel', '#b9f46b', 'Friday intel digest ready'], ['cm', 'Community', 'Comments, DMs, reviews', '#ff8f6f', 'Drafted 14 replies · 30 min ago']];
+    const notes = ['Recommends only. You make every change.', 'Acts on small, reversible moves and asks for the rest.', 'Acts on its own inside your guardrails and reports back.'];
+    const agents = A.map(([k, name, job, c, last]) => ({ name, job, last, note: notes[lv[k]],
+      orb: 'flex:none;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff,' + c + ' 40%,#1c0f08 100%);box-shadow:0 0 22px ' + c + '88',
+      levels: ['Off', 'Co-pilot', 'Autopilot'].map((label, i) => ({ label, cls: lv[k] === i ? 'on' : '', pick: () => this.setState({ lv: { ...lv, [k]: i } }) })) }));
+    const on = S.on || { ig: 1, tt: 1, li: 1, wa: 1, gb: 1, sh: 1, ga: 1, meta: 1, tta: 1, kl: 1, gd: 1 };
+    const ch = [['ig', 'Instagram', 'IG', '#e1306c,#833ab4', 'Social', '@nileroast · 48.2k · posts, comments, insights'], ['tt', 'TikTok', 'TT', '#111,#ff0050', 'Social', '@nileroast · 21.4k · posts and Spark Ads'], ['yt', 'YouTube', 'YT', '#ff0000,#7a0000', 'Social', 'Shorts and creator integrations'], ['li', 'LinkedIn', 'in', '#0a66c2,#06325f', 'Social', 'Karim Adel · founder posts'], ['x', 'X', 'X', '#333,#000', 'Social', 'Posting and trend listening'], ['sc', 'Snapchat', 'SC', '#fffc00,#c9b800', 'Social', 'Big in KSA: for the Gulf test'], ['wa', 'WhatsApp Business', 'WA', '#25d366,#0e7a3a', 'Messaging', 'Reorders, UGC requests, Sana chat'], ['gb', 'Google Business', 'G', '#4285f4,#1a4fa8', 'Local', '3 locations · reviews and posts']];
+    const co = [['sh', 'Shopify', 'S', '#95bf47,#4f7a1d', 'Commerce', 'Orders, products, inventory, discount codes'], ['sa', 'Salla', 'Sa', '#004d5a,#00262d', 'Commerce', 'For the KSA store'], ['ga', 'Google Analytics 4', 'GA', '#f9ab00,#e37400', 'Analytics', 'Sessions, conversions, attribution'], ['meta', 'Meta Ads', 'M', '#0866ff,#0438a0', 'Ads', 'Campaigns, audiences, partnership ads'], ['gads', 'Google Ads', 'GA', '#34a853,#1a6b31', 'Ads', 'Search and Performance Max'], ['tta', 'TikTok Ads', 'TA', '#111,#00f2ea', 'Ads', 'Spark Ads on creator posts'], ['kl', 'Klaviyo', 'K', '#333,#000', 'Email', 'Flows and campaigns'], ['hs', 'HubSpot', 'H', '#ff7a59,#b3451f', 'CRM', 'B2B café accounts'], ['gd', 'Google Drive', 'D', '#1a73e8,#0b4aa8', 'Files', 'Brand assets folder'], ['cv', 'Canva', 'C', '#00c4cc,#7d2ae8', 'Design', 'Templates for the content studio']];
+    const list = S.tab === 'channels' ? ch : co;
+    const cards = list.map(([id, name, mono, g, kind, note]) => { const isOn = !!on[id]; return { name, mono, kind, note, st: isOn ? 'Connected' : 'Not connected', stCls: isOn ? 'chip ok' : 'chip', cta: isOn ? 'Manage' : 'Connect', btnCls: isOn ? 'ghost sm' : 'btn sm',
+      logo: 'flex:none;width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(135deg,' + g + ')',
+      toggle: () => { if (!isOn) this.setState({ on: { ...on, [id]: 1 } }); } }; });
+    const fo = S.fo || { rep: 1 };
+    const flows = [['tri', 'Comment and DM triage', 'a comment or DM arrives', 'Community', 'draft reply for approval', 'Ran 12 min ago'], ['ugc', 'Ask happy customers for UGC', 'day 10 after delivery', 'Community', 'WhatsApp request + 15% code', '38 sent this week'], ['boost', 'Boost breakout posts', 'a post beats 2× average', 'Media buyer', 'boost EGP 2k for 3 days', 'Boosted 1 post Dec 12'], ['rep', 'Repurpose the top post', 'every Monday', 'Content studio', 'Reel, carousel, Story, email', 'Off'], ['stock', 'Protect stock', 'a product sells out', 'Media buyer', 'pause its ads', 'Paused 1 ad Dec 11'], ['lic', 'Creator license renewals', '14 days before rights expire', 'Talent agent', 'offer renewal or pause ads', '2 expiring soon']];
+    const flowsV = flows.map(([id, name, when, agent, then, last]) => ({ name, when, agent, then, last: fo[id] ? 'Off' : last, cls: fo[id] ? 'off' : 'on', toggle: () => this.setState({ fo: { ...fo, [id]: !fo[id] } }) }));
+    const ro = S.ro || { auto: 1 };
+    const rules = [['pub', 'Anything posted publicly needs my OK'], ['msg', 'Messages to people outside mavn need my OK'], ['auto', 'Auto-confirm creator deals inside my price bands'], ['cpa', 'Pause any ad over 2× target cost per order'], ['ai', 'Label every AI-generated asset as AI']].map(([id, text]) => ({ text, cls: ro[id] ? 'off' : 'on', toggle: () => this.setState({ ro: { ...ro, [id]: !ro[id] } }) }));
+
+    const hl = S.hl === undefined ? 0 : S.hl;
+    const L = [['Hands-off', 'Recommended', 'Agents run everything inside your guardrails. You approve money above EGP 10k and anything public for the first time.'], ['Balanced', '', 'Agents act on small moves and ask for anything that spends money or goes public.'], ['Hands-on', '', 'Agents prepare everything and wait for your OK on each step.']];
+    const levels = L.map(([name, tag, desc], i) => ({ name, tag: tag || (hl === i ? 'Current' : ''), tagCls: tag ? 'chip ok' : (hl === i ? 'chip ai' : ''), desc, pick: () => this.setState({ hl: i }),
+      box: 'cursor:pointer;color:#f6f1e9;padding:16px;border-radius:16px;text-align:left;' + (hl === i ? 'background:rgba(255,107,61,.12);border:1px solid rgba(255,107,61,.55)' : 'background:rgba(255,244,230,.03);border:1px solid rgba(255,236,214,.1)') }));
+
+    const people = [['Karim Adel', 'Founder', 'Owner', 'chip ai', 'Budgets, money over EGP 10k, new channels, crises', '3', 'WhatsApp'], ['Dina Fawzy', 'Marketing lead', 'Approver', 'chip', 'Content, creator drafts, plans, broadcasts', '4', 'App, Slack'], ['Sherif M.', 'Finance', 'Finance', 'chip', 'Creator payments over EGP 5k, invoices, second sign-off over EGP 50k', '1', 'Email'], ['Orbit Digital', 'Agency partner', 'Agency', 'chip', 'Media changes under EGP 10k (Media only)', '0', 'Email'], ['Yasmine K.', 'Customer service', 'Support', 'chip', 'Review replies, refunds under EGP 500', '2', 'App']]
+      .map(([n, d, r, rcls, ap, wait, ch]) => ({ n, d, r, rcls, ap, wait, ch }));
+    const routes = [['Posts, ads and creator drafts', 'Brand check passed first', 'Dina', 'Karim', '24 h'], ['Creator deals', 'Terms agreed by agents', 'Dina', 'Karim', '12 h'], ['Money moves EGP 10k to 50k', 'Budget shifts, new campaigns', 'Karim', 'Dina', '24 h'], ['Money over EGP 50k', 'Monthly budget, big launches', 'Karim + Sherif', 'none', '48 h'], ['Creator payments over EGP 5k', 'Escrow releases', 'Sherif', 'Karim', '24 h'], ['Refunds under EGP 500', 'From reviews and complaints', 'Yasmine', 'Dina', '4 h'], ['Public statements in a crisis', 'Level 3 in Reputation', 'Karim only', 'none', '1 h']]
+      .map(([what, ex, who, backup, sla]) => ({ what, ex, who, backup, sla: (S.fast && what.startsWith('Posts')) ? '4 h' : sla }));
+    const Y = '✓', N = '·';
+    const perms = [['See results', [Y, Y, Y, Y, Y]], ['Edit Business context', [Y, Y, N, N, N]], ['Approve content and creators', [Y, Y, N, N, N]], ['Approve money', [Y, '≤ 50k', '≤ 5k', N, '≤ 500']], ['Change budgets and guardrails', [Y, N, N, N, N]], ['Run media changes', [Y, Y, N, '≤ 10k', N]], ['Reply to customers', [Y, Y, N, N, Y]], ['Invite people', [Y, N, N, N, N]]]
+      .map(([n, c]) => ({ n, c: c.map(v => ({ v, st: 'text-align:center;color:' + (v === Y ? '#7ee8c1' : v === N ? '#5a534a' : '#ffc857') })) }));
+    const alog = [['Omar Lens deal, EGP 1,800', 'Talent agent', 'Dina', '38 min', 'Approved', 'chip ok'], ['Budget shift EGP 15k to creators', 'Media buyer', 'Karim', 'waiting 2 h', 'Pending', 'chip warn'], ['Refund EGP 260 to Ahmed K.', 'Community agent', 'Yasmine', '12 min', 'Approved', 'chip ok'], ['Escrow release EGP 4,200 to Nour', 'Deal desk', 'Sherif', '3 h', 'Approved', 'chip ok'], ['Static 15% off ad', 'Content studio', 'Dina', '5 min', 'Rejected: brand rule', 'chip bad']]
+      .map(([r, f, by, t, res, cls]) => ({ r, f, by, t, res, cls }));
+    const dfx = S.dfx || {};
+    const DI = [['cod', 'Cash-on-delivery orders not sent back to ad platforms', 'Meta and TikTok think 38% more orders succeed than really do.'], ['gtin', '3 products missing barcodes (GTIN)', 'They can’t show in Google Shopping.'], ['margin', 'Gross margin missing', 'Needed to set exact bids. Add it in Business context.'], ['bosta', 'Bosta syncs every hour, not live', 'Delivery status arrives up to 1 hour late.']];
+    const dIssues = DI.map(([k, n, why]) => ({ n, why, btn: dfx[k] ? 'Fixed ✓' : k === 'margin' ? 'Add it' : 'Fix it', cls: dfx[k] ? 'chip ok' : 'ghost sm', fix: () => k === 'margin' ? (PR.onOpen && PR.onOpen('Context', 'identity')) : this.setState({ dfx: { ...dfx, [k]: 1 } }) }));
+    const out = { people, routes, perms, alog, invite: () => this.setState({ inv: true }), inviteLabel: S.inv ? 'Invite sent ✓' : 'Invite someone', twoCls: S.two === false ? 'off' : 'on', twoToggle: () => this.setState({ two: S.two === false }), fastCls: S.fast ? 'on' : 'off', fastToggle: () => this.setState({ fast: !S.fast }), levels, agents, showCards: S.tab === 'channels' || S.tab === 'connectors', cards, flows: flowsV, rules, dIssues, issueCount: String(DI.filter(([k]) => !dfx[k]).length) };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marketplace</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l2.5-7.5A2 2 0 0 1 8.4 4h7.2a2 2 0 0 1 1.9 1.5L20 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 13h4l1.5 2.5h5L16 13h4"/></svg></span><span style="font-size: 17px; font-weight: 800">Marketplace</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px; align-items: center"><span style="width: 18px; height: 18px; border-radius: 50%; background: linear-gradient(135deg,#ffc857,#ff7a9c); color: #1a0b04; font-size: 8px; font-weight: 800; display: flex; align-items: center; justify-content: center">MA</span>Mariam Adel · Creator</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">01 · Marketplace</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Marketplace</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">Both ways to get work: brands’ agents send you offers, and you answer brand requests with a pitch from the Sales scout. Zain negotiates both inside your rules and only brings you the ones worth a yes.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_CrAgentProfile}}">Zain, your manager <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>Negotiating 3 offers inside your rules</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Zain, your manager</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">3</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Live offers</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">1</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Needs you</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">EGP 15k</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">On the table</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask Zain, e.g. “Should I take the Brew Lab offer?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Zain, your manager is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_offers}}" hint-placeholder-val="{{ true }}">
+  <div class="inset" style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 12px 16px; margin-bottom: 14px"><span class="mono" style="color: #9cf0cf">Two ways to match</span><span style="font-size: 13px; flex: 1 1 300px">Brands’ agents find you and send offers (below), or you answer brand requests and Zain pitches you. Zain negotiates both; you approve.</span><button class="ghost sm" onClick="{{toBriefs}}">Brand requests · 6 fit you →</button></div>
+  <div class="stagger" style="display: flex; flex-direction: column; gap: 14px">
+    <sc-for list="{{offers}}" as="o" hint-placeholder-count="4">
+      <article class="card lift" style="{{o.box}}">
+        <div style="display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap">
+          <span style="{{o.logo}}">{{o.ini}}</span>
+          <div style="flex: 1 1 300px; min-width: 0">
+            <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><b style="font-size: 17px">{{o.brand}}</b><span class="{{o.stCls}}">{{o.status}}</span><span class="chip">{{o.fit}} fit</span></div>
+            <div style="font-size: 14px; color: #d9d1c5; margin-top: 6px">{{o.what}}</div>
+            <div class="sub" style="margin-top: 6px; font-size: 13px">{{o.why}}</div>
+          </div>
+          <div style="text-align: right; min-width: 140px"><div class="num" style="font-size: 24px">{{o.price}}</div><div style="font-size: 12px; font-weight: 800; color: #9cf0cf">{{o.vsFloor}}</div><div class="sub" style="font-size: 12px; margin-top: 2px">{{o.rights}}</div></div>
+        </div>
+        <div class="inset" style="margin-top: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap"><span class="mono" style="color: #ff9b6b">Zain</span><span style="font-size: 13px; color: #d9d1c5; flex: 1 1 260px">{{o.nego}}</span><span class="sub" style="font-size: 12px">Due {{o.due}}</span></div>
+        <div style="display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; justify-content: flex-end">
+          <sc-if value="{{o.live}}" hint-placeholder-val="{{ false }}"><button class="ghost sm" onClick="{{watch}}">Watch the agents</button></sc-if>
+          <sc-if value="{{o.open}}" hint-placeholder-val="{{ true }}"><button class="ghost sm" onClick="{{o.decline}}">Decline</button><button class="ghost sm" onClick="{{o.counter}}">Ask Zain to counter</button><button class="btn sm" onClick="{{o.accept}}">Accept</button></sc-if>
+          <sc-if value="{{o.done}}" hint-placeholder-val="{{ false }}"><span class="{{o.resCls}}">{{o.result}}</span></sc-if>
+        </div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_briefs}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><div class="seg"><sc-for list="{{bf}}" as="f" hint-placeholder-count="4"><button class="{{f.cls}}" onClick="{{f.pick}}">{{f.label}}</button></sc-for></div><span class="sub">38 open brand requests · ranked by how well you fit · Zain pitches for you</span></div>
+  <div class="stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 16px">
+    <sc-for list="{{briefs}}" as="b" hint-placeholder-count="6">
+      <article class="card lift" style="display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><div style="display: flex; gap: 10px; align-items: center"><span style="{{b.logo}}">{{b.ini}}</span><b>{{b.brand}}</b></div><span class="chip ai">{{b.fit}} fit</span></div>
+        <h3 class="h3" style="margin: 0; font-size: 17px">{{b.title}}</h3>
+        <div class="sub" style="font-size: 13px">{{b.what}}</div>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip">{{b.type}}</span><span class="chip">{{b.budget}}</span><span class="chip">{{b.when}}</span></div>
+        <button class="{{b.btnCls}}" onClick="{{b.pitch}}" style="margin-top: auto">{{b.btn}}</button>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_log}}" hint-placeholder-val="{{ false }}">
+  <section class="card">
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><div><h2 class="h2">Nile Roast · Ramadan Reels</h2><div class="sub" style="margin-top: 4px">Agent-to-agent negotiation, in plain words. 3 rounds, 14 minutes.</div></div><span class="chip ok">Agreed · EGP 6,500</span></div>
+    <div class="stagger" style="display: flex; flex-direction: column; gap: 12px; margin-top: 18px">
+      <sc-for list="{{log}}" as="m" hint-placeholder-count="6">
+        <div style="{{m.row}}"><div style="{{m.bubble}}"><div class="mono" style="{{m.whoStyle}}">{{m.who}}</div><div style="font-size: 14px; line-height: 1.55; margin-top: 4px">{{m.text}}</div></div></div>
+      </sc-for>
+    </div>
+  </section>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'offers', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'mgr';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['nile|roast|accept', 'Nile Roast’s offer is 18% over your floor, inside every rule, and they plan to boost it, which usually brings rebookings. I recommend accepting.'], ['brew lab|counter', 'Brew Lab is at EGP 4,900 after round 2. I refused their exclusivity. If they reach 5,200 I will accept for you; otherwise I will close at 4,900 with organic only.'], ['', 'You have 3 live offers worth EGP 15,000. One needs your OK today (Nile Roast). I also pitched you to 2 open briefs that match your coffee series.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["offers", "Brands came to you"], ["briefs", "Brand requests"], ["log", "Negotiation log"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Should I accept Nile Roast?', 'Where is Brew Lab at?', 'Find me more coffee briefs'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const st = S.st || {};
+    const O = [['NR', 'Nile Roast Coffee', 'Agreed · needs your OK', 'ok', '94%', '2 Reels + 3 Stories for the Ramadan blend launch', 'Your coffee taste tests are their best-performing content; they asked for you first.', 'EGP 6,500', '+18% over your floor', 'Paid ads 3 months, Egypt', 'Opened at EGP 5,000. I countered at 7,200; we met at 6,500 with 3-month rights instead of 6.', 'Jan 28', '#1d4b3c,#f2c879'],
+      ['BL', 'Brew Lab', 'Negotiating · round 2', 'ai', '88%', '1 V60 tutorial Reel + raw footage', 'Fits your brewing series. Their first offer was below your floor.', 'EGP 4,900', '+9% over your floor', 'Organic only', 'They offered 3,800 with a 60-day exclusivity. I refused exclusivity and asked 5,200.', 'Feb 3', '#6cc7ff,#b9a6ff'],
+      ['HK', 'Hekaya Kitchenware', 'New offer', 'warn', '81%', 'UGC video, no posting: 3 hooks', 'Kitchen category is on your yes list. Quick shoot from home.', 'EGP 3,600', '+12% over your floor', 'Paid ads 6 months', 'New this morning. Inside all your rules; I can accept for you or counter for rights.', 'Feb 6', '#ff9b6b,#ffc857'],
+      ['GL', 'Glow Lab Skincare', 'Declined by Zain', 'bad', '—', '3 Reels for a serum launch', 'Skincare is on your never list.', 'EGP 12,000', '', '', 'Declined politely and kept the door open for their coffee bar brand.', '—', '#ff7a9c,#b9a6ff']];
+    const offers = O.map(([ini, brand, status, k, fit, what, why, price, vsFloor, rights, nego, due, g], j) => { const r = st[j]; return {
+      ini, brand, status: r === 'acc' ? 'Accepted' : r === 'dec' ? 'Declined' : r === 'ctr' ? 'Zain is countering' : status, stCls: 'chip ' + (r === 'acc' ? 'ok' : r ? 'warn' : k), fit, what, why, price, vsFloor, rights, nego, due,
+      live: j === 0, box: k === 'bad' ? 'opacity:.6' : '', logo: 'flex:none;width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#1a0b04;background:linear-gradient(135deg,' + g + ')',
+      open: k !== 'bad' && !r, done: k === 'bad' || !!r, result: k === 'bad' ? 'Handled by Zain' : r === 'acc' ? 'Accepted · contract on its way' : r === 'dec' ? 'Declined' : 'Counter sent', resCls: r === 'acc' ? 'chip ok' : 'chip',
+      accept: () => this.setState({ st: { ...st, [j]: 'acc' } }), decline: () => this.setState({ st: { ...st, [j]: 'dec' } }), counter: () => this.setState({ st: { ...st, [j]: 'ctr' } }) }; });
+    const bfs = ['All', 'UGC', 'Influencer', 'Photo'];
+    const bfv = S.bf || 'All';
+    const pit = S.pit || {};
+    const B = [['TR', 'Tribe Coffee', 'Cold brew summer drop', 'Short taste-reaction videos for a new cold brew.', 'UGC', 'EGP 3k to 5k', 'Starts Mar 1', '91%', '#7ee8c1,#6cc7ff'], ['ZA', 'Zahra Bakery', 'Suhoor at home', 'Suhoor table setups with their pastries.', 'Influencer', 'EGP 5k to 8k', 'Feb 20 to Mar 10', '89%', '#ffc857,#ff9b6b'], ['MK', 'Maktaba Books', 'Morning reading routines', 'Cozy reading-and-coffee Reels.', 'Influencer', 'EGP 4k to 6k', 'Feb', '78%', '#b9a6ff,#ff7a9c'], ['NS', 'Nest Home', 'Kitchen corner makeover', '10 styled photos of a coffee corner.', 'Photo', 'EGP 2.5k to 4k', 'Feb 15', '84%', '#d7f06a,#7ee8c1'], ['KA', 'Kahwa App', 'App walkthrough', 'Screen-record plus voice-over, Arabic.', 'UGC', 'EGP 2k to 3k', 'Rolling', '72%', '#6cc7ff,#ffd9a0'], ['DL', 'Dalia Dates', 'Ramadan gift boxes', 'Unboxing and gifting Reels.', 'Influencer', 'EGP 6k to 9k', 'Feb 18', '86%', '#ff9b6b,#ffd9a0']];
+    const briefs = B.filter(b => bfv === 'All' || b[4] === bfv).map(([ini, brand, title, what, type, budget, when, fit, g]) => ({ ini, brand, title, what, type, budget, when, fit,
+      logo: 'width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:#1a0b04;background:linear-gradient(135deg,' + g + ')',
+      btn: pit[brand] ? 'Zain sent your pitch' : 'Let Zain pitch you', btnCls: pit[brand] ? 'chip ok' : 'btn sm', pitch: () => this.setState({ pit: { ...pit, [brand]: true } }) }));
+    const L = [['b', 'Nile Roast · Talent agent', 'Offer: 2 Reels + 3 Stories, Ramadan blend, EGP 5,000, paid rights 6 months.'], ['z', 'Zain · for Mariam', 'Mariam’s floor for this package with paid rights is EGP 5,500. Six months of paid rights is above her standard; I can offer 3 months. Counter: EGP 7,200.'], ['b', 'Nile Roast · Talent agent', 'Budget cap for this creator tier is EGP 6,500. We accept 3 months of rights.'], ['z', 'Zain · for Mariam', 'EGP 6,500 with 3 months of paid rights in Egypt, 1 revision, delivery by Jan 28. Escrow funded before production.'], ['b', 'Nile Roast · Talent agent', 'Agreed. Sending to our founder for confirmation.'], ['z', 'Zain · to Mariam', 'This is 18% over your floor and inside every rule. I recommend accepting.']];
+    const log = L.map(([w, who, text]) => ({ who, text, row: 'display:flex;justify-content:' + (w === 'z' ? 'flex-end' : 'flex-start'),
+      bubble: 'max-width:620px;padding:12px 16px;border-radius:16px;' + (w === 'z' ? 'background:rgba(255,107,61,.12);border:1px solid rgba(255,107,61,.3)' : 'background:rgba(255,244,230,.04);border:1px solid rgba(255,236,214,.1)'),
+      whoStyle: 'color:' + (w === 'z' ? '#ff9b6b' : '#b3aa9c') }));
+    const out = { toBriefs: () => this.setState({ tab: 'briefs' }), watch: () => PR.onOpen && PR.onOpen('A2A', 'approve'), offers, briefs, bf: bfs.map(l => ({ label: l, cls: bfv === l ? 'on' : '', pick: () => this.setState({ bf: l }) })), log };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Services and profile</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="/_blob/94ba126ce28e5d4108a2e13e3fe2c5f7">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#05050a}
+a{color:inherit}a:hover{color:#fff}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><div class="aurora"><i></i><i></i><i></i></div><div class="noise"></div></sc-if>
+<div class="sheet-wrap" style="position: relative; z-index: 1; padding: 30px 28px 56px">
+<div class="sheet" style="max-width: 1320px; margin: 0 auto; border-radius: 28px; background: rgba(20,16,13,.94); border: 1px solid rgba(255,236,214,.12); box-shadow: 0 40px 120px rgba(0,0,0,.6)">
+<div class="sheet-head" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 26px; border-bottom: 1px solid rgba(255,236,214,.08); position: sticky; top: 0; z-index: 5; background: rgba(20,16,13,.86); backdrop-filter: blur(18px); border-radius: 28px 28px 0 0">
+    <div style="display: flex; align-items: center; gap: 14px"><span style="width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,107,61,.12); border: 1px solid rgba(255,107,61,.3); color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></svg></span><span style="font-size: 17px; font-weight: 800">Services and profile</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><span class="chip brandchip" style="display: flex; gap: 8px; align-items: center"><span style="width: 18px; height: 18px; border-radius: 50%; background: linear-gradient(135deg,#ffc857,#ff7a9c); color: #1a0b04; font-size: 8px; font-weight: 800; display: flex; align-items: center; justify-content: center">MA</span>Mariam Adel · Creator</span>
+      <sc-if value="{{embedded}}" hint-placeholder-val="{{ true }}"><button class="icb" onClick="{{closeSheet}}" aria-label="Close and go back home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if>
+      <sc-if value="{{standalone}}" hint-placeholder-val="{{ false }}"><button type="button" aria-label="Close and go back home" class="lnk icb" onClick="{{nav_Main}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></sc-if></div>
+  </div>
+<div class="sheet-body" style="padding: 32px 38px 46px">
+<section style="display: flex; gap: 28px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin: 0 0 22px">
+  <div style="flex: 1 1 520px; min-width: 0">
+    <div class="eyebrow">03 · Services and profile</div>
+    <h1 class="display mod-h1" style="margin: 10px 0 0; font-size: 50px; line-height: 1.05; font-weight: 700">Services and profile</h1>
+    <p class="mod-sub" style="margin: 14px 0 0; font-size: 17px; line-height: 1.55; color: #d4ccc0; max-width: 640px">What you sell and how brands see you: packages, add-ons, availability, your profile and portfolio, and your booking page. The Sales scout keeps it current and pitches it.</p>
+  </div>
+  <div class="card hl agent-card" style="flex: 0 1 430px; min-width: 300px; padding: 18px; animation-delay: .1s">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,236,214,.2)">
+      <div style="flex: 1; min-width: 0"><button type="button" class="lnk" style="font-weight: 800; font-size: 16px" onClick="{{nav_CrAgentProfile}}">Zain and the team <span style="font-size: 12px; color: #ff9b6b; font-weight: 700">Profile →</span></button><div style="display: flex; align-items: center; gap: 7px; font-size: 12px; color: #d4ccc0; margin-top: 3px"><span class="dot pulse" style="background: #7ee8c1"></span>Sales scout pitched your packages 14 times this week</div></div>
+      <span class="chip ai">Co-pilot</span>
+    </div>
+    <button class="btn sm" onClick="{{talk}}" style="width: 100%; margin-top: 12px">Talk to Zain and the team</button>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">4</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Packages on</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">9</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Booking requests</div></div><div class="inset" style="padding: 10px 12px"><div class="num" style="font-size: 18px">6</div><div style="font-size: 11px; color: #b3aa9c; font-weight: 600">Free days</div></div></div>
+  </div>
+</section>
+<div class="gl"><div class="gl-in" style="padding: 8px 8px 8px 16px; display: flex; align-items: center; gap: 12px">
+  <span style="color: #ff9b6b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span>
+  <label class="sr" for="ask">Ask the agent</label>
+  <input id="ask" value="{{askDraft}}" onChange="{{askType}}" onKeyDown="{{askKey}}" placeholder="Ask the team, e.g. “Should I add a monthly package?”" style="flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: #fff; font: 600 15px 'Manrope',sans-serif; padding: 8px 0">
+  <button class="btn sm" onClick="{{askSend}}">Ask</button>
+</div></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px">
+  <sc-for list="{{askChips}}" as="c" hint-placeholder-count="3"><button class="ghost sm" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<sc-if value="{{askBusy}}" hint-placeholder-val="{{ false }}"><div class="sub" style="margin-top: 12px">Zain and the team is thinking…</div></sc-if>
+<sc-if value="{{askShow}}" hint-placeholder-val="{{ false }}">
+  <div class="card hl" style="margin-top: 12px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px"><img src="/_blob/a37a1e7d9a79be8da233ed397847fa2a" alt="" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover; flex: none"><div style="font-size: 15px; line-height: 1.55">{{askReply}}</div></div>
+</sc-if>
+<div class="tabs" role="tablist" style="margin: 28px 0 22px">
+  <sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><button role="tab" class="tab {{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button></sc-for>
+</div>
+
+<sc-if value="{{tab_packages}}" hint-placeholder-val="{{ true }}">
+  <div class="card hl" style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; padding: 16px 18px"><span class="chip ai">Built by the Sales scout</span><span style="flex: 1 1 300px; font-size: 14px">Your packages are what brands and their agents can book directly. Prices come from your floor rates and what similar creators charge; change anything.</span><button class="btn sm" onClick="{{addPkg}}">{{addLabel}}</button></div>
+  <div class="stagger" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 16px">
+    <sc-for list="{{pkgs}}" as="p" hint-placeholder-count="6">
+      <article class="card lift" style="display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span class="chip">{{p.kind}}</span><button class="tg {{p.cls}}" onClick="{{p.toggle}}" aria-label="Offer {{p.name}}"><span></span></button></div>
+        <h3 class="h3" style="margin: 0; font-size: 18px">{{p.name}}</h3>
+        <div class="sub" style="font-size: 13px">{{p.inc}}</div>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip">{{p.time}}</span><span class="chip">{{p.rev}}</span></div>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: auto; gap: 10px"><div><div class="num" style="font-size: 22px">{{p.price}}</div><div style="font-size: 12px; font-weight: 800; color: #9cf0cf">{{p.booked}}</div></div><span class="sub" style="font-size: 12px; text-align: right">{{p.state}}</span></div>
+      </article>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_addons}}" hint-placeholder-val="{{ false }}">
+  <div class="sub" style="margin-bottom: 14px">Extras brands can add to any package. Zain uses these as trade-offs when negotiating, for example less rights for a lower price.</div>
+  <div style="display: flex; flex-direction: column; gap: 8px">
+    <sc-for list="{{addons}}" as="a" hint-placeholder-count="6"><div class="card" style="display: flex; gap: 14px; align-items: center; padding: 14px 18px; flex-wrap: wrap"><div style="flex: 1 1 260px"><b>{{a.name}}</b><div class="sub" style="font-size: 13px">{{a.note}}</div></div><span class="num" style="font-size: 16px">{{a.price}}</span><button class="tg {{a.cls}}" onClick="{{a.toggle}}" aria-label="Offer {{a.name}}"><span></span></button></div></sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_avail}}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; gap: 12px; flex-wrap: wrap; font-size: 12px; color: #b3aa9c; margin-bottom: 12px"><span><span class="dot" style="background: #ff6b3d"></span> Booked</span><span><span class="dot" style="background: #ffc857"></span> Shoot day</span><span><span class="dot" style="background: #7ee8c1"></span> Free to book</span><span><span class="dot" style="background: #4a4038"></span> Day off</span></div>
+  <section class="card scroll-x"><div style="min-width: 640px">
+    <div style="display: grid; grid-template-columns: 90px repeat(7, minmax(0, 1fr)); gap: 6px; font-size: 11px; font-weight: 800; color: #8f877b; margin-bottom: 8px"><span></span><span>Sat</span><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+    <sc-for list="{{weeks}}" as="w" hint-placeholder-count="4"><div style="display: grid; grid-template-columns: 90px repeat(7, minmax(0, 1fr)); gap: 6px; margin-bottom: 6px; align-items: center"><span class="mono" style="color: #b3aa9c">{{w.label}}</span><sc-for list="{{w.days}}" as="d" hint-placeholder-count="7"><span style="{{d.s}}" title="{{d.t}}">{{d.n}}</span></sc-for></div></sc-for>
+  </div></section>
+  <div class="card" style="margin-top: 14px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap"><div style="flex: 1 1 300px"><b>6 free days in February</b><div class="sub" style="margin-top: 4px">The Sales scout is pitching you to Ramadan requests to fill them. Brands see free days on your storefront.</div></div><span class="chip ai">Synced with Google Calendar</span></div>
+</sc-if>
+
+
+<sc-if value="{{tab_preview}}" hint-placeholder-val="{{ true }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; align-items: start">
+    <section class="card" style="padding: 0; overflow: hidden">
+      <div style="height: 130px; background: linear-gradient(135deg,#3a2418,#ff9b6b 55%,#ffc857)"></div>
+      <div style="padding: 0 20px 20px; margin-top: -40px">
+        <span style="width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 800 26px 'Plus Jakarta Sans',sans-serif; color: #1a0b04; background: linear-gradient(135deg,#ffc857,#ff7a9c); border: 4px solid #17120f">MA</span>
+        <div style="display: flex; gap: 8px; align-items: center; margin-top: 10px; flex-wrap: wrap"><b style="font-size: 20px">Mariam Adel</b><span class="chip ok">Verified</span><span class="chip ai">Top 5% reliability</span></div>
+        <div class="sub" style="margin-top: 4px">Coffee, food and home rituals · Cairo · Arabic and English</div>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px"><div class="inset" style="padding: 10px"><div class="num" style="font-size: 18px">127k</div><div class="sub" style="font-size: 11px">followers</div></div><div class="inset" style="padding: 10px"><div class="num" style="font-size: 18px">98%</div><div class="sub" style="font-size: 11px">on time</div></div><div class="inset" style="padding: 10px"><div class="num" style="font-size: 18px">4.9</div><div class="sub" style="font-size: 11px">brand rating</div></div></div>
+        <div class="sub" style="margin-top: 12px; font-size: 12px">This is how brands and their agents see you.</div>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="h2">Your link</h2>
+      <div class="inset" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; margin-top: 12px"><span class="mono" style="color: #f6f1e9; text-transform: none">mavn.co/mariam.brews</span><button class="ghost sm" onClick="{{copy}}">{{copyLabel}}</button></div>
+      <div class="sub" style="margin-top: 10px">Put it in your bio. Brands that book through it get a first-deal credit, and you skip the platform fee on that deal.</div>
+      <h2 class="h2" style="margin-top: 22px">What you offer</h2>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px"><span class="chip">UGC creator</span><span class="chip">Influencer</span><span class="chip">Photographer</span><span class="chip">Arabic voice-over</span></div>
+      <h2 class="h2" style="margin-top: 22px">Public packages</h2>
+      <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 12px; font-size: 14px"><div class="inset" style="display: flex; justify-content: space-between; padding: 10px 12px"><span>Reel + 3 Stories</span><b>from EGP 6,000</b></div><div class="inset" style="display: flex; justify-content: space-between; padding: 10px 12px"><span>UGC pack, 3 hooks</span><b>from EGP 3,400</b></div><div class="inset" style="display: flex; justify-content: space-between; padding: 10px 12px"><span>Photo set, 10</span><b>from EGP 2,000</b></div></div>
+    </section>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_accounts}}" hint-placeholder-val="{{ false }}">
+  <div class="sub" style="margin-bottom: 14px">Stats come straight from the platforms, never typed in. That is what earns the verified badge.</div>
+  <div style="display: flex; flex-direction: column; gap: 10px">
+    <sc-for list="{{accts}}" as="a" hint-placeholder-count="4"><div class="card" style="display: flex; gap: 14px; align-items: center; padding: 16px 18px; flex-wrap: wrap"><div style="flex: 1 1 220px"><b>{{a.name}}</b><div class="sub" style="font-size: 13px">{{a.meta}}</div></div><span class="{{a.cls}}">{{a.st}}</span><button class="{{a.btnCls}}" onClick="{{a.go}}">{{a.btn}}</button></div></sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{tab_portfolio}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+    <sc-for list="{{port}}" as="p" hint-placeholder-count="8"><div class="card" style="padding: 0; overflow: hidden"><div style="{{p.tile}}"></div><div style="padding: 10px 12px"><div style="font-weight: 800; font-size: 13px">{{p.t}}</div><div class="sub" style="font-size: 11px">{{p.m}}</div></div></div></sc-for>
+  </div>
+  <div class="sub" style="margin-top: 12px">Zain picks the 8 posts that best match the brands looking at you, and updates them every week.</div>
+</sc-if>
+
+<sc-if value="{{tab_store}}" hint-placeholder-val="{{ false }}">
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; align-items: start">
+    <section class="card" style="padding: 0; overflow: hidden">
+      <div style="height: 110px; background: linear-gradient(135deg,#3a2418,#ff9b6b 55%,#ffc857)"></div>
+      <div style="padding: 0 20px 20px; margin-top: -34px">
+        <span style="width: 68px; height: 68px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 800 22px 'Plus Jakarta Sans',sans-serif; color: #1a0b04; background: linear-gradient(135deg,#ffc857,#ff7a9c); border: 4px solid #17120f">MA</span>
+        <div style="font-weight: 800; font-size: 18px; margin-top: 8px">Book Mariam Adel</div>
+        <div class="sub" style="font-size: 13px">Coffee and food creator · replies in under 1 hour via her agent</div>
+        <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 14px; font-size: 14px"><div class="inset" style="display: flex; justify-content: space-between; padding: 10px 12px"><span>Reel + 3 Stories</span><b>EGP 6,000</b></div><div class="inset" style="display: flex; justify-content: space-between; padding: 10px 12px"><span>UGC pack, 3 hooks</span><b>EGP 3,400</b></div><div class="inset" style="display: flex; justify-content: space-between; padding: 10px 12px"><span>Photo set, 10</span><b>EGP 2,000</b></div></div>
+        <div class="btn sm" style="margin-top: 14px; text-align: center">Request a booking</div>
+        <div class="sub" style="font-size: 11px; margin-top: 8px">Preview of your public storefront. Bookings go to Zain, then to you for approval.</div>
+      </div>
+    </section>
+    <section class="card">
+      <h2 class="h2">Where brands find you</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px">
+        <div class="inset" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 14px; gap: 10px"><span class="mono" style="text-transform: none; color: #f6f1e9">mavn.co/mariam.brews/book</span><button class="ghost sm" onClick="{{copy}}">{{copyLabel}}</button></div>
+        <div class="inset" style="padding: 12px 14px; font-size: 13px"><b>mavn marketplace</b><span class="sub"> · ranked in 41 brand searches this week</span></div>
+        <div class="inset" style="padding: 12px 14px; font-size: 13px"><b>Instagram and TikTok bio</b><span class="sub"> · 9 booking requests from your link this month</span></div>
+        <div class="inset" style="padding: 12px 14px; font-size: 13px"><b>Brand agents</b><span class="sub"> · your packages are readable by any brand’s agent on mavn</span></div>
+      </div>
+    </section>
+  </div>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onOpen":{"editor":null},"onChat":{"editor":null},"tab":{"editor":null},"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = Object.assign({ tab: p.tab || 'packages', askDraft: '', askReply: '', askBusy: false }, {});
+    this.agentKey = 'mgr';
+  }
+  ask(q) {
+    q = (q || '').trim();
+    if (!q) return;
+    const A = [['price|package|charge', 'Your Reel package is EGP 6,000, which is about the peer median. The Sales scout suggests adding a monthly content partner package: brands that rebook you every season would save time, and you would get steady income.'], ['', 'You offer 4 packages and 5 add-ons. They are visible on the mavn marketplace, on your booking link and to every brand agent. This month 9 booking requests came from your bio link.']];
+    const t = q.toLowerCase();
+    const hit = A.find(a => a[0] && new RegExp(a[0]).test(t)) || A[A.length - 1];
+    this.setState({ askDraft: '', askBusy: true, askReply: '' });
+    setTimeout(() => this.setState({ askBusy: false, askReply: hit[1] }), 900);
+  }
+  renderVals() {
+    const S = this.state;
+    const T = [["packages", "Packages"], ["addons", "Add-ons and rights"], ["avail", "Availability"], ["preview", "How brands see you"], ["portfolio", "Portfolio"], ["store", "Booking page"]];
+    const base = {
+      tabs: T.map(([id, label]) => ({ label, cls: S.tab === id ? 'on' : '', pick: () => this.setState({ tab: id }) })),
+      askDraft: S.askDraft, askBusy: S.askBusy, askShow: !!S.askReply, askReply: S.askReply,
+      askType: e => this.setState({ askDraft: e.target.value }),
+      askKey: e => { if (e.key === 'Enter') this.ask(this.state.askDraft); },
+      askSend: () => this.ask(this.state.askDraft),
+      askChips: ['Am I priced right?', 'Add a monthly package', 'Who booked me most?'].map(l => ({ label: l, pick: () => this.ask(l) }))
+    };
+    T.forEach(([id]) => { base['tab_' + id] = S.tab === id; });
+
+    const emb = !!this.props.onClose;
+    const PR = this.props;
+    const sheetBase = { embedded: emb, standalone: !emb,
+      rootStyle: emb ? 'position:relative' : 'position:relative;min-height:100vh;overflow:hidden;background:#0b0a09',
+      closeSheet: () => PR.onClose && PR.onClose(),
+      talk: () => PR.onChat && PR.onChat(this.agentKey || 'sana'),
+      openKit: () => PR.onOpen && PR.onOpen('Context', 'brand'),
+      openIntel: t => PR.onOpen && PR.onOpen('Intel', typeof t === 'string' ? t : '') };
+    ['Main', 'Context', 'Setup', 'Creators', 'CreatorProfile', 'Schedule', 'Media', 'Performance', 'Intel', 'Pipeline', 'Agent', 'CreatorHome', 'CrOffers', 'CrDeals', 'CrStore', 'CrEarn', 'CrGrowth', 'CrKit', 'CrAgent', 'CrServices', 'CrSetup', 'A2A', 'CrAgentProfile', 'Usage'].forEach(f => { sheetBase['nav_' + f] = () => PR.onOpen && PR.onOpen(f); });
+    Object.assign(base, sheetBase);
+
+    const pk = S.pk || {};
+    const P = [['Influencer', 'Reel + 3 Stories', 'One Reel on your page plus 3 Stories with link', '5 working days', '1 revision', 'EGP 6,000', '12 booked this year', 1], ['UGC', 'UGC pack, 3 hooks', '3 vertical videos for the brand’s ads, no posting', '4 working days', '2 revisions', 'EGP 3,400', '9 booked', 1], ['Photo', 'Photo set, 10', 'Styled product photos in your kitchen', '3 working days', '1 revision', 'EGP 2,000', '6 booked', 1], ['Voice', 'Arabic voice-over', 'Up to 60 seconds, Egyptian Arabic', '2 working days', '2 revisions', 'EGP 1,500', 'New', 1], ['Series', 'Monthly content partner', '2 Reels + 6 Stories a month, 3-month minimum', 'Ongoing', 'Planned monthly', 'EGP 14,000 / mo', 'Suggested by the Sales scout', 0], ['Live', 'Live tasting session', '30-minute Instagram Live with the brand', 'Book 2 weeks ahead', '—', 'EGP 4,500', 'New', 0]];
+    const pkgs = P.map(([kind, name, inc, time, rev, price, booked, on], j) => { const v = pk[j] !== undefined ? pk[j] : !!on; return { kind, name, inc, time, rev, price, booked, cls: v ? 'on' : 'off', state: v ? 'Offered' : 'Hidden', toggle: () => this.setState({ pk: { ...pk, [j]: !v } }) }; });
+    const ad = S.ad || {};
+    const A = [['Paid ad rights, 3 months', 'Brand can run your content as ads', '+50%', 1], ['Whitelisting', 'Brand runs ads from your account', '+EGP 2,000 / mo', 1], ['Raw footage', 'All unedited clips', '+EGP 800', 1], ['Rush delivery', 'Within 48 hours', '+30%', 1], ['Extra revision', 'One more round of changes', '+EGP 500', 1], ['Category exclusivity', 'No competing brand for 30 days', '+40%', 0]];
+    const addons = A.map(([name, note, price, on], j) => { const v = ad[j] !== undefined ? ad[j] : !!on; return { name, note, price, cls: v ? 'on' : 'off', toggle: () => this.setState({ ad: { ...ad, [j]: !v } }) }; });
+    const col = { b: '#ff6b3d', s: '#ffc857', f: '#7ee8c1', o: '#4a4038' };
+    const W = [['Jan 18', 'fffffbo', 18], ['Jan 25', 'sbbbffo', 25], ['Feb 1', 'ffbfsfo', 1], ['Feb 8', 'fbfffoo', 8]];
+    const weeks = W.map(([label, pat, d0]) => ({ label, days: pat.split('').map((c, i) => ({ n: '', t: { b: 'Booked', s: 'Shoot day', f: 'Free', o: 'Day off' }[c], s: 'height:34px;border-radius:9px;background:' + col[c] + (c === 'f' ? '33;border:1px solid ' + col[c] : '') })) }));
+    const kitOut = (() => {
+    const ART = {"pour": "radial-gradient(circle at 70% 22%,rgba(255,214,160,.95),rgba(255,214,160,0) 28%),radial-gradient(circle at 30% 72%,#a0612e,rgba(0,0,0,0) 55%),linear-gradient(170deg,#3a1f10,#120805)", "suhoor": "radial-gradient(circle at 76% 18%,#ffe9a8,rgba(0,0,0,0) 10%),radial-gradient(circle at 28% 82%,#7b3fa0,rgba(0,0,0,0) 55%),linear-gradient(180deg,#141a4a,#06061a)", "kitchen": "radial-gradient(circle at 22% 18%,#fff1d6,rgba(0,0,0,0) 40%),radial-gradient(circle at 80% 72%,#e9a46a,rgba(0,0,0,0) 50%),linear-gradient(160deg,#d98d5a,#5a2a14)", "mint": "radial-gradient(circle at 60% 28%,#bdf5df,rgba(0,0,0,0) 35%),radial-gradient(circle at 20% 85%,#7ee8c1,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1f6f5c,#0a2a22)", "rose": "radial-gradient(circle at 30% 28%,#ffd1e6,rgba(0,0,0,0) 35%),radial-gradient(circle at 80% 80%,#ff7a9c,rgba(0,0,0,0) 50%),linear-gradient(160deg,#7a1f4f,#2a0a1c)", "blue": "radial-gradient(circle at 70% 28%,#a7d8ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 25% 80%,#6cc7ff,rgba(0,0,0,0) 45%),linear-gradient(160deg,#1d4ed8,#0a1440)", "gold": "radial-gradient(circle at 50% 32%,#fff3c4,rgba(0,0,0,0) 30%),radial-gradient(circle at 80% 85%,#ffb547,rgba(0,0,0,0) 45%),linear-gradient(160deg,#c98a1b,#3d2205)", "violet": "radial-gradient(circle at 35% 28%,#d6f3ff,rgba(0,0,0,0) 35%),radial-gradient(circle at 78% 80%,#7ee8c1,rgba(0,0,0,0) 40%),linear-gradient(160deg,#0e7490,#062a33)", "latte": "radial-gradient(circle at 50% 45%,#f6e3c8 0%,#d8a878 18%,rgba(0,0,0,0) 34%),radial-gradient(circle at 50% 45%,#5a2d14 0%,rgba(0,0,0,0) 48%),linear-gradient(160deg,#2a160b,#0d0604)", "street": "radial-gradient(circle at 25% 25%,#ffd08a,rgba(0,0,0,0) 22%),radial-gradient(circle at 75% 35%,#ff7d5a,rgba(0,0,0,0) 25%),linear-gradient(170deg,#2b1a3a,#0b0714)"};
+    const cn = S.cn || {};
+    const accts = [['Instagram · @mariam.brews', '86.2k followers · insights connected', 1], ['TikTok · @mariambrews', '41.0k followers · insights connected', 1], ['YouTube', 'Adds long-form tutorials to your kit', 0], ['Snapchat', 'Adds Spotlight stats', 0]].map(([name, meta, on], j) => { const v = on || cn[j]; return { name, meta, st: v ? 'Verified' : 'Not connected', cls: v ? 'chip ok' : 'chip', btn: v ? 'Refresh' : 'Connect', btnCls: v ? 'ghost sm' : 'btn sm', go: () => this.setState({ cn: { ...cn, [j]: true } }) }; });
+    const P = [['pour', 'Taste test · Nile Roast', '640k views'], ['suhoor', 'Suhoor setup', '280k views'], ['latte', 'V60 in 60 seconds', '210k views'], ['gold', 'Gift box unboxing', '120k views'], ['pour', 'Cold brew at home', '96k views'], ['latte', 'Latte art fail', '88k views'], ['suhoor', 'Ramadan flat-lay', '75k views'], ['gold', 'Desk coffee routine', '61k views']];
+    const port = P.map(([a, t, m]) => ({ t, m, tile: 'aspect-ratio:4/5;background:' + ART[a] }));
+    const out = { accts, port, copy: () => this.setState({ cp: true }), copyLabel: S.cp ? 'Copied' : 'Copy' };
+    return out; })();
+    const out = { ...kitOut, pkgs, addons, weeks, addPkg: () => this.setState({ ap: true }), addLabel: S.ap ? 'Sales scout is drafting it' : 'Add a package', copy: () => this.setState({ cp: true }), copyLabel: S.cp ? 'Copied' : 'Copy' };
+    return Object.assign(base, out);
+  }
+}
+</script>
+</body>
+</html>
