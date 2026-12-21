@@ -1104,6 +1104,79 @@ body{background:#000}
 @media (max-width:760px){.lib-q{flex:1}.lib-q input{width:100%}.lib-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lib-d{top:auto;left:0;right:0;bottom:0;width:auto;height:88%;border-radius:24px 24px 0 0}.lib-d .frow{grid-template-columns:1fr}.srcb{display:none}}
 
 @media (max-width:760px){.hq.sl1 .actmin{left:8px;right:8px}.s1hi{top:162px}}
+
+/* ===== v10 ===== */
+.gc .top{position:static!important;left:auto;right:auto;top:auto;height:auto;z-index:auto;pointer-events:auto;gap:10px}
+/* slide 1: real construct in solo mode */
+.hq.sl1 .scene{opacity:1!important;pointer-events:auto!important;transform:none!important}
+.hq.sl1 .hcard{opacity:1;pointer-events:auto;transform:none}
+.s1stage{display:none}
+.s1{pointer-events:none}.s1 .s1next,.s1 .s1hi{pointer-events:auto}
+.s1hi{top:96px}.s1hi h1{font-size:clamp(19px,2vw,27px)!important;margin:4px 0 2px}.s1hi p{font-size:12.5px}.s1hi .mono{font-size:9.5px}
+@media (min-width:901px){.hq.sl2 .ctlbar{bottom:22px}.hq.sl2 .sdots{bottom:66px}}
+/* list view: figures */
+.lineup{display:none!important}
+.lineup2{position:absolute;left:0;right:0;top:120px;bottom:80px;z-index:3;display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,1vw,18px);padding:0 24px 36px;overflow-x:auto;overflow-y:visible;animation:fade .4s both}
+.lu2-floor{position:absolute;left:8%;right:8%;bottom:44px;height:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(110,75,255,.35),transparent);pointer-events:none}
+.lu2{position:relative;display:flex;flex-direction:column;align-items:center;flex:none;width:clamp(96px,9.5vw,136px);animation:rise .5s both}
+.lu2-fig{position:relative;padding:0;display:flex;align-items:flex-end;justify-content:center;height:min(48vh,400px);width:100%}
+.lu2-fig img{position:relative;height:100%;width:auto;max-width:none;object-fit:contain;filter:drop-shadow(0 18px 24px rgba(0,0,0,.55));transition:transform .35s cubic-bezier(.2,.9,.3,1.3),filter .3s}
+.lu2-glow{position:absolute;left:10%;right:10%;bottom:-6px;height:22px;border-radius:50%;background:radial-gradient(closest-side,var(--ac),transparent);opacity:.55}
+.lu2:hover .lu2-fig img{transform:translateY(-6px) scale(1.04);filter:drop-shadow(0 18px 24px rgba(0,0,0,.55)) drop-shadow(0 0 16px var(--ac))}
+.lu2-tag{position:relative;margin-top:12px;display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 8px;border-radius:8px;background:rgba(6,8,12,.86);border:1px solid color-mix(in srgb,var(--ac) 55%,transparent);box-shadow:0 0 14px -4px var(--ac);font-family:'JetBrains Mono',monospace;white-space:nowrap}
+.lu2-tag i{width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 8px var(--ac)}.lu2-tag b{font-size:12px;font-weight:600}
+.lu2-tag em{position:absolute;top:-9px;right:-10px;min-width:17px;height:17px;border-radius:9px;background:#FF6B3D;color:#fff;font-style:normal;font-size:9.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.hq.light .lu2-tag{background:#fff}
+.lu2-role{margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--ac) 70%,#fff);text-align:center;line-height:1.3}
+.hq.light .lu2-role{color:color-mix(in srgb,var(--ac) 70%,#000)}
+.lu2-card{position:absolute;left:50%;bottom:calc(100% - 120px);translate:-50% 8px;width:250px;padding:14px;border-radius:20px;z-index:12;opacity:0;pointer-events:none;transition:opacity .2s,translate .25s cubic-bezier(.2,.9,.3,1.3)}
+.lu2:hover .lu2-card,.lu2:focus-within .lu2-card{opacity:1;pointer-events:auto;translate:-50% 0}
+.lu2:first-of-type .lu2-card{left:0;translate:0 8px}.lu2:first-of-type:hover .lu2-card{translate:0 0}
+.lu2:last-of-type .lu2-card{left:auto;right:0;translate:0 8px}.lu2:last-of-type:hover .lu2-card{translate:0 0}
+.lu2-ch{display:flex;gap:10px;align-items:center}.lu2-ch img{width:42px;height:42px;border-radius:50%;object-fit:cover}.lu2-ch b{display:block;font-size:16px}.lu2-ch small{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;text-transform:uppercase}
+.lu2-card p{font-size:12.5px;line-height:1.5;color:var(--ink2);margin:10px 0 12px}
+.lu2-card .lu-c .b{flex:1;padding:0 8px;justify-content:center}
+@media (hover:none){.lu2-card{display:none}}
+@media (max-width:1100px){.lineup2{justify-content:flex-start}}
+@media (max-width:760px){.lineup2{top:140px;bottom:116px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:14px 6px;padding:8px 8px 20px;overflow-y:auto}.lu2{width:auto}.lu2-fig{height:22vh}.lu2-floor{display:none}.lu2-tag b{font-size:11px}.lu2-role{font-size:9px}}
+/* profile: full-height image, identity on the right */
+.apg{grid-template-columns:minmax(280px,38%) minmax(0,1fr)!important}
+.ap-hero{position:sticky;top:0;height:calc(100dvh - 150px);min-height:480px;display:block!important}
+.ap-hero .ph{height:100%!important;min-height:0}
+.ap-main>.ap-id{padding:4px 2px 6px}
+.ap-main>.ap-id h1{font-size:clamp(34px,4vw,52px);margin:6px 0 4px}
+.ap-main>.ap-id .lead{font-size:15px;max-width:640px}
+.ap-main>.ap-id .ctas .b{flex:none}
+.cnx-w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:center}
+.cnx{position:relative;height:280px}
+.cnx svg{position:absolute;inset:0;width:100%;height:100%}.cnx path{fill:none;stroke-linecap:round}
+.cnx-me{position:absolute;left:50%;top:50%;translate:-50% -50%;width:74px;height:74px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px var(--r1,#B46BFF),0 0 30px var(--r1,#B46BFF)}
+.cnx-me img{width:100%;height:100%;object-fit:cover}
+.cnx-n{position:absolute;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;width:110px;padding:4px;border-radius:12px}
+.cnx-n img{width:40px;height:40px;border-radius:50%;object-fit:cover}.cnx-n b{font-size:12px}.cnx-n small{font-size:10.5px;color:var(--mut);font-weight:600;line-height:1.25}
+.cnx-n:hover{background:var(--glass)}
+.cnx-l{display:flex;flex-direction:column;gap:2px}.cnx-l .mono{color:var(--mut);margin-bottom:4px}
+.cnx-l .ti{font-size:12.5px;padding:7px 0}.cnx-l .ti img{width:30px;height:30px}
+@media (max-width:1100px){.apg{grid-template-columns:1fr!important}.ap-hero{position:relative;height:420px;min-height:0}}
+@media (max-width:760px){.ap-hero{height:340px}.cnx-w{grid-template-columns:1fr}.cnx{height:250px}.cnx-n{width:84px}.cnx-n small{display:none}}
+/* library filters */
+.fbtn.sm{height:36px;padding:0 13px;font-size:12.5px}
+.lib-fp{margin-top:12px;padding:6px 16px 12px;animation:dropIn .2s both}
+.lib-fpf{display:flex;justify-content:flex-end;gap:8px;padding-top:10px;border-top:1px solid var(--line)}
+@media (max-width:760px){.lib-bar .sortw{flex:1}.lib-bar .sortw .sel{flex:1;min-width:0}}
+
+.ap-hero .ph{width:100%!important;max-width:none!important;border-right:0!important;border-bottom:0!important}
+.ap-hero .ph .cut{height:88%}
+@media (max-width:760px){.s1hi{top:150px!important}}
+
+.hq.lv .s2back{top:92px!important;bottom:auto!important;translate:none!important}
+.lu2-card{width:280px}.lu2-card .lu-c .b{font-size:11.5px}
+
+.ctop>.b,.ctop>.x{flex:none;position:relative;z-index:1}
+.ctop .sw{overflow-x:auto;overflow-y:hidden;touch-action:pan-x}
+@media (max-width:760px){.ctop{gap:8px;padding:10px 10px}.ctop .who div{display:none}}
+
+@media (max-width:760px){.s1hi{top:170px!important}.hq.lv .s2back{top:auto!important;bottom:112px!important}.lineup2{bottom:160px}}
 </style>
 </helmet>
 <div class="{{hqCls}}">
@@ -1118,9 +1191,11 @@ body{background:#000}
 </div>
 <sc-if value="{{isS2}}" hint-placeholder-val="{{ false }}"><button class="s2back glass" onClick="{{goLuna}}" aria-label="Back to Luna"><span class="s1arr l"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></span><img src="/_blob/34ab0e9f1d6a4502a492e6c642e824da" alt=""><b>Luna</b></button></sc-if>
 <div class="sdots"><button class="{{dot1}}" onClick="{{goLuna}}" aria-label="Luna"></button><button class="{{dot2}}" onClick="{{goTeam}}" aria-label="Team"></button></div>
-<sc-if value="{{showList}}" hint-placeholder-val="{{ false }}"><div class="lineup"><sc-for list="{{lineup}}" as="a" hint-placeholder-count="9"><div class="lu panel" style="{{a.st}}">
-  <button class="lu-ph" onClick="{{a.open}}" aria-label="{{a.openL}}"><span class="lu-bg" style="{{a.bg}}"></span><img src="{{a.cut}}" alt=""><sc-if value="{{a.hasN}}" hint-placeholder-val="{{ false }}"><em>{{a.n}}</em></sc-if></button>
-  <div class="lu-b"><b class="disp">{{a.name}}</b><span class="lu-r" style="{{a.rc}}">{{a.role}}</span><p>{{a.short}}</p><div class="lu-c"><button class="b lt sm" onClick="{{a.chat}}">Chat</button><button class="b sm" onClick="{{a.ws}}">Workspace</button></div></div></div></sc-for></div></sc-if>
+<sc-if value="{{showList}}" hint-placeholder-val="{{ false }}"><div class="lineup2"><span class="lu2-floor"></span><sc-for list="{{lineup}}" as="a" hint-placeholder-count="9"><div class="lu2" style="{{a.st}}">
+  <button class="lu2-fig" onClick="{{a.open}}" aria-label="{{a.openL}}"><span class="lu2-glow"></span><img src="{{a.cut}}" alt=""></button>
+  <span class="lu2-tag"><i></i><b>{{a.name}}</b><sc-if value="{{a.hasN}}" hint-placeholder-val="{{ false }}"><em>{{a.n}}</em></sc-if></span><span class="lu2-role">{{a.role}}</span>
+  <div class="lu2-card glass"><div class="lu2-ch"><img src="{{a.av}}" alt="" style="{{a.avSt}}"><div><b class="disp">{{a.name}}</b><small style="{{a.rc}}">{{a.role}}</small></div></div><p>{{a.short}}</p><div class="lu-c"><button class="b lt sm" onClick="{{a.open}}">Profile</button><button class="b lt sm" onClick="{{a.chat}}">Chat</button><button class="b sm" onClick="{{a.ws}}">Workspace</button></div></div>
+</div></sc-for></div></sc-if>
 <sc-if value="{{no3d}}" hint-placeholder-val="{{ false }}"><div class="fallback"><sc-for list="{{crew}}" as="c" hint-placeholder-count="11"><button class="panel" onClick="{{c.open}}"><img src="{{c.cut}}" alt=""><b>{{c.name}}</b><br><small>{{c.role}}</small></button></sc-for></div></sc-if>
 <sc-if value="{{hasHov}}" hint-placeholder-val="{{ false }}"><div class="hcard glass lum" ref="{{hcRef}}" onMouseEnter="{{hcIn}}" onMouseLeave="{{hcOut}}">
   <div class="h"><img src="{{hv.av}}" alt="" style="{{hv.ring}}"><div><b class="disp">{{hv.name}}</b><small>{{hv.role}}</small></div></div>
@@ -1174,18 +1249,21 @@ body{background:#000}
   <div class="body"><div class="wrap"><div class="apg">
     <div class="ap-hero panel" style="{{ag.heroSt}}">
       <div class="ph" style="{{ag.bgStyle}}" ref="{{phRef}}"><div class="ph-in" ref="{{phIn}}"><span class="ring1"></span><span class="ring2"></span><span class="alive"><img class="cut" src="{{ag.cut}}" alt=""></span></div><span class="orb" style="{{ag.orb1}}"></span><span class="orb" style="{{ag.orb2}}"></span></div>
+    </div>
+    <div class="ap-main">
       <div class="ap-id"><span class="mono" style="color: var(--mut)">{{ag.home}}</span><h1 class="disp">{{ag.name}}</h1><div class="ap-role" style="{{ag.roleSt}}">{{ag.role}}</div>
         <div class="chips"><span class="chip"><span class="dot" style="{{ag.dot}}"></span>{{ag.status}}</span><span class="chip">{{ag.mode}}</span></div>
         <p class="lead">{{ag.short}}</p>
         <div class="ctas"><button class="b co" style="{{ag.btn}}" onClick="{{goChat}}">{{ag.chatL}}<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="b lt" onClick="{{goWs}}">{{ag.wsL}}</button></div></div>
-    </div>
-    <div class="ap-main">
       <div class="panel ap-card"><h4 class="blk-t disp">What {{ag.name}} owns</h4><div class="own"><sc-for list="{{ag.own}}" as="o" hint-placeholder-count="4"><span class="own-i" style="{{o.st}}"><i></i>{{o.l}}</span></sc-for></div></div>
       <sc-if value="{{ag.hasKpi}}" hint-placeholder-val="{{ true }}"><div class="ap-kpis"><sc-for list="{{ag.kpis}}" as="k" hint-placeholder-count="3"><div class="panel ap-k"><span class="mono">{{k.label}}</span><b class="disp kpi-v">{{k.val}}</b><small>{{k.sub}}</small></div></sc-for></div></sc-if>
       <div class="ap-two">
         <div class="panel ap-card"><h4 class="blk-t disp">Working on now</h4><sc-for list="{{ag.now}}" as="r" hint-placeholder-count="3"><div class="ap-row"><span class="row-dot" style="{{r.dot}}"></span><div><b>{{r.title}}</b><small>{{r.meta}}</small></div><span class="pill" style="{{r.pill}}">{{r.tag}}</span></div></sc-for></div>
         <div class="panel ap-card"><h4 class="blk-t disp">Works closely with</h4><div class="collab"><sc-for list="{{ag.collab}}" as="c" hint-placeholder-count="3"><button class="cl" onClick="{{c.open}}"><img src="{{c.av}}" alt="" style="{{c.ring}}"><span><b>{{c.name}}</b><small>{{c.why}}</small></span></button></sc-for></div></div>
       </div>
+      <div class="panel ap-card"><h4 class="blk-t disp">Connections with the team</h4><div class="cnx-w"><div class="cnx"><svg viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true"><sc-for list="{{ag.cnx}}" as="c" hint-placeholder-count="5"><path d="{{c.d}}" stroke="{{c.col}}" class="hp0" vector-effect="non-scaling-stroke"></path><path d="{{c.d}}" stroke="{{c.col}}" class="hp1" style="{{c.anim}}" vector-effect="non-scaling-stroke"></path></sc-for></svg>
+        <span class="cnx-me" style="{{ag.ringStyle}}"><img src="{{ag.av}}" alt=""></span><sc-for list="{{ag.cnx}}" as="c" hint-placeholder-count="5"><button class="cnx-n" style="{{c.pos}}" onClick="{{c.open}}"><img src="{{c.av}}" alt="" style="{{c.ring}}"><b>{{c.name}}</b><small>{{c.l}}</small></button></sc-for></div>
+        <div class="cnx-l"><span class="mono">Recent hand-offs</span><sc-for list="{{ag.acts}}" as="x" hint-placeholder-count="4"><div class="ti"><img src="{{x.av}}" alt="" style="{{x.ring}}"><div>{{x.t}}<small>{{x.w}}</small></div></div></sc-for></div></div></div>
       <div class="panel ap-card"><h4 class="blk-t disp">Open the workspace</h4><div class="wsq"><sc-for list="{{ag.wsq}}" as="w" hint-placeholder-count="5"><button class="wsq-b" onClick="{{w.go}}"><b>{{w.label}}</b><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></sc-for></div></div>
       <div class="ap-two">
         <div class="panel ap-card"><h4 class="blk-t disp">About {{ag.name}}</h4><p class="ap-p">{{ag.background}}</p><p class="ap-p">{{ag.personality}}</p><div class="tags"><sc-for list="{{ag.skills}}" as="s" hint-placeholder-count="4"><em class="tg" style="{{ag.tagBg}}">{{s}}</em></sc-for></div></div>
@@ -1236,9 +1314,12 @@ body{background:#000}
 <sc-if value="{{b.isGantt}}" hint-placeholder-val="{{ false }}"><div class="panel gantt"><div class="gh"><span></span><sc-for list="{{b.weeks}}" as="w" hint-placeholder-count="4"><span class="mono">{{w}}</span></sc-for></div><sc-for list="{{b.grows}}" as="g" hint-placeholder-count="4"><div class="gr"><div class="gl"><b>{{g.label}}</b><small>{{g.sub}}</small></div><div class="gt"><span class="gbar" style="{{g.bar}}">{{g.label}}</span></div></div></sc-for></div></sc-if>
 <sc-if value="{{b.isLib}}" hint-placeholder-val="{{ false }}"><div class="lib">
   <div class="lib-bar"><div class="fl" style="margin: 0"><sc-for list="{{lib.kinds}}" as="f" hint-placeholder-count="6"><button class="{{f.cls}}" onClick="{{f.pick}}">{{f.l}}</button></sc-for></div><span class="sp"></span>
-    <label class="sortw"><span class="mono">Made by</span><select class="sel" value="{{lib.by}}" onChange="{{lib.bySet}}"><sc-for list="{{lib.byOpts}}" as="o" hint-placeholder-count="5"><option value="{{o}}">{{o}}</option></sc-for></select></label>
+    <label class="sortw"><span class="mono">Date</span><select class="sel" value="{{lib.dt}}" onChange="{{lib.dtSet}}"><option value="any">Any time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="month">This month</option></select></label>
+    <label class="sortw"><span class="mono">Sort</span><select class="sel" value="{{lib.so}}" onChange="{{lib.soSet}}"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="perf">Best performing</option><option value="az">A to Z</option></select></label>
+    <button class="{{lib.fbCls}}" onClick="{{lib.fpToggle}}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Filters</span><sc-if value="{{lib.hasF}}" hint-placeholder-val="{{ false }}"><i>{{lib.fN}}</i></sc-if></button>
     <div class="lib-q"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></span><input value="{{lib.q}}" onChange="{{lib.qSet}}" placeholder="Search titles and tags" aria-label="Search content"></div>
     <button class="b sm co" onClick="{{lib.upOpen}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Upload</button></div>
+  <sc-if value="{{lib.fp}}" hint-placeholder-val="{{ false }}"><div class="lib-fp panel"><sc-for list="{{lib.groups}}" as="g" hint-placeholder-count="4"><div class="fg"><span class="mono">{{g.label}}</span><div class="chipsel"><sc-for list="{{g.opts}}" as="o" hint-placeholder-count="4"><button class="{{o.cls}}" onClick="{{o.t}}">{{o.l}}</button></sc-for></div></div></sc-for><div class="lib-fpf"><button class="b lt sm" onClick="{{lib.fReset}}">Clear all</button><button class="b sm co" onClick="{{lib.fpToggle}}">{{lib.showL}}</button></div></div></sc-if>
   <div class="lib-n mono">{{lib.n}}</div>
   <div class="lib-g"><sc-for list="{{lib.items}}" as="x" hint-placeholder-count="8"><button class="lib-i panel" onClick="{{x.open}}"><span class="lib-ph"><span class="ph2" style="{{x.ph}}"><span class="phc"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3l3.5 6M21 12h-7M16.5 19.8L13 13.5M7.5 19.8L11 13.5M3 12h7M8.5 4.2L12 10"/></svg><em>{{x.cap2}}</em></span></span><span class="lib-k">{{x.kind}}</span></span><span class="lib-t"><b>{{x.t}}</b><small>{{x.meta}}</small><span class="lib-tags"><sc-for list="{{x.tags2}}" as="g" hint-placeholder-count="2"><i>#{{g}}</i></sc-for></span></span></button></sc-for></div>
   <sc-if value="{{lib.hasSel}}" hint-placeholder-val="{{ false }}"><div class="lib-scrim" onClick="{{lib.close}}"></div><aside class="lib-d" aria-label="Content details"><div class="fd-h"><b class="disp">{{lib.sel.t}}</b><button class="x" onClick="{{lib.close}}" aria-label="Close details"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -1365,9 +1446,12 @@ body{background:#000}
 <sc-if value="{{b.isGantt}}" hint-placeholder-val="{{ false }}"><div class="panel gantt"><div class="gh"><span></span><sc-for list="{{b.weeks}}" as="w" hint-placeholder-count="4"><span class="mono">{{w}}</span></sc-for></div><sc-for list="{{b.grows}}" as="g" hint-placeholder-count="4"><div class="gr"><div class="gl"><b>{{g.label}}</b><small>{{g.sub}}</small></div><div class="gt"><span class="gbar" style="{{g.bar}}">{{g.label}}</span></div></div></sc-for></div></sc-if>
 <sc-if value="{{b.isLib}}" hint-placeholder-val="{{ false }}"><div class="lib">
   <div class="lib-bar"><div class="fl" style="margin: 0"><sc-for list="{{lib.kinds}}" as="f" hint-placeholder-count="6"><button class="{{f.cls}}" onClick="{{f.pick}}">{{f.l}}</button></sc-for></div><span class="sp"></span>
-    <label class="sortw"><span class="mono">Made by</span><select class="sel" value="{{lib.by}}" onChange="{{lib.bySet}}"><sc-for list="{{lib.byOpts}}" as="o" hint-placeholder-count="5"><option value="{{o}}">{{o}}</option></sc-for></select></label>
+    <label class="sortw"><span class="mono">Date</span><select class="sel" value="{{lib.dt}}" onChange="{{lib.dtSet}}"><option value="any">Any time</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="month">This month</option></select></label>
+    <label class="sortw"><span class="mono">Sort</span><select class="sel" value="{{lib.so}}" onChange="{{lib.soSet}}"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="perf">Best performing</option><option value="az">A to Z</option></select></label>
+    <button class="{{lib.fbCls}}" onClick="{{lib.fpToggle}}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Filters</span><sc-if value="{{lib.hasF}}" hint-placeholder-val="{{ false }}"><i>{{lib.fN}}</i></sc-if></button>
     <div class="lib-q"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></span><input value="{{lib.q}}" onChange="{{lib.qSet}}" placeholder="Search titles and tags" aria-label="Search content"></div>
     <button class="b sm co" onClick="{{lib.upOpen}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Upload</button></div>
+  <sc-if value="{{lib.fp}}" hint-placeholder-val="{{ false }}"><div class="lib-fp panel"><sc-for list="{{lib.groups}}" as="g" hint-placeholder-count="4"><div class="fg"><span class="mono">{{g.label}}</span><div class="chipsel"><sc-for list="{{g.opts}}" as="o" hint-placeholder-count="4"><button class="{{o.cls}}" onClick="{{o.t}}">{{o.l}}</button></sc-for></div></div></sc-for><div class="lib-fpf"><button class="b lt sm" onClick="{{lib.fReset}}">Clear all</button><button class="b sm co" onClick="{{lib.fpToggle}}">{{lib.showL}}</button></div></div></sc-if>
   <div class="lib-n mono">{{lib.n}}</div>
   <div class="lib-g"><sc-for list="{{lib.items}}" as="x" hint-placeholder-count="8"><button class="lib-i panel" onClick="{{x.open}}"><span class="lib-ph"><span class="ph2" style="{{x.ph}}"><span class="phc"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3l3.5 6M21 12h-7M16.5 19.8L13 13.5M7.5 19.8L11 13.5M3 12h7M8.5 4.2L12 10"/></svg><em>{{x.cap2}}</em></span></span><span class="lib-k">{{x.kind}}</span></span><span class="lib-t"><b>{{x.t}}</b><small>{{x.meta}}</small><span class="lib-tags"><sc-for list="{{x.tags2}}" as="g" hint-placeholder-count="2"><i>#{{g}}</i></sc-for></span></span></button></sc-for></div>
   <sc-if value="{{lib.hasSel}}" hint-placeholder-val="{{ false }}"><div class="lib-scrim" onClick="{{lib.close}}"></div><aside class="lib-d" aria-label="Content details"><div class="fd-h"><b class="disp">{{lib.sel.t}}</b><button class="x" onClick="{{lib.close}}" aria-label="Close details"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -1532,6 +1616,17 @@ const INK = h => { const n = parseInt(h.slice(1), 16); const r = n >> 16, g = (n
 const FG = [['plat', 'Platform', ['Instagram', 'TikTok', 'Facebook', 'AI studio']], ['niche', 'Niche', ['Food and baking', 'Coffee', 'Lifestyle', 'Family', 'Comedy', 'AI content']], ['city', 'Based in', ['Cairo', 'Giza', 'Alexandria', 'Delta', 'Online']], ['size', 'Followers', ['Under 100k', '100k to 250k', '250k and up']], ['budget', 'Budget per post', ['Under EGP 1,000', 'EGP 1,000 to 2,500', 'EGP 2,500 to 5,000']], ['aud', 'Audience', ['Mostly women', 'Balanced', 'Mostly men']], ['fmt', 'Format', ['Reels', 'Stories', 'Long video', 'Photos']], ['lang', 'Language', ['Egyptian Arabic', 'English']]];
 const FT = [['verified', 'Verified only', 'Identity and stats checked by mavn'], ['real', 'Real audience over 90%', 'Fake and bot followers screened out'], ['ramadan', 'Open for Ramadan', 'Has dates free from 18 February']];
 const num = t => { const m = String(t).match(/([\d.]+)\s*k/i); return m ? parseFloat(m[1]) * 1000 : parseInt(String(t).replace(/\D/g, '')) || 0; };
+const LINKS = {
+  luna: [['nadia', 'Budget moves', 'Approved Nadia\'s EGP 6,000 move to winning Reels'], ['amara', 'Weekly numbers', 'Amara sent the weekly performance memo'], ['mika', 'Creative sign-off', 'Signed off Mika\'s Ramadan concept'], ['kai', 'Content plan', 'Agreed January\'s content themes with Kai'], ['malik', 'Creator spend', 'Approved Malik\'s offer to Omar Lens'], ['selin', 'PR priorities', 'Briefed Selin on the Zamalek opening']],
+  mika: [['adam', 'Briefs and reviews', 'Sent Adam the gift box shoot brief'], ['kai', 'Visual for posts', 'Approved Kai\'s gift guide layout'], ['luna', 'Direction sign-off', 'Luna signed off the Ramadan concept'], ['malik', 'Creator style guide', 'Shared the brand look with Malik\'s creators']],
+  kai: [['mika', 'Visuals', 'Got the carousel visuals from Mika'], ['adam', 'Content to schedule', 'Scheduled Adam\'s pour-over Reel for Thursday'], ['lina', 'Email and WhatsApp', 'Handed the New Year email to Lina'], ['amara', 'Best times', 'Amara updated the best posting times'], ['luna', 'Monthly plan', 'Luna approved January\'s calendar']],
+  amara: [['luna', 'Weekly memo', 'Sent Luna the weekly memo'], ['nadia', 'Ad results', 'Flagged an ad with frequency 3.8 to Nadia'], ['kai', 'Search topics', 'Gave Kai 5 article topics from search data'], ['selin', 'Competitor news', 'Told Selin about Roast Lab\'s new café']],
+  adam: [['mika', 'Briefs', 'Picked up Mika\'s gift box brief'], ['kai', 'Ready content', 'Delivered "Pour-over in 30s" v2 to Kai'], ['malik', 'Creator content review', 'Reviewed Omar Lens\'s first cut'], ['nadia', 'Ad sizes', 'Sent Nadia 6 banner sizes']],
+  nadia: [['luna', 'Budget approval', 'Asked Luna to move EGP 6,000 to Reels'], ['amara', 'Performance data', 'Got conversion data from Amara'], ['adam', 'Ad creative', 'Requested new cold brew banners from Adam'], ['malik', 'Creator ads', 'Boosted Omar Lens\'s Reel with Malik'], ['lina', 'Retargeting segments', 'Synced the basket-left segment with Lina']],
+  selin: [['luna', 'PR plan', 'Shared the Q1 PR plan with Luna'], ['mika', 'Event visuals', 'Asked Mika for tasting night visuals'], ['malik', 'Creator guests', 'Invited 6 of Malik\'s creators to the event'], ['amara', 'Share of voice', 'Got the share-of-voice report from Amara']],
+  malik: [['luna', 'Deal approval', 'Sent Luna the Omar Lens deal to approve'], ['adam', 'Content review', 'Passed creator drafts to Adam'], ['nadia', 'Paid boosts', 'Agreed ad rights with Nadia'], ['mika', 'Brand guide', 'Shared Mika\'s style guide with creators']],
+  lina: [['kai', 'Campaign copy', 'Got the New Year email copy from Kai'], ['nadia', 'Audiences', 'Shared the Gift buyers segment with Nadia'], ['amara', 'Customer insights', 'Sent Amara 40 DM themes from this week'], ['luna', 'Escalations', 'Escalated 1 complaint to Luna']]
+};
 const ini = n => n.split(' ').map(w => w[0]).slice(0, 2).join('');
 const ROLE2 = { luna: 'CMO', mika: 'Creative director', kai: 'Content lead', amara: 'Analyst', adam: 'Producer', nadia: 'Performance marketing', selin: 'Publicist', malik: 'Talent agent', lina: 'Community manager' };
 class Component extends DCLogic {
@@ -1606,7 +1701,7 @@ class Component extends DCLogic {
     const WORD = { luna: 'COMMAND', theo: 'STRATEGY', mika: 'BRAND', nadia: 'MEDIA', adam: 'CONTENT', priya: 'SCHEDULE', amara: 'INSIGHT', lina: 'COMMUNITY', kai: 'SEARCH', selin: 'PRESS', malik: 'TALENT' };
     const MED = 8.15, STAND = 6.35; const angM = a => angOf(a) + (a.k === 'luna' ? 0 : 0.26);
     // etched glass dial texture
-    const dialFn = L => (x) => {
+    const dialFn = (L, SO) => (x) => {
       const c = S / 2; x.clearRect(0, 0, S, S);
       x.fillStyle = (L ? 'rgba(255,255,255,0.86)' : 'rgba(20,21,28,0.78)'); x.beginPath(); x.arc(c, c, RAD * PU, 0, Math.PI * 2); x.fill();
       const ring = (r, a, w, dash) => { x.save(); x.strokeStyle = (L ? 'rgba(40,44,60,' : 'rgba(170,165,230,') + a + ')'; x.lineWidth = w; if (dash) x.setLineDash(dash); x.beginPath(); x.arc(c, c, r * PU, 0, Math.PI * 2); x.stroke(); x.restore(); };
@@ -1615,7 +1710,7 @@ class Component extends DCLogic {
       // ticks like a dial
       for (let i = 0; i < 360; i += 2) { const a = i * Math.PI / 180; const long = i % 10 === 0; const r1 = 10.35 * PU, r2 = (long ? 9.75 : 10.05) * PU; x.strokeStyle = (L ? 'rgba(40,44,60,' : 'rgba(170,165,230,') + (long ? 0.75 : 0.35) + ')'; x.lineWidth = long ? 2.4 : 1.4; x.beginPath(); x.moveTo(c + Math.cos(a) * r1, c + Math.sin(a) * r1); x.lineTo(c + Math.cos(a) * r2, c + Math.sin(a) * r2); x.stroke(); }
       x.font = '600 34px "JetBrains Mono", monospace'; x.textAlign = 'center'; x.textBaseline = 'middle';
-      D.agents.forEach(a => {
+      D.agents.forEach(a => { if (SO && a.k !== 'luna') return;
         const ang = angM(a); const col = a.col;
         if (a.k !== 'luna') {
           // spoke
@@ -1716,7 +1811,7 @@ class Component extends DCLogic {
       tl.load(a.cut, tx => { tx.encoding = T.sRGBEncoding; mat.map = tx; mat.needsUpdate = true; sp.userData.ar = tx.image.width / tx.image.height; });
       const sh = new T.Mesh(new T.PlaneGeometry(1.9, 0.9), new T.MeshBasicMaterial({ map: glowTex, color: 0x0b0e36, transparent: true, opacity: 0.55, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.set(sx, 0.03, sz); world.add(sh);
       const ring = new T.Mesh(new T.RingGeometry(0.62, 0.7, 60), new T.MeshBasicMaterial({ color: col, transparent: true, blending: ADD, depthWrite: false, opacity: 0.9 })); ring.rotation.x = -Math.PI / 2; ring.position.set(sx, 0.035, sz); world.add(ring);
-      anim.push(t => { const u = sp.userData; u.s += (u.tgt - u.s) * 0.15; const lift = (u.s - 1) * 1.6 + Math.sin(t * 1.8 + sx) * 0.04; sp.position.y = 0.02 + Math.max(0, lift); const ar = u.ar || 0.42; sp.scale.set(u.h * ar * u.s, u.h * u.s, 1); ring.scale.setScalar(u.s * (1 + Math.sin(t * 2 + sz) * 0.05)); ring.material.opacity = u.tgt > 1 ? 1 : 0.6; });
+      anim.push(t => { const u = sp.userData; u.s += (u.tgt - u.s) * 0.15; const lift = (u.s - 1) * 1.6 + Math.sin(t * 1.8 + sx) * 0.04; sp.position.y = 0.02 + Math.max(0, lift); u.base = (self.solo && u.k === 'luna') ? 3.5 : 1; sp.visible = !self.solo || u.k === 'luna'; const ar = u.ar || 0.42; sp.scale.set(u.h * ar * u.s * u.base, u.h * u.s * u.base, 1); ring.scale.setScalar(u.s * (1 + Math.sin(t * 2 + sz) * 0.05)); ring.material.opacity = u.tgt > 1 ? 1 : 0.6; });
     });
     // labels
     const ROLE = { luna: 'CMO', mika: 'Creative director', kai: 'Content lead', amara: 'Analyst', adam: 'Producer', nadia: 'Performance marketing', selin: 'Publicist', malik: 'Talent agent', lina: 'Community manager' };
@@ -1734,7 +1829,7 @@ class Component extends DCLogic {
       if (n) { const cx = W - 34; x.fillStyle = '#FF6B3D'; x.shadowColor = '#FF6B3D'; x.shadowBlur = 14; x.beginPath(); x.arc(cx, 30, 24, 0, Math.PI * 2); x.fill(); x.shadowBlur = 0; x.fillStyle = '#fff'; x.font = '800 30px "Plus Jakarta Sans", sans-serif'; x.textAlign = 'center'; x.fillText(String(n), cx, 32); }
       const tx = new T.CanvasTexture(cvs); tx.encoding = T.sRGBEncoding; tx.anisotropy = 4; return { tx, ar: W / Hh }; };
     sprites.slice().forEach(sp => { const a = D.agents.find(z => z.k === sp.userData.k); if (!a) return; const { tx, ar } = tagTex(a, 0); const m = new T.SpriteMaterial({ map: tx, transparent: true, depthWrite: false }); const tg = new T.Sprite(m); const th = 0.62; tg.scale.set(th * ar, th, 1); tg.renderOrder = 5; tg.userData = { k: a.k, a, th, owner: sp, tag: true }; world.add(tg); tags.push(tg); });
-    const placeTags = () => { const cl = world.worldToLocal(cam.position.clone()); tags.forEach(tg => { const o = tg.userData.owner; const dx = cl.x - o.position.x, dz = cl.z - o.position.z; const L = Math.hypot(dx, dz) || 1; tg.position.set(o.position.x + dx / L * 0.95, 0.42, o.position.z + dz / L * 0.95); tg.visible = self.state.hov !== tg.userData.k; }); };
+    const placeTags = () => { const cl = world.worldToLocal(cam.position.clone()); tags.forEach(tg => { const o = tg.userData.owner; const dx = cl.x - o.position.x, dz = cl.z - o.position.z; const L = Math.hypot(dx, dz) || 1; const sb = (self.solo && tg.userData.k === 'luna') ? 3.4 : 0.95; tg.position.set(o.position.x + dx / L * sb, 0.42, o.position.z + dz / L * sb); tg.visible = self.state.hov !== tg.userData.k && (!self.solo || tg.userData.k === 'luna'); }); };
     this.syncBadges = () => { const B = this.badges || {}; tags.forEach(tg => { const n = B[tg.userData.k] || 0; if (tg.userData.n === n) return; tg.userData.n = n; const { tx, ar } = tagTex(tg.userData.a, n); tg.material.map.dispose(); tg.material.map = tx; tg.material.needsUpdate = true; tg.scale.set(tg.userData.th * ar, tg.userData.th, 1); }); };
     this.syncBadges0 = () => { const B = this.badges || {}; Object.keys(lbls).forEach(k => { const em = lbls[k].querySelector('em'); const n = B[k] || 0; em.style.display = n ? 'flex' : 'none'; em.textContent = n; }); };
     mkLabels();
@@ -1742,14 +1837,21 @@ class Component extends DCLogic {
     const P0 = 0.47; let touched = false;
     const D0 = () => { const w = host.clientWidth || 1200, h = host.clientHeight || 800; const tv = Math.tan(cam.fov * Math.PI / 360); const asp = w / h; const F = (w < 760 || asp < 1) ? 0.96 : (w < 1100 ? 0.74 : 0.52); const dh = 11.3 / (F * tv * asp); const dv = (11 * Math.sin(P0) + 4.4) / (tv * 0.86); return Math.max(dh, w < 760 ? 0 : dv * 0.82); };
     const Y0 = Math.PI / 10;
-    const C = { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0, ty: 1.0 };
+    const DS = () => { const w = host.clientWidth || 1200, h = host.clientHeight || 800; const tv = Math.tan(cam.fov * Math.PI / 360); const asp = w / h; const F = (w < 760 || asp < 1) ? 0.72 : 0.32; return Math.max(7.1 / (F * tv * asp), (6.6 + 6.8 * Math.sin(0.3)) / (tv * (w < 760 ? 0.6 : 0.74))); };
+    const goal = () => { if (self.solo) Object.assign(G, { yaw: Y0, pitch: 0.3, dist: DS(), tx: 0, tz: 0, ty: 4.4 }); else Object.assign(G, { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0, ty: 1.0 }); };
+    const C = { yaw: Y0, pitch: self.solo ? 0.3 : P0, dist: self.solo ? DS() : D0(), tx: 0, tz: 0, ty: self.solo ? 4.6 : 1.0 };
     const G = Object.assign({}, C);
     const clampD = v => Math.min(110, Math.max(14, v));
-    this.theme3d = L => { self.light3d = L; const nt = cv(S, S, dialFn(L)); etch.material.map = nt; etch.material.needsUpdate = true; wordMs.forEach(w => { w.material.map = w.userData.tx[L ? 1 : 0]; w.material.needsUpdate = true; }); sweep.material.opacity = L ? 0.0 : 0.07; pts.visible = !L; dash.visible = !L; rimMat.color.set(L ? 0x8A90A0 : 0x9B8CFF); [lumA, lumB, lumC].forEach(m => { m.material.blending = L ? T.NormalBlending : ADD; m.material.needsUpdate = true; }); };
-    this.cam = { zoom: f => { touched = true; G.dist = clampD(G.dist * f); }, reset: () => { touched = false; Object.assign(G, { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0 }); } };
+    this.theme3d = L => { self.light3d = L; const nt = cv(S, S, dialFn(L, self.solo)); etch.material.map = nt; etch.material.needsUpdate = true; wordMs.forEach(w => { w.material.map = w.userData.tx[L ? 1 : 0]; w.material.needsUpdate = true; }); sweep.material.opacity = L ? 0.0 : 0.07; pts.visible = !L; dash.visible = !L; rimMat.color.set(L ? 0x8A90A0 : 0x9B8CFF); [lumA, lumB, lumC].forEach(m => { m.material.blending = L ? T.NormalBlending : ADD; m.material.needsUpdate = true; }); };
+    const soloHid = new Set();
+    const applySolo = () => { world.scale.setScalar(self.solo ? 0.62 : 1); const nt = cv(S, S, dialFn(!!self.light3d, self.solo)); etch.material.map.dispose(); etch.material.map = nt; etch.material.needsUpdate = true; if (!self.solo) { soloHid.forEach(o => { o.visible = true; }); soloHid.clear(); } };
+    this.soloTick = () => { if (!self.solo) return; world.children.forEach(ch => { const u = ch.userData || {}; if (u.k || u.tag) return; if (Math.hypot(ch.position.x, ch.position.z) > 3.2) { if (ch.visible) { ch.visible = false; soloHid.add(ch); } } }); };
+    this.scene3dMode = m => { const was = !!self.solo; self.solo = m === 'solo'; if (was !== self.solo) { touched = false; applySolo(); goal(); } };
+    if (self.solo) applySolo();
+    this.cam = { zoom: f => { touched = true; G.dist = clampD(G.dist * f); }, reset: () => { touched = false; goal(); } };
     const el = R.domElement; const ptr = new Map(); let st0 = null, moved = false, pinch = null, mode = 'rot';
     const ray = new T.Raycaster(); const nv = new T.Vector2();
-    const pick = (x, y) => { const r = el.getBoundingClientRect(); nv.set((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1); ray.setFromCamera(nv, cam); const h = ray.intersectObjects(sprites.concat(tags), false); return h.length ? h[0].object.userData.k : null; };
+    const pick = (x, y) => { const r = el.getBoundingClientRect(); nv.set((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1); ray.setFromCamera(nv, cam); const h = ray.intersectObjects(sprites.concat(tags).filter(o => o.visible), false); return h.length ? h[0].object.userData.k : null; };
     const down = e => { ptr.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (ptr.size === 1) { st0 = { x: e.clientX, y: e.clientY, yaw: G.yaw, pitch: G.pitch, tx: G.tx, tz: G.tz }; moved = false; mode = (e.button === 2 || e.shiftKey) ? 'pan' : 'rot'; } if (ptr.size === 2) { const [p1, p2] = [...ptr.values()]; pinch = { d: Math.hypot(p1.x - p2.x, p1.y - p2.y), dist: G.dist, mx: (p1.x + p2.x) / 2, my: (p1.y + p2.y) / 2, tx: G.tx, tz: G.tz }; } };
     const move = e => {
       if (!ptr.has(e.pointerId)) { if (e.pointerType === 'mouse' && !self.state.scr) { const k = pick(e.clientX, e.clientY); el.style.cursor = k ? 'pointer' : ''; if (k && k !== self.state.hov) self.setState({ hov: k }); if (!k && self.state.hov && !self.cardHover) { clearTimeout(self.hvT); self.hvT = setTimeout(() => { if (!self.cardHover) self.setState({ hov: null }); }, 450); } else clearTimeout(self.hvT); } return; }
@@ -1764,13 +1866,13 @@ class Component extends DCLogic {
     const ctx = e => e.preventDefault();
     el.addEventListener('pointerdown', down); window.addEventListener('pointermove', move); window.addEventListener('pointerup', up); window.addEventListener('pointercancel', up); el.addEventListener('wheel', wheel, { passive: false }); el.addEventListener('contextmenu', ctx);
     let wasMobile = mobile();
-    const ro = new ResizeObserver(() => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; R.setSize(w, h); cam.aspect = w / h; cam.fov = w < 760 ? 50 : (w < 1100 ? 40 : 34); cam.updateProjectionMatrix(); if (!touched) G.dist = D0(); wasMobile = mobile(); }); ro.observe(host);
+    const ro = new ResizeObserver(() => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; R.setSize(w, h); cam.aspect = w / h; cam.fov = w < 760 ? 50 : (w < 1100 ? 40 : 34); cam.updateProjectionMatrix(); if (!touched) goal(); wasMobile = mobile(); }); ro.observe(host);
     const v3 = new T.Vector3(); const clock = new T.Clock(); let raf = 0;
     const loop = () => {
       if (self.pause3d) { raf = requestAnimationFrame(loop); clock.getDelta(); return; }
       if (!Object.keys(lbls).length) mkLabels();
-      const dt = Math.min(0.05, clock.getDelta()); const t = clock.elapsedTime; placeTags();
-      ['yaw', 'pitch', 'dist', 'tx', 'tz'].forEach(k => { C[k] += (G[k] - C[k]) * 0.1; });
+      const dt = Math.min(0.05, clock.getDelta()); const t = clock.elapsedTime; placeTags(); if (self.soloTick) self.soloTick();
+      ['yaw', 'pitch', 'dist', 'tx', 'tz', 'ty'].forEach(k => { C[k] += (G[k] - C[k]) * 0.1; });
       world.rotation.y = C.yaw; facers.forEach(f => { f.rotation.y = -C.yaw; });
       cam.position.set(C.tx, C.ty + Math.sin(C.pitch) * C.dist, C.tz + Math.cos(C.pitch) * C.dist); cam.lookAt(C.tx, C.ty, C.tz);
       world.position.y = Math.sin(t * 0.6) * 0.15;
@@ -1779,7 +1881,7 @@ class Component extends DCLogic {
       const W0 = host.clientWidth, H0 = host.clientHeight;
       const want = (self.state.actOpen && W0 >= 1100) ? 165 : 0; C.vo = (C.vo || 0) + (want - (C.vo || 0)) * 0.08; if (Math.abs(C.vo) > 0.5) cam.setViewOffset(W0, H0, C.vo, 0, W0, H0); else cam.clearViewOffset();
       R.render(scene, cam);
-      const scr = sprites.map(sp => { const u = sp.userData; v3.copy(sp.position); world.localToWorld(v3); const depth = v3.distanceTo(cam.position); const b = v3.clone().project(cam); v3.y += u.h * u.s; const tp = v3.clone().project(cam); const ar = u.ar || 0.42; const hpx = ((tp.y - b.y) / 2) * H0 * -1; return { k: u.k, depth, x: (b.x + 1) / 2 * W0, yb: (1 - b.y) / 2 * H0, yt: (1 - tp.y) / 2 * H0, w: Math.abs(hpx) * ar }; });
+      const scr = sprites.map(sp => { const u = sp.userData; v3.copy(sp.position); world.localToWorld(v3); const depth = v3.distanceTo(cam.position); const b = v3.clone().project(cam); v3.y += u.h * u.s * (u.base || 1); const tp = v3.clone().project(cam); const ar = u.ar || 0.42; const hpx = ((tp.y - b.y) / 2) * H0 * -1; return { k: u.k, depth, x: (b.x + 1) / 2 * W0, yb: (1 - b.y) / 2 * H0, yt: (1 - tp.y) / 2 * H0, w: Math.abs(hpx) * ar }; });
       scr.forEach(o => { const lb = lbls[o.k]; if (!lb) return; const s = Math.max(0.62, Math.min(1.05, 38 / o.depth)) * (W0 < 760 ? 0.85 : 1); const lw = lb.offsetWidth * s, lh = lb.offsetHeight * s; const ka = AGM2[o.k]; let ang2 = ka ? angM(ka) + 0.3 : 0; let fr = MED; if (o.k === 'luna') { const cl = world.worldToLocal(cam.position.clone()); ang2 = Math.atan2(cl.z, cl.x); fr = 2.7; } v3.set(Math.cos(ang2) * fr, 0.05, Math.sin(ang2) * fr); world.localToWorld(v3); v3.project(cam); const lx = (v3.x + 1) / 2 * W0; const fy = (1 - v3.y) / 2 * H0; const hits = yy => scr.some(p => { if (p.k === o.k) return false; const headTop = p.yt - 4, headBot = p.yt + (p.yb - p.yt) * 0.3; return lx + lw / 2 > p.x - p.w * 0.5 && lx - lw / 2 < p.x + p.w * 0.5 && yy + lh > headTop && yy < headBot; }); const ly = fy - lh / 2;
         let hide = self.state.hov === o.k; const fade = scr.some(p => p.k !== o.k && p.depth < o.depth && lx + lw / 2 > p.x - p.w * 0.45 && lx - lw / 2 < p.x + p.w * 0.45 && ly + lh > p.yt && ly < p.yt + (p.yb - p.yt) * 0.3);
         lb.style.transform = 'translate(' + (lx - lb.offsetWidth / 2).toFixed(1) + 'px,' + (ly).toFixed(1) + 'px) scale(' + s.toFixed(3) + ')'; lb.style.opacity = hide ? '0' : (fade ? '0.5' : '1'); lb.style.pointerEvents = hide || fade ? 'none' : 'auto'; lb.style.zIndex = String(1000 - Math.round(o.depth * 10)); });
@@ -1833,9 +1935,20 @@ class Component extends DCLogic {
     const set = p => this.setState({ lib: Object.assign({}, this.state.lib || {}, p) });
     const tagsOf = it => (S.libTags || {})[it.id] || it.tags;
     const all = (S.libAdd || []).concat(D.library.map((x, i) => ({ id: 'l' + i, art: x[0], t: x[1], kind: x[2], by: x[3], date: x[4], camp: x[5], ch: x[6], perf: x[7], tags: x[8] })));
-    const BY = { Everyone: null, Adam: 'adam', Mika: 'mika', Kai: 'kai', Creators: 'malik', You: 'you' };
+    const BY = { Adam: 'adam', Mika: 'mika', Kai: 'kai', Creators: 'malik', You: 'you' };
+    const ago = d => { if (d === 'Today') return 0; const m = /(\d+) (\w+)/.exec(d || ''); if (!m) return 0; const mo = { Nov: 10, Dec: 11 }[m[2]]; return Math.round((new Date(2026, 11, 21) - new Date(2026, mo == null ? 11 : mo, +m[1])) / 864e5); };
+    const score = p => { const m = /([\d.]+)\s*k/.exec(p || ''); return m ? parseFloat(m[1]) * 1000 : (/(\d[\d,]*)/.exec(p || '') ? parseInt(/(\d[\d,]*)/.exec(p)[1].replace(/,/g, '')) : 0); };
+    const FF = L.ff || {}; const has = (g, v) => (FF[g] || []).indexOf(v) >= 0; const any = g => (FF[g] || []).length > 0;
     const q = L.q.trim().toLowerCase();
-    const list = all.filter(it => (L.f === 'All' || (L.f === 'Uploaded' ? it.by === 'you' : it.kind + 's' === L.f || it.kind === L.f)) && (!BY[L.by] || it.by === BY[L.by]) && (!q || (it.t + ' ' + tagsOf(it).join(' ')).toLowerCase().indexOf(q) >= 0));
+    const dt = L.dt || 'any', so = L.so || 'new';
+    const okDate = it => dt === 'any' || (dt === 'month' ? ago(it.date) <= 20 : ago(it.date) <= +dt);
+    const chans = it => (it.ch || '').split(/,\s*/);
+    const list = all.filter(it => (L.f === 'All' || (L.f === 'Uploaded' ? it.by === 'you' : it.kind + 's' === L.f || it.kind === L.f)) && okDate(it) && (!any('by') || FF.by.some(b => BY[b] === it.by)) && (!any('camp') || has('camp', it.camp)) && (!any('ch') || chans(it).some(c => has('ch', c))) && (!any('tag') || tagsOf(it).some(t => has('tag', t))) && (!q || (it.t + ' ' + tagsOf(it).join(' ')).toLowerCase().indexOf(q) >= 0))
+      .sort((p, r) => so === 'new' ? ago(p.date) - ago(r.date) : so === 'old' ? ago(r.date) - ago(p.date) : so === 'perf' ? score(r.perf) - score(p.perf) : p.t.localeCompare(r.t));
+    const uniq = arr => arr.filter((v, i) => v && arr.indexOf(v) === i);
+    const tg = (g, v) => () => { const f2 = Object.assign({}, FF); const cur = f2[g] || []; f2[g] = cur.indexOf(v) >= 0 ? cur.filter(z => z !== v) : cur.concat([v]); set({ ff: f2 }); };
+    const fN = Object.keys(FF).reduce((t, g) => t + (FF[g] || []).length, 0) + (dt !== 'any' ? 1 : 0);
+    const groups = [['by', 'Made by', Object.keys(BY)], ['camp', 'Campaign', uniq(all.map(it => it.camp))], ['ch', 'Channel', uniq([].concat(...all.map(chans)))], ['tag', 'Tags', uniq([].concat(...all.map(tagsOf))).slice(0, 18)]].map(([g, l, opts]) => ({ label: l, opts: opts.map(o => ({ l: o, cls: 'fc' + (has(g, o) ? ' on' : ''), t: tg(g, o) })) }));
     const who = k => k === 'you' ? 'You' : k === 'malik' ? 'Creator via Malik' : AGM[k].name;
     const sel = all.find(it => it.id === L.sel);
     const setTags = (id, tg) => { const lt = Object.assign({}, this.state.libTags || {}); lt[id] = tg; this.setState({ libTags: lt }); };
@@ -1843,7 +1956,7 @@ class Component extends DCLogic {
     const F = L.form; const addFTag = () => { const v = (L.fTag || '').trim().replace(/^#/, ''); if (!v) return; set({ form: Object.assign({}, F, { tags: F.tags.concat([v.toLowerCase()]) }), fTag: '' }); };
     const fset = k => e => { const o = {}; o[k] = e.target.value; set({ form: Object.assign({}, F, o) }); };
     return { kinds: ['All', 'Reels', 'Photos', 'Carousels', 'Stories', 'Uploaded'].map(l => ({ l, cls: 'fc' + (L.f === l ? ' on' : ''), pick: () => set({ f: l }) })),
-      by: L.by, byOpts: Object.keys(BY), bySet: e => set({ by: e.target.value }), q: L.q, qSet: e => set({ q: e.target.value }), n: list.length + ' of ' + all.length + ' pieces',
+      dt, dtSet: e => set({ dt: e.target.value }), so, soSet: e => set({ so: e.target.value }), fp: !!L.fp, fpToggle: () => set({ fp: !L.fp }), fbCls: 'fbtn sm' + (fN ? ' on' : ''), hasF: fN > 0, fN, groups, fReset: () => set({ ff: {}, dt: 'any' }), showL: 'Show ' + list.length, q: L.q, qSet: e => set({ q: e.target.value }), n: list.length + ' of ' + all.length + ' pieces',
       items: list.map(it => Object.assign({ t: it.t, kind: it.kind, meta: who(it.by) + ' · ' + it.date, tags2: tagsOf(it).slice(0, 3), open: () => set({ sel: it.id, tagDraft: '' }) }, PHS(it.art))),
       hasSel: !!sel, close: () => set({ sel: null }), tagDraft: L.tagDraft, tagSet: e => set({ tagDraft: e.target.value }), tagKey: e => { if (e.key === 'Enter') addTag(); },
       sel: sel ? Object.assign({ t: sel.t, rows: [['Type', sel.kind], ['Made by', who(sel.by)], ['Date', sel.date], ['Campaign', sel.camp], ['Channels', sel.ch], ['Performance', sel.perf]].concat(sel.rights ? [['Usage rights', sel.rights]] : []).concat(sel.notes ? [['Notes', sel.notes]] : []).map(r => ({ a: r[0], b: r[1] })), tags: tagsOf(sel).map(g => ({ l: g, rm: () => setTags(sel.id, tagsOf(sel).filter(z => z !== g)) })) }, PHS(sel.art)) : { t: '', rows: [], tags: [], ph: '', cap2: '' },
@@ -1972,7 +2085,7 @@ class Component extends DCLogic {
     const pend = NEEDS.filter(n => !S.done[n[0]]);
     const notifs = D.notifs.filter(n => !(n.k === 'malik' && S.done.omar) && !(n.k === 'nadia' && S.done.reels) && !(n.k === 'luna' && !pend.length));
     this.badges = { luna: pend.length, malik: S.done.omar ? 0 : 1, nadia: S.done.reels ? 0 : 1 };
-    this.pause3d = S.slide !== 2 || S.lv || !!S.scr;
+    this.pause3d = (S.slide === 2 && S.lv) || !!S.scr; if (this.scene3dMode) this.scene3dMode(S.slide === 2 ? 'team' : 'solo'); else this.solo = S.slide !== 2;
     if (this.syncBadges) this.syncBadges();
     const out = { lib: this.libView(this.state),
       sceneRef: this.sceneRef, labelsRef: this.labelsRef, hcRef: this.hcRef, phRef: this.phRef, phIn: this.phIn, chatRef: this.chatRef, no3d: S.no3d,
@@ -1984,7 +2097,7 @@ class Component extends DCLogic {
       lunaCut: AGM.luna.cut, greet: 'Good ' + (new Date().getHours() < 12 ? 'morning' : new Date().getHours() < 18 ? 'afternoon' : 'evening') + ', Karim',
       teamAvs: D.agents.filter(a => a.k !== 'luna').slice(0, 4).map(a => ({ av: a.av, st: 'background: ' + a.bg })),
       toggleList: () => this.setState({ lv: !S.lv, hov: null }), lvL: S.lv ? '◎ Disc' : '☰ List', showList: S.slide === 2 && S.lv,
-      lineup: D.agents.map((a, i) => { const n = (this.badges || {})[a.k] || 0; return { name: a.name, role: ROLE2[a.k], short: a.short, cut: a.cut, n, hasN: n > 0, openL: 'Open ' + a.name, st: 'animation-delay: ' + (i * 0.04) + 's; --ac: ' + a.col, bg: 'background: radial-gradient(70% 60% at 50% 70%, ' + a.col + '66, transparent 70%), linear-gradient(180deg, ' + a.col + '22, rgba(0,0,0,0))', rc: 'color: ' + a.col, open: () => this.open('profile', a.k), chat: () => this.open('chat', a.k), ws: () => this.open('ws', a.k) }; }),
+      lineup: D.agents.map((a, i) => { const n = (this.badges || {})[a.k] || 0; return { name: a.name, role: ROLE2[a.k], short: a.short, cut: a.cut, av: a.av, avSt: 'background: ' + a.bg + '; box-shadow: 0 0 0 2px ' + a.col, n, hasN: n > 0, openL: 'Open ' + a.name, st: 'animation-delay: ' + (i * 0.04) + 's; --ac: ' + a.col, bg: 'background: radial-gradient(70% 60% at 50% 70%, ' + a.col + '66, transparent 70%), linear-gradient(180deg, ' + a.col + '22, rgba(0,0,0,0))', rc: 'color: ' + a.col, open: () => this.open('profile', a.k), chat: () => this.open('chat', a.k), ws: () => this.open('ws', a.k) }; }),
       s1Ref: el => { if (!el || el.__sw) return; el.__sw = true; let x0 = null; el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true }); el.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (dx < -50) this.setState({ slide: 2 }); }, { passive: true }); }, thDark: S.light ? '' : 'on', thLight: S.light ? 'on' : '',
       setDark: () => this.setTheme(false), setLight: () => this.setTheme(true), ctlCls: 'ctlbar glass' + (S.actOpen ? ' shift' : ''),
       notifs: notifs.map(n => ({ t: n.t, m: n.m, av: AGM[n.k].av, ring: 'background: ' + AGM[n.k].bg, open: () => n.k === 'malik' ? this.open('market', 'malik', 'deals') : this.open('ws', n.k, n.tab) })),
@@ -2019,6 +2132,8 @@ class Component extends DCLogic {
       out.ag = { heroSt: '--ac: ' + a.col, roleSt: 'color: ' + a.col, own: (a.own || []).map((l, i) => ({ l, st: '--oc: ' + ['#4D8DFF', '#B46BFF', '#FF5CA8', '#FF9A3C', '#2EE6A0'][i % 5] })),
         hasKpi: !!kb, kpis: kb ? kb.items.slice(0, 3) : [], now: (rb ? rb.items : []).slice(0, 4).map(r => ({ title: r.title, meta: r.meta, tag: r.tag, dot: 'background: ' + (TONE2[r.tone] || '#6CC8FF') + '; color: ' + (TONE2[r.tone] || '#6CC8FF'), pill: 'background: ' + (TONE2[r.tone] || '#6CC8FF') + '26; color: ' + (TONE2[r.tone] || '#6CC8FF') })),
         collab: (COL[a.k] || []).map(k => ({ name: AGM[k].name, why: WHY[k], av: AGM[k].av, ring: 'background: ' + AGM[k].bg + '; box-shadow: 0 0 0 2px ' + AGM[k].col, open: () => this.open('profile', k) })),
+        cnx: (LINKS[a.k] || []).map((L, i, arr) => { const ang = -Math.PI / 2 + i * Math.PI * 2 / arr.length; const x = 200 + Math.cos(ang) * 150, y = 130 + Math.sin(ang) * 96; const o = AGM[L[0]]; return { name: o.name, l: L[1], av: o.av, col: o.col, ring: 'background: ' + o.bg + '; box-shadow: 0 0 0 2px ' + o.col + ', 0 0 14px ' + o.col, d: 'M200 130 L' + x.toFixed(0) + ' ' + y.toFixed(0), anim: 'animation-delay: ' + (-i * 0.3) + 's', pos: 'left: ' + (x / 4).toFixed(1) + '%; top: ' + (y / 2.6).toFixed(1) + '%', open: () => this.open('profile', L[0]) }; }),
+        acts: (LINKS[a.k] || []).map((L, i) => ({ t: L[2], w: ['12 min ago', '1 h ago', '3 h ago', 'Yesterday', '2 days ago', '3 days ago'][i % 6], av: AGM[L[0]].av, ring: 'background: ' + AGM[L[0]].bg + '; box-shadow: 0 0 0 2px ' + AGM[L[0]].col })),
         wsq: a.ws.map(w => ({ label: w.label, go: () => this.setState({ scr: { t: 'ws', k: a.k, tab: w.id } }) })),
         name: a.name, role: a.role, mode: a.mode, bld: a.bld, status: a.status, av: a.av, cut: a.cut, tile: a.tile, short: a.short, short2: ROLE2[a.k], chatL: 'Chat with ' + a.name, wsL: 'Open ' + a.name + "'s workspace", wsT: a.name + "'s workspace", home: (b['Age and home'] || '').replace(/^(\d+), /, '$1 · '),
         bgStyle: 'background: ' + a.col + '2e', ringStyle: 'background: ' + a.bg, dot: 'background: ' + a.col, dotSq: 'background: ' + a.col, tc: '--tc: ' + a.col, btn: 'background: ' + a.col + '; color: ' + a.ink + '; box-shadow: 0 8px 20px ' + a.col + '66',
