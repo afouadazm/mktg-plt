@@ -12,6 +12,17 @@ const INK = h => { const n = parseInt(h.slice(1), 16); const r = n >> 16, g = (n
 const FG = [['plat', 'Platform', ['Instagram', 'TikTok', 'Facebook', 'AI studio']], ['niche', 'Niche', ['Food and baking', 'Coffee', 'Lifestyle', 'Family', 'Comedy', 'AI content']], ['city', 'Based in', ['Cairo', 'Giza', 'Alexandria', 'Delta', 'Online']], ['size', 'Followers', ['Under 100k', '100k to 250k', '250k and up']], ['budget', 'Budget per post', ['Under EGP 1,000', 'EGP 1,000 to 2,500', 'EGP 2,500 to 5,000']], ['aud', 'Audience', ['Mostly women', 'Balanced', 'Mostly men']], ['fmt', 'Format', ['Reels', 'Stories', 'Long video', 'Photos']], ['lang', 'Language', ['Egyptian Arabic', 'English']]];
 const FT = [['verified', 'Verified only', 'Identity and stats checked by mavn'], ['real', 'Real audience over 90%', 'Fake and bot followers screened out'], ['ramadan', 'Open for Ramadan', 'Has dates free from 18 February']];
 const num = t => { const m = String(t).match(/([\d.]+)\s*k/i); return m ? parseFloat(m[1]) * 1000 : parseInt(String(t).replace(/\D/g, '')) || 0; };
+const LINKS = {
+  luna: [['nadia', 'Budget moves', 'Approved Nadia\'s EGP 6,000 move to winning Reels'], ['amara', 'Weekly numbers', 'Amara sent the weekly performance memo'], ['mika', 'Creative sign-off', 'Signed off Mika\'s Ramadan concept'], ['kai', 'Content plan', 'Agreed January\'s content themes with Kai'], ['malik', 'Creator spend', 'Approved Malik\'s offer to Omar Lens'], ['selin', 'PR priorities', 'Briefed Selin on the Zamalek opening']],
+  mika: [['adam', 'Briefs and reviews', 'Sent Adam the gift box shoot brief'], ['kai', 'Visual for posts', 'Approved Kai\'s gift guide layout'], ['luna', 'Direction sign-off', 'Luna signed off the Ramadan concept'], ['malik', 'Creator style guide', 'Shared the brand look with Malik\'s creators']],
+  kai: [['mika', 'Visuals', 'Got the carousel visuals from Mika'], ['adam', 'Content to schedule', 'Scheduled Adam\'s pour-over Reel for Thursday'], ['lina', 'Email and WhatsApp', 'Handed the New Year email to Lina'], ['amara', 'Best times', 'Amara updated the best posting times'], ['luna', 'Monthly plan', 'Luna approved January\'s calendar']],
+  amara: [['luna', 'Weekly memo', 'Sent Luna the weekly memo'], ['nadia', 'Ad results', 'Flagged an ad with frequency 3.8 to Nadia'], ['kai', 'Search topics', 'Gave Kai 5 article topics from search data'], ['selin', 'Competitor news', 'Told Selin about Roast Lab\'s new café']],
+  adam: [['mika', 'Briefs', 'Picked up Mika\'s gift box brief'], ['kai', 'Ready content', 'Delivered "Pour-over in 30s" v2 to Kai'], ['malik', 'Creator content review', 'Reviewed Omar Lens\'s first cut'], ['nadia', 'Ad sizes', 'Sent Nadia 6 banner sizes']],
+  nadia: [['luna', 'Budget approval', 'Asked Luna to move EGP 6,000 to Reels'], ['amara', 'Performance data', 'Got conversion data from Amara'], ['adam', 'Ad creative', 'Requested new cold brew banners from Adam'], ['malik', 'Creator ads', 'Boosted Omar Lens\'s Reel with Malik'], ['lina', 'Retargeting segments', 'Synced the basket-left segment with Lina']],
+  selin: [['luna', 'PR plan', 'Shared the Q1 PR plan with Luna'], ['mika', 'Event visuals', 'Asked Mika for tasting night visuals'], ['malik', 'Creator guests', 'Invited 6 of Malik\'s creators to the event'], ['amara', 'Share of voice', 'Got the share-of-voice report from Amara']],
+  malik: [['luna', 'Deal approval', 'Sent Luna the Omar Lens deal to approve'], ['adam', 'Content review', 'Passed creator drafts to Adam'], ['nadia', 'Paid boosts', 'Agreed ad rights with Nadia'], ['mika', 'Brand guide', 'Shared Mika\'s style guide with creators']],
+  lina: [['kai', 'Campaign copy', 'Got the New Year email copy from Kai'], ['nadia', 'Audiences', 'Shared the Gift buyers segment with Nadia'], ['amara', 'Customer insights', 'Sent Amara 40 DM themes from this week'], ['luna', 'Escalations', 'Escalated 1 complaint to Luna']]
+};
 const ini = n => n.split(' ').map(w => w[0]).slice(0, 2).join('');
 const ROLE2 = { luna: 'CMO', mika: 'Creative director', kai: 'Content lead', amara: 'Analyst', adam: 'Producer', nadia: 'Performance marketing', selin: 'Publicist', malik: 'Talent agent', lina: 'Community manager' };
 class Component extends DCLogic {
@@ -86,7 +97,7 @@ class Component extends DCLogic {
     const WORD = { luna: 'COMMAND', theo: 'STRATEGY', mika: 'BRAND', nadia: 'MEDIA', adam: 'CONTENT', priya: 'SCHEDULE', amara: 'INSIGHT', lina: 'COMMUNITY', kai: 'SEARCH', selin: 'PRESS', malik: 'TALENT' };
     const MED = 8.15, STAND = 6.35; const angM = a => angOf(a) + (a.k === 'luna' ? 0 : 0.26);
     // etched glass dial texture
-    const dialFn = L => (x) => {
+    const dialFn = (L, SO) => (x) => {
       const c = S / 2; x.clearRect(0, 0, S, S);
       x.fillStyle = (L ? 'rgba(255,255,255,0.86)' : 'rgba(20,21,28,0.78)'); x.beginPath(); x.arc(c, c, RAD * PU, 0, Math.PI * 2); x.fill();
       const ring = (r, a, w, dash) => { x.save(); x.strokeStyle = (L ? 'rgba(40,44,60,' : 'rgba(170,165,230,') + a + ')'; x.lineWidth = w; if (dash) x.setLineDash(dash); x.beginPath(); x.arc(c, c, r * PU, 0, Math.PI * 2); x.stroke(); x.restore(); };
@@ -95,7 +106,7 @@ class Component extends DCLogic {
       // ticks like a dial
       for (let i = 0; i < 360; i += 2) { const a = i * Math.PI / 180; const long = i % 10 === 0; const r1 = 10.35 * PU, r2 = (long ? 9.75 : 10.05) * PU; x.strokeStyle = (L ? 'rgba(40,44,60,' : 'rgba(170,165,230,') + (long ? 0.75 : 0.35) + ')'; x.lineWidth = long ? 2.4 : 1.4; x.beginPath(); x.moveTo(c + Math.cos(a) * r1, c + Math.sin(a) * r1); x.lineTo(c + Math.cos(a) * r2, c + Math.sin(a) * r2); x.stroke(); }
       x.font = '600 34px "JetBrains Mono", monospace'; x.textAlign = 'center'; x.textBaseline = 'middle';
-      D.agents.forEach(a => {
+      D.agents.forEach(a => { if (SO && a.k !== 'luna') return;
         const ang = angM(a); const col = a.col;
         if (a.k !== 'luna') {
           // spoke
@@ -196,7 +207,7 @@ class Component extends DCLogic {
       tl.load(a.cut, tx => { tx.encoding = T.sRGBEncoding; mat.map = tx; mat.needsUpdate = true; sp.userData.ar = tx.image.width / tx.image.height; });
       const sh = new T.Mesh(new T.PlaneGeometry(1.9, 0.9), new T.MeshBasicMaterial({ map: glowTex, color: 0x0b0e36, transparent: true, opacity: 0.55, depthWrite: false })); sh.rotation.x = -Math.PI / 2; sh.position.set(sx, 0.03, sz); world.add(sh);
       const ring = new T.Mesh(new T.RingGeometry(0.62, 0.7, 60), new T.MeshBasicMaterial({ color: col, transparent: true, blending: ADD, depthWrite: false, opacity: 0.9 })); ring.rotation.x = -Math.PI / 2; ring.position.set(sx, 0.035, sz); world.add(ring);
-      anim.push(t => { const u = sp.userData; u.s += (u.tgt - u.s) * 0.15; const lift = (u.s - 1) * 1.6 + Math.sin(t * 1.8 + sx) * 0.04; sp.position.y = 0.02 + Math.max(0, lift); const ar = u.ar || 0.42; sp.scale.set(u.h * ar * u.s, u.h * u.s, 1); ring.scale.setScalar(u.s * (1 + Math.sin(t * 2 + sz) * 0.05)); ring.material.opacity = u.tgt > 1 ? 1 : 0.6; });
+      anim.push(t => { const u = sp.userData; u.s += (u.tgt - u.s) * 0.15; const lift = (u.s - 1) * 1.6 + Math.sin(t * 1.8 + sx) * 0.04; sp.position.y = 0.02 + Math.max(0, lift); u.base = (self.solo && u.k === 'luna') ? 3.5 : 1; sp.visible = !self.solo || u.k === 'luna'; const ar = u.ar || 0.42; sp.scale.set(u.h * ar * u.s * u.base, u.h * u.s * u.base, 1); ring.scale.setScalar(u.s * (1 + Math.sin(t * 2 + sz) * 0.05)); ring.material.opacity = u.tgt > 1 ? 1 : 0.6; });
     });
     // labels
     const ROLE = { luna: 'CMO', mika: 'Creative director', kai: 'Content lead', amara: 'Analyst', adam: 'Producer', nadia: 'Performance marketing', selin: 'Publicist', malik: 'Talent agent', lina: 'Community manager' };
@@ -214,7 +225,7 @@ class Component extends DCLogic {
       if (n) { const cx = W - 34; x.fillStyle = '#FF6B3D'; x.shadowColor = '#FF6B3D'; x.shadowBlur = 14; x.beginPath(); x.arc(cx, 30, 24, 0, Math.PI * 2); x.fill(); x.shadowBlur = 0; x.fillStyle = '#fff'; x.font = '800 30px "Plus Jakarta Sans", sans-serif'; x.textAlign = 'center'; x.fillText(String(n), cx, 32); }
       const tx = new T.CanvasTexture(cvs); tx.encoding = T.sRGBEncoding; tx.anisotropy = 4; return { tx, ar: W / Hh }; };
     sprites.slice().forEach(sp => { const a = D.agents.find(z => z.k === sp.userData.k); if (!a) return; const { tx, ar } = tagTex(a, 0); const m = new T.SpriteMaterial({ map: tx, transparent: true, depthWrite: false }); const tg = new T.Sprite(m); const th = 0.62; tg.scale.set(th * ar, th, 1); tg.renderOrder = 5; tg.userData = { k: a.k, a, th, owner: sp, tag: true }; world.add(tg); tags.push(tg); });
-    const placeTags = () => { const cl = world.worldToLocal(cam.position.clone()); tags.forEach(tg => { const o = tg.userData.owner; const dx = cl.x - o.position.x, dz = cl.z - o.position.z; const L = Math.hypot(dx, dz) || 1; tg.position.set(o.position.x + dx / L * 0.95, 0.42, o.position.z + dz / L * 0.95); tg.visible = self.state.hov !== tg.userData.k; }); };
+    const placeTags = () => { const cl = world.worldToLocal(cam.position.clone()); tags.forEach(tg => { const o = tg.userData.owner; const dx = cl.x - o.position.x, dz = cl.z - o.position.z; const L = Math.hypot(dx, dz) || 1; const sb = (self.solo && tg.userData.k === 'luna') ? 3.4 : 0.95; tg.position.set(o.position.x + dx / L * sb, 0.42, o.position.z + dz / L * sb); tg.visible = self.state.hov !== tg.userData.k && (!self.solo || tg.userData.k === 'luna'); }); };
     this.syncBadges = () => { const B = this.badges || {}; tags.forEach(tg => { const n = B[tg.userData.k] || 0; if (tg.userData.n === n) return; tg.userData.n = n; const { tx, ar } = tagTex(tg.userData.a, n); tg.material.map.dispose(); tg.material.map = tx; tg.material.needsUpdate = true; tg.scale.set(tg.userData.th * ar, tg.userData.th, 1); }); };
     this.syncBadges0 = () => { const B = this.badges || {}; Object.keys(lbls).forEach(k => { const em = lbls[k].querySelector('em'); const n = B[k] || 0; em.style.display = n ? 'flex' : 'none'; em.textContent = n; }); };
     mkLabels();
@@ -222,14 +233,21 @@ class Component extends DCLogic {
     const P0 = 0.47; let touched = false;
     const D0 = () => { const w = host.clientWidth || 1200, h = host.clientHeight || 800; const tv = Math.tan(cam.fov * Math.PI / 360); const asp = w / h; const F = (w < 760 || asp < 1) ? 0.96 : (w < 1100 ? 0.74 : 0.52); const dh = 11.3 / (F * tv * asp); const dv = (11 * Math.sin(P0) + 4.4) / (tv * 0.86); return Math.max(dh, w < 760 ? 0 : dv * 0.82); };
     const Y0 = Math.PI / 10;
-    const C = { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0, ty: 1.0 };
+    const DS = () => { const w = host.clientWidth || 1200, h = host.clientHeight || 800; const tv = Math.tan(cam.fov * Math.PI / 360); const asp = w / h; const F = (w < 760 || asp < 1) ? 0.72 : 0.32; return Math.max(7.1 / (F * tv * asp), (6.6 + 6.8 * Math.sin(0.3)) / (tv * (w < 760 ? 0.6 : 0.74))); };
+    const goal = () => { if (self.solo) Object.assign(G, { yaw: Y0, pitch: 0.3, dist: DS(), tx: 0, tz: 0, ty: 4.4 }); else Object.assign(G, { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0, ty: 1.0 }); };
+    const C = { yaw: Y0, pitch: self.solo ? 0.3 : P0, dist: self.solo ? DS() : D0(), tx: 0, tz: 0, ty: self.solo ? 4.6 : 1.0 };
     const G = Object.assign({}, C);
     const clampD = v => Math.min(110, Math.max(14, v));
-    this.theme3d = L => { self.light3d = L; const nt = cv(S, S, dialFn(L)); etch.material.map = nt; etch.material.needsUpdate = true; wordMs.forEach(w => { w.material.map = w.userData.tx[L ? 1 : 0]; w.material.needsUpdate = true; }); sweep.material.opacity = L ? 0.0 : 0.07; pts.visible = !L; dash.visible = !L; rimMat.color.set(L ? 0x8A90A0 : 0x9B8CFF); [lumA, lumB, lumC].forEach(m => { m.material.blending = L ? T.NormalBlending : ADD; m.material.needsUpdate = true; }); };
-    this.cam = { zoom: f => { touched = true; G.dist = clampD(G.dist * f); }, reset: () => { touched = false; Object.assign(G, { yaw: Y0, pitch: P0, dist: D0(), tx: 0, tz: 0 }); } };
+    this.theme3d = L => { self.light3d = L; const nt = cv(S, S, dialFn(L, self.solo)); etch.material.map = nt; etch.material.needsUpdate = true; wordMs.forEach(w => { w.material.map = w.userData.tx[L ? 1 : 0]; w.material.needsUpdate = true; }); sweep.material.opacity = L ? 0.0 : 0.07; pts.visible = !L; dash.visible = !L; rimMat.color.set(L ? 0x8A90A0 : 0x9B8CFF); [lumA, lumB, lumC].forEach(m => { m.material.blending = L ? T.NormalBlending : ADD; m.material.needsUpdate = true; }); };
+    const soloHid = new Set();
+    const applySolo = () => { world.scale.setScalar(self.solo ? 0.62 : 1); const nt = cv(S, S, dialFn(!!self.light3d, self.solo)); etch.material.map.dispose(); etch.material.map = nt; etch.material.needsUpdate = true; if (!self.solo) { soloHid.forEach(o => { o.visible = true; }); soloHid.clear(); } };
+    this.soloTick = () => { if (!self.solo) return; world.children.forEach(ch => { const u = ch.userData || {}; if (u.k || u.tag) return; if (Math.hypot(ch.position.x, ch.position.z) > 3.2) { if (ch.visible) { ch.visible = false; soloHid.add(ch); } } }); };
+    this.scene3dMode = m => { const was = !!self.solo; self.solo = m === 'solo'; if (was !== self.solo) { touched = false; applySolo(); goal(); } };
+    if (self.solo) applySolo();
+    this.cam = { zoom: f => { touched = true; G.dist = clampD(G.dist * f); }, reset: () => { touched = false; goal(); } };
     const el = R.domElement; const ptr = new Map(); let st0 = null, moved = false, pinch = null, mode = 'rot';
     const ray = new T.Raycaster(); const nv = new T.Vector2();
-    const pick = (x, y) => { const r = el.getBoundingClientRect(); nv.set((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1); ray.setFromCamera(nv, cam); const h = ray.intersectObjects(sprites.concat(tags), false); return h.length ? h[0].object.userData.k : null; };
+    const pick = (x, y) => { const r = el.getBoundingClientRect(); nv.set((x - r.left) / r.width * 2 - 1, -(y - r.top) / r.height * 2 + 1); ray.setFromCamera(nv, cam); const h = ray.intersectObjects(sprites.concat(tags).filter(o => o.visible), false); return h.length ? h[0].object.userData.k : null; };
     const down = e => { ptr.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (ptr.size === 1) { st0 = { x: e.clientX, y: e.clientY, yaw: G.yaw, pitch: G.pitch, tx: G.tx, tz: G.tz }; moved = false; mode = (e.button === 2 || e.shiftKey) ? 'pan' : 'rot'; } if (ptr.size === 2) { const [p1, p2] = [...ptr.values()]; pinch = { d: Math.hypot(p1.x - p2.x, p1.y - p2.y), dist: G.dist, mx: (p1.x + p2.x) / 2, my: (p1.y + p2.y) / 2, tx: G.tx, tz: G.tz }; } };
     const move = e => {
       if (!ptr.has(e.pointerId)) { if (e.pointerType === 'mouse' && !self.state.scr) { const k = pick(e.clientX, e.clientY); el.style.cursor = k ? 'pointer' : ''; if (k && k !== self.state.hov) self.setState({ hov: k }); if (!k && self.state.hov && !self.cardHover) { clearTimeout(self.hvT); self.hvT = setTimeout(() => { if (!self.cardHover) self.setState({ hov: null }); }, 450); } else clearTimeout(self.hvT); } return; }
@@ -244,13 +262,13 @@ class Component extends DCLogic {
     const ctx = e => e.preventDefault();
     el.addEventListener('pointerdown', down); window.addEventListener('pointermove', move); window.addEventListener('pointerup', up); window.addEventListener('pointercancel', up); el.addEventListener('wheel', wheel, { passive: false }); el.addEventListener('contextmenu', ctx);
     let wasMobile = mobile();
-    const ro = new ResizeObserver(() => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; R.setSize(w, h); cam.aspect = w / h; cam.fov = w < 760 ? 50 : (w < 1100 ? 40 : 34); cam.updateProjectionMatrix(); if (!touched) G.dist = D0(); wasMobile = mobile(); }); ro.observe(host);
+    const ro = new ResizeObserver(() => { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; R.setSize(w, h); cam.aspect = w / h; cam.fov = w < 760 ? 50 : (w < 1100 ? 40 : 34); cam.updateProjectionMatrix(); if (!touched) goal(); wasMobile = mobile(); }); ro.observe(host);
     const v3 = new T.Vector3(); const clock = new T.Clock(); let raf = 0;
     const loop = () => {
       if (self.pause3d) { raf = requestAnimationFrame(loop); clock.getDelta(); return; }
       if (!Object.keys(lbls).length) mkLabels();
-      const dt = Math.min(0.05, clock.getDelta()); const t = clock.elapsedTime; placeTags();
-      ['yaw', 'pitch', 'dist', 'tx', 'tz'].forEach(k => { C[k] += (G[k] - C[k]) * 0.1; });
+      const dt = Math.min(0.05, clock.getDelta()); const t = clock.elapsedTime; placeTags(); if (self.soloTick) self.soloTick();
+      ['yaw', 'pitch', 'dist', 'tx', 'tz', 'ty'].forEach(k => { C[k] += (G[k] - C[k]) * 0.1; });
       world.rotation.y = C.yaw; facers.forEach(f => { f.rotation.y = -C.yaw; });
       cam.position.set(C.tx, C.ty + Math.sin(C.pitch) * C.dist, C.tz + Math.cos(C.pitch) * C.dist); cam.lookAt(C.tx, C.ty, C.tz);
       world.position.y = Math.sin(t * 0.6) * 0.15;
@@ -259,7 +277,7 @@ class Component extends DCLogic {
       const W0 = host.clientWidth, H0 = host.clientHeight;
       const want = (self.state.actOpen && W0 >= 1100) ? 165 : 0; C.vo = (C.vo || 0) + (want - (C.vo || 0)) * 0.08; if (Math.abs(C.vo) > 0.5) cam.setViewOffset(W0, H0, C.vo, 0, W0, H0); else cam.clearViewOffset();
       R.render(scene, cam);
-      const scr = sprites.map(sp => { const u = sp.userData; v3.copy(sp.position); world.localToWorld(v3); const depth = v3.distanceTo(cam.position); const b = v3.clone().project(cam); v3.y += u.h * u.s; const tp = v3.clone().project(cam); const ar = u.ar || 0.42; const hpx = ((tp.y - b.y) / 2) * H0 * -1; return { k: u.k, depth, x: (b.x + 1) / 2 * W0, yb: (1 - b.y) / 2 * H0, yt: (1 - tp.y) / 2 * H0, w: Math.abs(hpx) * ar }; });
+      const scr = sprites.map(sp => { const u = sp.userData; v3.copy(sp.position); world.localToWorld(v3); const depth = v3.distanceTo(cam.position); const b = v3.clone().project(cam); v3.y += u.h * u.s * (u.base || 1); const tp = v3.clone().project(cam); const ar = u.ar || 0.42; const hpx = ((tp.y - b.y) / 2) * H0 * -1; return { k: u.k, depth, x: (b.x + 1) / 2 * W0, yb: (1 - b.y) / 2 * H0, yt: (1 - tp.y) / 2 * H0, w: Math.abs(hpx) * ar }; });
       scr.forEach(o => { const lb = lbls[o.k]; if (!lb) return; const s = Math.max(0.62, Math.min(1.05, 38 / o.depth)) * (W0 < 760 ? 0.85 : 1); const lw = lb.offsetWidth * s, lh = lb.offsetHeight * s; const ka = AGM2[o.k]; let ang2 = ka ? angM(ka) + 0.3 : 0; let fr = MED; if (o.k === 'luna') { const cl = world.worldToLocal(cam.position.clone()); ang2 = Math.atan2(cl.z, cl.x); fr = 2.7; } v3.set(Math.cos(ang2) * fr, 0.05, Math.sin(ang2) * fr); world.localToWorld(v3); v3.project(cam); const lx = (v3.x + 1) / 2 * W0; const fy = (1 - v3.y) / 2 * H0; const hits = yy => scr.some(p => { if (p.k === o.k) return false; const headTop = p.yt - 4, headBot = p.yt + (p.yb - p.yt) * 0.3; return lx + lw / 2 > p.x - p.w * 0.5 && lx - lw / 2 < p.x + p.w * 0.5 && yy + lh > headTop && yy < headBot; }); const ly = fy - lh / 2;
         let hide = self.state.hov === o.k; const fade = scr.some(p => p.k !== o.k && p.depth < o.depth && lx + lw / 2 > p.x - p.w * 0.45 && lx - lw / 2 < p.x + p.w * 0.45 && ly + lh > p.yt && ly < p.yt + (p.yb - p.yt) * 0.3);
         lb.style.transform = 'translate(' + (lx - lb.offsetWidth / 2).toFixed(1) + 'px,' + (ly).toFixed(1) + 'px) scale(' + s.toFixed(3) + ')'; lb.style.opacity = hide ? '0' : (fade ? '0.5' : '1'); lb.style.pointerEvents = hide || fade ? 'none' : 'auto'; lb.style.zIndex = String(1000 - Math.round(o.depth * 10)); });
@@ -313,9 +331,20 @@ class Component extends DCLogic {
     const set = p => this.setState({ lib: Object.assign({}, this.state.lib || {}, p) });
     const tagsOf = it => (S.libTags || {})[it.id] || it.tags;
     const all = (S.libAdd || []).concat(D.library.map((x, i) => ({ id: 'l' + i, art: x[0], t: x[1], kind: x[2], by: x[3], date: x[4], camp: x[5], ch: x[6], perf: x[7], tags: x[8] })));
-    const BY = { Everyone: null, Adam: 'adam', Mika: 'mika', Kai: 'kai', Creators: 'malik', You: 'you' };
+    const BY = { Adam: 'adam', Mika: 'mika', Kai: 'kai', Creators: 'malik', You: 'you' };
+    const ago = d => { if (d === 'Today') return 0; const m = /(\d+) (\w+)/.exec(d || ''); if (!m) return 0; const mo = { Nov: 10, Dec: 11 }[m[2]]; return Math.round((new Date(2026, 11, 21) - new Date(2026, mo == null ? 11 : mo, +m[1])) / 864e5); };
+    const score = p => { const m = /([\d.]+)\s*k/.exec(p || ''); return m ? parseFloat(m[1]) * 1000 : (/(\d[\d,]*)/.exec(p || '') ? parseInt(/(\d[\d,]*)/.exec(p)[1].replace(/,/g, '')) : 0); };
+    const FF = L.ff || {}; const has = (g, v) => (FF[g] || []).indexOf(v) >= 0; const any = g => (FF[g] || []).length > 0;
     const q = L.q.trim().toLowerCase();
-    const list = all.filter(it => (L.f === 'All' || (L.f === 'Uploaded' ? it.by === 'you' : it.kind + 's' === L.f || it.kind === L.f)) && (!BY[L.by] || it.by === BY[L.by]) && (!q || (it.t + ' ' + tagsOf(it).join(' ')).toLowerCase().indexOf(q) >= 0));
+    const dt = L.dt || 'any', so = L.so || 'new';
+    const okDate = it => dt === 'any' || (dt === 'month' ? ago(it.date) <= 20 : ago(it.date) <= +dt);
+    const chans = it => (it.ch || '').split(/,\s*/);
+    const list = all.filter(it => (L.f === 'All' || (L.f === 'Uploaded' ? it.by === 'you' : it.kind + 's' === L.f || it.kind === L.f)) && okDate(it) && (!any('by') || FF.by.some(b => BY[b] === it.by)) && (!any('camp') || has('camp', it.camp)) && (!any('ch') || chans(it).some(c => has('ch', c))) && (!any('tag') || tagsOf(it).some(t => has('tag', t))) && (!q || (it.t + ' ' + tagsOf(it).join(' ')).toLowerCase().indexOf(q) >= 0))
+      .sort((p, r) => so === 'new' ? ago(p.date) - ago(r.date) : so === 'old' ? ago(r.date) - ago(p.date) : so === 'perf' ? score(r.perf) - score(p.perf) : p.t.localeCompare(r.t));
+    const uniq = arr => arr.filter((v, i) => v && arr.indexOf(v) === i);
+    const tg = (g, v) => () => { const f2 = Object.assign({}, FF); const cur = f2[g] || []; f2[g] = cur.indexOf(v) >= 0 ? cur.filter(z => z !== v) : cur.concat([v]); set({ ff: f2 }); };
+    const fN = Object.keys(FF).reduce((t, g) => t + (FF[g] || []).length, 0) + (dt !== 'any' ? 1 : 0);
+    const groups = [['by', 'Made by', Object.keys(BY)], ['camp', 'Campaign', uniq(all.map(it => it.camp))], ['ch', 'Channel', uniq([].concat(...all.map(chans)))], ['tag', 'Tags', uniq([].concat(...all.map(tagsOf))).slice(0, 18)]].map(([g, l, opts]) => ({ label: l, opts: opts.map(o => ({ l: o, cls: 'fc' + (has(g, o) ? ' on' : ''), t: tg(g, o) })) }));
     const who = k => k === 'you' ? 'You' : k === 'malik' ? 'Creator via Malik' : AGM[k].name;
     const sel = all.find(it => it.id === L.sel);
     const setTags = (id, tg) => { const lt = Object.assign({}, this.state.libTags || {}); lt[id] = tg; this.setState({ libTags: lt }); };
@@ -323,7 +352,7 @@ class Component extends DCLogic {
     const F = L.form; const addFTag = () => { const v = (L.fTag || '').trim().replace(/^#/, ''); if (!v) return; set({ form: Object.assign({}, F, { tags: F.tags.concat([v.toLowerCase()]) }), fTag: '' }); };
     const fset = k => e => { const o = {}; o[k] = e.target.value; set({ form: Object.assign({}, F, o) }); };
     return { kinds: ['All', 'Reels', 'Photos', 'Carousels', 'Stories', 'Uploaded'].map(l => ({ l, cls: 'fc' + (L.f === l ? ' on' : ''), pick: () => set({ f: l }) })),
-      by: L.by, byOpts: Object.keys(BY), bySet: e => set({ by: e.target.value }), q: L.q, qSet: e => set({ q: e.target.value }), n: list.length + ' of ' + all.length + ' pieces',
+      dt, dtSet: e => set({ dt: e.target.value }), so, soSet: e => set({ so: e.target.value }), fp: !!L.fp, fpToggle: () => set({ fp: !L.fp }), fbCls: 'fbtn sm' + (fN ? ' on' : ''), hasF: fN > 0, fN, groups, fReset: () => set({ ff: {}, dt: 'any' }), showL: 'Show ' + list.length, q: L.q, qSet: e => set({ q: e.target.value }), n: list.length + ' of ' + all.length + ' pieces',
       items: list.map(it => Object.assign({ t: it.t, kind: it.kind, meta: who(it.by) + ' · ' + it.date, tags2: tagsOf(it).slice(0, 3), open: () => set({ sel: it.id, tagDraft: '' }) }, PHS(it.art))),
       hasSel: !!sel, close: () => set({ sel: null }), tagDraft: L.tagDraft, tagSet: e => set({ tagDraft: e.target.value }), tagKey: e => { if (e.key === 'Enter') addTag(); },
       sel: sel ? Object.assign({ t: sel.t, rows: [['Type', sel.kind], ['Made by', who(sel.by)], ['Date', sel.date], ['Campaign', sel.camp], ['Channels', sel.ch], ['Performance', sel.perf]].concat(sel.rights ? [['Usage rights', sel.rights]] : []).concat(sel.notes ? [['Notes', sel.notes]] : []).map(r => ({ a: r[0], b: r[1] })), tags: tagsOf(sel).map(g => ({ l: g, rm: () => setTags(sel.id, tagsOf(sel).filter(z => z !== g)) })) }, PHS(sel.art)) : { t: '', rows: [], tags: [], ph: '', cap2: '' },
@@ -452,7 +481,7 @@ class Component extends DCLogic {
     const pend = NEEDS.filter(n => !S.done[n[0]]);
     const notifs = D.notifs.filter(n => !(n.k === 'malik' && S.done.omar) && !(n.k === 'nadia' && S.done.reels) && !(n.k === 'luna' && !pend.length));
     this.badges = { luna: pend.length, malik: S.done.omar ? 0 : 1, nadia: S.done.reels ? 0 : 1 };
-    this.pause3d = S.slide !== 2 || S.lv || !!S.scr;
+    this.pause3d = (S.slide === 2 && S.lv) || !!S.scr; if (this.scene3dMode) this.scene3dMode(S.slide === 2 ? 'team' : 'solo'); else this.solo = S.slide !== 2;
     if (this.syncBadges) this.syncBadges();
     const out = { lib: this.libView(this.state),
       sceneRef: this.sceneRef, labelsRef: this.labelsRef, hcRef: this.hcRef, phRef: this.phRef, phIn: this.phIn, chatRef: this.chatRef, no3d: S.no3d,
@@ -464,7 +493,7 @@ class Component extends DCLogic {
       lunaCut: AGM.luna.cut, greet: 'Good ' + (new Date().getHours() < 12 ? 'morning' : new Date().getHours() < 18 ? 'afternoon' : 'evening') + ', Karim',
       teamAvs: D.agents.filter(a => a.k !== 'luna').slice(0, 4).map(a => ({ av: a.av, st: 'background: ' + a.bg })),
       toggleList: () => this.setState({ lv: !S.lv, hov: null }), lvL: S.lv ? '◎ Disc' : '☰ List', showList: S.slide === 2 && S.lv,
-      lineup: D.agents.map((a, i) => { const n = (this.badges || {})[a.k] || 0; return { name: a.name, role: ROLE2[a.k], short: a.short, cut: a.cut, n, hasN: n > 0, openL: 'Open ' + a.name, st: 'animation-delay: ' + (i * 0.04) + 's; --ac: ' + a.col, bg: 'background: radial-gradient(70% 60% at 50% 70%, ' + a.col + '66, transparent 70%), linear-gradient(180deg, ' + a.col + '22, rgba(0,0,0,0))', rc: 'color: ' + a.col, open: () => this.open('profile', a.k), chat: () => this.open('chat', a.k), ws: () => this.open('ws', a.k) }; }),
+      lineup: D.agents.map((a, i) => { const n = (this.badges || {})[a.k] || 0; return { name: a.name, role: ROLE2[a.k], short: a.short, cut: a.cut, av: a.av, avSt: 'background: ' + a.bg + '; box-shadow: 0 0 0 2px ' + a.col, n, hasN: n > 0, openL: 'Open ' + a.name, st: 'animation-delay: ' + (i * 0.04) + 's; --ac: ' + a.col, bg: 'background: radial-gradient(70% 60% at 50% 70%, ' + a.col + '66, transparent 70%), linear-gradient(180deg, ' + a.col + '22, rgba(0,0,0,0))', rc: 'color: ' + a.col, open: () => this.open('profile', a.k), chat: () => this.open('chat', a.k), ws: () => this.open('ws', a.k) }; }),
       s1Ref: el => { if (!el || el.__sw) return; el.__sw = true; let x0 = null; el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true }); el.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (dx < -50) this.setState({ slide: 2 }); }, { passive: true }); }, thDark: S.light ? '' : 'on', thLight: S.light ? 'on' : '',
       setDark: () => this.setTheme(false), setLight: () => this.setTheme(true), ctlCls: 'ctlbar glass' + (S.actOpen ? ' shift' : ''),
       notifs: notifs.map(n => ({ t: n.t, m: n.m, av: AGM[n.k].av, ring: 'background: ' + AGM[n.k].bg, open: () => n.k === 'malik' ? this.open('market', 'malik', 'deals') : this.open('ws', n.k, n.tab) })),
@@ -499,6 +528,8 @@ class Component extends DCLogic {
       out.ag = { heroSt: '--ac: ' + a.col, roleSt: 'color: ' + a.col, own: (a.own || []).map((l, i) => ({ l, st: '--oc: ' + ['#4D8DFF', '#B46BFF', '#FF5CA8', '#FF9A3C', '#2EE6A0'][i % 5] })),
         hasKpi: !!kb, kpis: kb ? kb.items.slice(0, 3) : [], now: (rb ? rb.items : []).slice(0, 4).map(r => ({ title: r.title, meta: r.meta, tag: r.tag, dot: 'background: ' + (TONE2[r.tone] || '#6CC8FF') + '; color: ' + (TONE2[r.tone] || '#6CC8FF'), pill: 'background: ' + (TONE2[r.tone] || '#6CC8FF') + '26; color: ' + (TONE2[r.tone] || '#6CC8FF') })),
         collab: (COL[a.k] || []).map(k => ({ name: AGM[k].name, why: WHY[k], av: AGM[k].av, ring: 'background: ' + AGM[k].bg + '; box-shadow: 0 0 0 2px ' + AGM[k].col, open: () => this.open('profile', k) })),
+        cnx: (LINKS[a.k] || []).map((L, i, arr) => { const ang = -Math.PI / 2 + i * Math.PI * 2 / arr.length; const x = 200 + Math.cos(ang) * 150, y = 130 + Math.sin(ang) * 96; const o = AGM[L[0]]; return { name: o.name, l: L[1], av: o.av, col: o.col, ring: 'background: ' + o.bg + '; box-shadow: 0 0 0 2px ' + o.col + ', 0 0 14px ' + o.col, d: 'M200 130 L' + x.toFixed(0) + ' ' + y.toFixed(0), anim: 'animation-delay: ' + (-i * 0.3) + 's', pos: 'left: ' + (x / 4).toFixed(1) + '%; top: ' + (y / 2.6).toFixed(1) + '%', open: () => this.open('profile', L[0]) }; }),
+        acts: (LINKS[a.k] || []).map((L, i) => ({ t: L[2], w: ['12 min ago', '1 h ago', '3 h ago', 'Yesterday', '2 days ago', '3 days ago'][i % 6], av: AGM[L[0]].av, ring: 'background: ' + AGM[L[0]].bg + '; box-shadow: 0 0 0 2px ' + AGM[L[0]].col })),
         wsq: a.ws.map(w => ({ label: w.label, go: () => this.setState({ scr: { t: 'ws', k: a.k, tab: w.id } }) })),
         name: a.name, role: a.role, mode: a.mode, bld: a.bld, status: a.status, av: a.av, cut: a.cut, tile: a.tile, short: a.short, short2: ROLE2[a.k], chatL: 'Chat with ' + a.name, wsL: 'Open ' + a.name + "'s workspace", wsT: a.name + "'s workspace", home: (b['Age and home'] || '').replace(/^(\d+), /, '$1 · '),
         bgStyle: 'background: ' + a.col + '2e', ringStyle: 'background: ' + a.bg, dot: 'background: ' + a.col, dotSq: 'background: ' + a.col, tc: '--tc: ' + a.col, btn: 'background: ' + a.col + '; color: ' + a.ink + '; box-shadow: 0 8px 20px ' + a.col + '66',
