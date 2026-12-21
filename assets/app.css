@@ -1165,3 +1165,9 @@ body{background:#000}
 @media (max-width:760px){.ctop{gap:8px;padding:10px 10px}.ctop .who div{display:none}}
 
 @media (max-width:760px){.s1hi{top:170px!important}.hq.lv .s2back{top:auto!important;bottom:112px!important}.lineup2{bottom:160px}}
+
+.lu2{z-index:1}.lu2:hover,.lu2:focus-within{z-index:30}
+@media (max-width:760px){.lineup2{top:180px!important}}
+
+.lu2-card{background:rgba(16,16,22,.97)!important;backdrop-filter:none;box-shadow:0 24px 60px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12)}
+.hq.light .lu2-card{background:#fff!important}
